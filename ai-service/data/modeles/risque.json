@@ -1,0 +1,235 @@
+{
+ "source": "OULAD (Open University Learning Analytics Dataset), licence CC BY 4.0, 4 premières semaines",
+ "modele": {
+  "variables": [
+   "jours_actifs",
+   "semaines_actives",
+   "inactif_recemment",
+   "devoirs",
+   "note"
+  ],
+  "poids": [
+   -0.36807,
+   -0.17737,
+   0.32514,
+   -0.06319,
+   -0.37531
+  ],
+  "biais": -0.05712,
+  "moyenne": [
+   0.3635,
+   0.78157,
+   0.13571,
+   0.40343,
+   0.7294
+  ],
+  "ecart": [
+   0.25879,
+   0.30959,
+   0.2822,
+   0.30525,
+   0.18171
+  ],
+  "seuil": 0.76
+ },
+ "mesures": {
+  "exemples": 29496,
+  "entrainement": 23600,
+  "test": 5896,
+  "part_a_risque": 0.478,
+  "regle_4_jours": {
+   "auc": 0.6916226318687817,
+   "exactitude": 0.6217774762550882,
+   "precision": 0.7223140495867768,
+   "rappel": 0.3157514450867052,
+   "alertes": 0.20522388059701493
+  },
+  "complet": {
+   "a_0_5": {
+    "auc": 0.7289293607616457,
+    "exactitude": 0.6745251017639078,
+    "precision": 0.6746194981489099,
+    "rappel": 0.5924855491329479,
+    "alertes": 0.4123134328358209
+   },
+   "au_seuil": {
+    "auc": 0.7289293607616457,
+    "exactitude": 0.6202510176390773,
+    "precision": 0.7834941050375134,
+    "rappel": 0.2640895953757225,
+    "alertes": 0.1582428765264586
+   },
+   "seuil": 0.72,
+   "poids": {
+    "jours_actifs": -0.36,
+    "semaines_actives": -0.178,
+    "inactif_recemment": 0.304,
+    "devoirs": -0.123,
+    "note": -0.364,
+    "clics": -0.121,
+    "clics_quiz": 0.064,
+    "clics_forum": 0.07,
+    "retard": 0.179
+   }
+  },
+  "mentora": {
+   "a_0_5": {
+    "auc": 0.7297342528051683,
+    "exactitude": 0.6755427408412483,
+    "precision": 0.6781992496873698,
+    "rappel": 0.5877890173410405,
+    "alertes": 0.4068860244233379
+   },
+   "au_seuil": {
+    "auc": 0.7297342528051683,
+    "exactitude": 0.6051560379918589,
+    "precision": 0.7835051546391752,
+    "rappel": 0.21965317919075145,
+    "alertes": 0.13161465400271372
+   },
+   "seuil": 0.76,
+   "poids": {
+    "jours_actifs": -0.368,
+    "semaines_actives": -0.177,
+    "inactif_recemment": 0.325,
+    "devoirs": -0.063,
+    "note": -0.375
+   }
+  },
+  "mentora_2013_vers_2014": {
+   "auc": 0.7319120153459402,
+   "exactitude": 0.6842105263157895,
+   "precision": 0.6945910290237467,
+   "rappel": 0.6282816229116945,
+   "alertes": 0.44082582145972665
+  }
+ },
+ "nettoyage": [
+  {
+   "table": "oulad_cours",
+   "etape": "lecture",
+   "avant": 22,
+   "apres": 22,
+   "raison": "aucun nettoyage nécessaire"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "lecture studentInfo.csv",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": ""
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "retirer résultat inconnu",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "final_result hors Pass/Fail/Withdrawn/Distinction"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "retirer doublons",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "même étudiant, même module, même session"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "imd_band vide -> « inconnu »",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "1111 valeurs remplacées (ligne gardée)"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "« 10-20 » -> « 10-20% »",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "harmoniser l'écriture de la tranche"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "signalé : date d'inscription vide",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "45 lignes (gardées)"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "signalé : désinscrit avant le début",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "3097 lignes, à écarter du modèle (rien à observer)"
+  },
+  {
+   "table": "oulad_evaluation",
+   "etape": "date vide -> fin du module",
+   "avant": 206,
+   "apres": 206,
+   "raison": "11 examens finaux sans date"
+  },
+  {
+   "table": "oulad_remise",
+   "etape": "lecture studentAssessment.csv",
+   "avant": 173912,
+   "apres": 173912,
+   "raison": ""
+  },
+  {
+   "table": "oulad_remise",
+   "etape": "retirer score vide",
+   "avant": 173912,
+   "apres": 173739,
+   "raison": "devoir rendu mais non noté"
+  },
+  {
+   "table": "oulad_remise",
+   "etape": "retirer étudiant inconnu",
+   "avant": 173739,
+   "apres": 173739,
+   "raison": "absent de studentInfo"
+  },
+  {
+   "table": "oulad_remise",
+   "etape": "calcul du retard (jours)",
+   "avant": 173739,
+   "apres": 173739,
+   "raison": "date_remise - date_limite, 0 si en avance"
+  },
+  {
+   "table": "oulad_activite",
+   "etape": "lecture 8 fichiers studentVle",
+   "avant": 10655280,
+   "apres": 10655280,
+   "raison": ""
+  },
+  {
+   "table": "oulad_activite",
+   "etape": "retirer clics <= 0",
+   "avant": 10655280,
+   "apres": 10655280,
+   "raison": "valeur impossible"
+  },
+  {
+   "table": "oulad_activite",
+   "etape": "retirer étudiant inconnu",
+   "avant": 10655280,
+   "apres": 10655280,
+   "raison": "absent de studentInfo"
+  },
+  {
+   "table": "oulad_activite",
+   "etape": "regrouper par étudiant et semaine",
+   "avant": 10655280,
+   "apres": 627031,
+   "raison": "clics, jours actifs, clics quiz / forum / contenu"
+  },
+  {
+   "table": "oulad_etudiant",
+   "etape": "signalé : aucun clic",
+   "avant": 32593,
+   "apres": 32593,
+   "raison": "3365 étudiants jamais connectés (gardés)"
+  }
+ ]
+}

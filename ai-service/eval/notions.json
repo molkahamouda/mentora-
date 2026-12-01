@@ -1,0 +1,25 @@
+{
+ "notions": ["variable", "types élémentaires", "conversions de type", "print", "affectation", "input",
+  "opérateurs logiques", "opérateurs relationnels", "comparaison des valeurs numériques", "comparaison des valeurs non numériques",
+  "opérateurs appartenance identité", "opérateurs booléens", "and", "or", "not", "expression logique",
+  "opérateurs mathématiques", "auto-affectation", "conteneur", "mutabilité", "séquences", "listes", "indice", "tranches", "méthodes listes", "liste compréhension",
+  "tuples", "chaines de caractères", "caractères spéciaux", "méthodes chaînes", "dictionnaires", "parcourir dictionnaire", "méthodes dictionnaires",
+  "ensembles", "méthodes ensembles", "len", "max min sum", "range", "indentation", "structures conditionnelles",
+  "if", "if-else", "if-elif", "boucles for", "itération indices", "boucles while", "installation python"],
+ "prerequis": [
+  ["variable", "types élémentaires"], ["types élémentaires", "conversions de type"], ["variable", "affectation"], ["variable", "print"], ["variable", "input"],
+  ["print", "input"], ["conversions de type", "input"], ["affectation", "auto-affectation"], ["opérateurs mathématiques", "auto-affectation"],
+  ["variable", "opérateurs logiques"], ["types élémentaires", "opérateurs logiques"], ["opérateurs logiques", "opérateurs relationnels"],
+  ["opérateurs relationnels", "comparaison des valeurs numériques"], ["opérateurs relationnels", "comparaison des valeurs non numériques"],
+  ["opérateurs relationnels", "opérateurs appartenance identité"], ["opérateurs logiques", "opérateurs booléens"], ["opérateurs relationnels", "opérateurs booléens"],
+  ["opérateurs booléens", "and"], ["opérateurs booléens", "or"], ["opérateurs booléens", "not"], ["and", "expression logique"], ["or", "expression logique"], ["not", "expression logique"],
+  ["affectation", "opérateurs mathématiques"], ["variable", "mutabilité"], ["variable", "conteneur"], ["conteneur", "séquences"], ["séquences", "listes"], ["mutabilité", "listes"],
+  ["séquences", "indice"], ["listes", "indice"], ["indice", "tranches"], ["listes", "méthodes listes"], ["listes", "liste compréhension"], ["listes", "tuples"], ["mutabilité", "tuples"],
+  ["séquences", "chaines de caractères"], ["mutabilité", "chaines de caractères"], ["indice", "chaines de caractères"], ["chaines de caractères", "caractères spéciaux"], ["chaines de caractères", "méthodes chaînes"],
+  ["conteneur", "dictionnaires"], ["mutabilité", "dictionnaires"], ["indice", "dictionnaires"], ["dictionnaires", "parcourir dictionnaire"], ["dictionnaires", "méthodes dictionnaires"],
+  ["conteneur", "ensembles"], ["mutabilité", "ensembles"], ["ensembles", "méthodes ensembles"], ["listes", "len"], ["listes", "max min sum"], ["dictionnaires", "max min sum"], ["dictionnaires", "len"], ["chaines de caractères", "len"],
+  ["séquences", "range"], ["indentation", "structures conditionnelles"], ["structures conditionnelles", "if"], ["expression logique", "if"], ["if", "if-else"], ["if", "if-elif"], ["if-else", "if-elif"],
+  ["listes", "boucles for"], ["indentation", "boucles for"], ["range", "itération indices"], ["boucles for", "itération indices"], ["indice", "itération indices"],
+  ["indentation", "boucles while"], ["variable", "boucles while"], ["boucles for", "boucles while"], ["tuples", "dictionnaires"]
+ ]
+}

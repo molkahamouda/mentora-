@@ -1,0 +1,3924 @@
+[
+ {
+  "id": "sortie-copie_de_valeur-1",
+  "type": "sortie",
+  "notion": "affectation",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 5\nb = a\na = a + 12\nprint(a, b)",
+  "options": [
+   {
+    "texte": "5 5",
+    "correct": false,
+    "erreur": "Réaffectation ignorée",
+    "explication": "a = a + ... remplace l'ancienne valeur de a."
+   },
+   {
+    "texte": "17 17",
+    "correct": false,
+    "erreur": "Affectation vue comme un lien permanent",
+    "explication": "b a reçu la valeur de a à cet instant ; modifier a ensuite ne change pas b."
+   },
+   {
+    "texte": "5 17",
+    "correct": false,
+    "erreur": "Variables inversées",
+    "explication": "C'est a qui est modifiée, pas b."
+   },
+   {
+    "texte": "17 5",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-copie_de_valeur-2",
+  "type": "sortie",
+  "notion": "affectation",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 27\nb = a\na = a + 20\nprint(a, b)",
+  "options": [
+   {
+    "texte": "47 27",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "47 47",
+    "correct": false,
+    "erreur": "Affectation vue comme un lien permanent",
+    "explication": "b a reçu la valeur de a à cet instant ; modifier a ensuite ne change pas b."
+   },
+   {
+    "texte": "27 27",
+    "correct": false,
+    "erreur": "Réaffectation ignorée",
+    "explication": "a = a + ... remplace l'ancienne valeur de a."
+   },
+   {
+    "texte": "27 47",
+    "correct": false,
+    "erreur": "Variables inversées",
+    "explication": "C'est a qui est modifiée, pas b."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-concatenation-1",
+  "type": "sortie",
+  "notion": "conversions-de-type",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = \"9\"\nb = \"2\"\nprint(a + b)",
+  "options": [
+   {
+    "texte": "9 2",
+    "correct": false,
+    "erreur": "Concaténation confondue avec un affichage séparé",
+    "explication": "+ colle les chaînes sans ajouter d'espace."
+   },
+   {
+    "texte": "11",
+    "correct": false,
+    "erreur": "Type ignoré (chaîne prise pour un nombre)",
+    "explication": "Entre guillemets, ce sont des chaînes : + les colle."
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "+ est valide entre deux chaînes."
+   },
+   {
+    "texte": "92",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-concatenation-2",
+  "type": "sortie",
+  "notion": "conversions-de-type",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = \"28\"\nb = \"5\"\nprint(a + b)",
+  "options": [
+   {
+    "texte": "28 5",
+    "correct": false,
+    "erreur": "Concaténation confondue avec un affichage séparé",
+    "explication": "+ colle les chaînes sans ajouter d'espace."
+   },
+   {
+    "texte": "33",
+    "correct": false,
+    "erreur": "Type ignoré (chaîne prise pour un nombre)",
+    "explication": "Entre guillemets, ce sont des chaînes : + les colle."
+   },
+   {
+    "texte": "285",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "+ est valide entre deux chaînes."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-conversion_int-1",
+  "type": "sortie",
+  "notion": "conversions-de-type",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = \"23\"\nprint(int(a) + 12)",
+  "options": [
+   {
+    "texte": "35",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Conversion ignorée",
+    "explication": "L'erreur n'apparaîtrait que sans int()."
+   },
+   {
+    "texte": "Une erreur ValueError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "La chaîne ne contient que des chiffres : int() réussit."
+   },
+   {
+    "texte": "2312",
+    "correct": false,
+    "erreur": "Conversion ignorée",
+    "explication": "int(a) donne un nombre : + additionne."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-conversion_int-2",
+  "type": "sortie",
+  "notion": "conversions-de-type",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = \"13\"\nprint(int(a) + 27)",
+  "options": [
+   {
+    "texte": "1327",
+    "correct": false,
+    "erreur": "Conversion ignorée",
+    "explication": "int(a) donne un nombre : + additionne."
+   },
+   {
+    "texte": "40",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Conversion ignorée",
+    "explication": "L'erreur n'apparaîtrait que sans int()."
+   },
+   {
+    "texte": "Une erreur ValueError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "La chaîne ne contient que des chiffres : int() réussit."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-type_division-1",
+  "type": "sortie",
+  "notion": "types-elementaires",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "x = 8 / 4\nprint(type(x))",
+  "options": [
+   {
+    "texte": "<class 'float'>",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "<class 'bool'>",
+    "correct": false,
+    "erreur": "Type mal identifié",
+    "explication": "Une division ne produit pas un booléen."
+   },
+   {
+    "texte": "<class 'int'>",
+    "correct": false,
+    "erreur": "Confusion / et //",
+    "explication": "/ donne toujours un float, même si le résultat est rond."
+   },
+   {
+    "texte": "<class 'str'>",
+    "correct": false,
+    "erreur": "Type mal identifié",
+    "explication": "Aucune chaîne n'intervient dans ce calcul."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-type_division-2",
+  "type": "sortie",
+  "notion": "types-elementaires",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "x = 18 / 3\nprint(type(x))",
+  "options": [
+   {
+    "texte": "<class 'bool'>",
+    "correct": false,
+    "erreur": "Type mal identifié",
+    "explication": "Une division ne produit pas un booléen."
+   },
+   {
+    "texte": "<class 'int'>",
+    "correct": false,
+    "erreur": "Confusion / et //",
+    "explication": "/ donne toujours un float, même si le résultat est rond."
+   },
+   {
+    "texte": "<class 'float'>",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "<class 'str'>",
+    "correct": false,
+    "erreur": "Type mal identifié",
+    "explication": "Aucune chaîne n'intervient dans ce calcul."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-comparer_nombres-1",
+  "type": "sortie",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 13\nb = 16\nprint(a == b, a <= b)",
+  "options": [
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Sens de la comparaison inversé",
+    "explication": "13 est bien inférieur à 16."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Confusion = et ==",
+    "explication": "== teste l'égalité, il n'affecte rien."
+   },
+   {
+    "texte": "False True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Résultats inversés",
+    "explication": "Le premier test est l'égalité, le second « inférieur ou égal »."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-comparer_nombres-2",
+  "type": "sortie",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 19\nb = 20\nprint(a == b, a <= b)",
+  "options": [
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Sens de la comparaison inversé",
+    "explication": "19 est bien inférieur à 20."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Confusion = et ==",
+    "explication": "== teste l'égalité, il n'affecte rien."
+   },
+   {
+    "texte": "False True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Résultats inversés",
+    "explication": "Le premier test est l'égalité, le second « inférieur ou égal »."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-comparer_chaines-1",
+  "type": "sortie",
+  "notion": "comparaison-des-valeurs-non-numeriques",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(\"Python\" < \"cours\", \"cours\" == \"Cours\")",
+  "options": [
+   {
+    "texte": "True False",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Casse ignorée",
+    "explication": "Majuscule et minuscule sont des caractères différents."
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Ordre alphabétique sans tenir compte de la casse",
+    "explication": "Les majuscules sont classées avant les minuscules."
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "Deux chaînes sont comparables avec < et ==."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-comparer_chaines-2",
+  "type": "sortie",
+  "notion": "comparaison-des-valeurs-non-numeriques",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(\"Tunis\" < \"eau\", \"eau\" == \"Eau\")",
+  "options": [
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Ordre alphabétique sans tenir compte de la casse",
+    "explication": "Les majuscules sont classées avant les minuscules."
+   },
+   {
+    "texte": "True False",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Casse ignorée",
+    "explication": "Majuscule et minuscule sont des caractères différents."
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "Deux chaînes sont comparables avec < et ==."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-appartenance-1",
+  "type": "sortie",
+  "notion": "operateurs-d-appartenance-et-d-identite",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(\"ari\" in \"variable\", \"vr\" in \"variable\")",
+  "options": [
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "in est valide entre deux chaînes."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Lettres non consécutives acceptées",
+    "explication": "Les caractères doivent se suivre."
+   },
+   {
+    "texte": "True False",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "in limité à un seul caractère",
+    "explication": "in accepte une sous-chaîne entière."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-appartenance-2",
+  "type": "sortie",
+  "notion": "operateurs-d-appartenance-et-d-identite",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(\"onj\" in \"bonjour\", \"bn\" in \"bonjour\")",
+  "options": [
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Lettres non consécutives acceptées",
+    "explication": "Les caractères doivent se suivre."
+   },
+   {
+    "texte": "True False",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "in limité à un seul caractère",
+    "explication": "in accepte une sous-chaîne entière."
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "in est valide entre deux chaînes."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-et_ou-1",
+  "type": "sortie",
+  "notion": "and-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "p = False\nq = True\nprint(p and q, p or q)",
+  "options": [
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "and traité comme or",
+    "explication": "and n'est vrai que si les deux sont vrais."
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "or traité comme and",
+    "explication": "or est vrai dès que l'un est vrai."
+   },
+   {
+    "texte": "False True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Confusion and / or",
+    "explication": "and exige les deux, or une seule."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-et_ou-2",
+  "type": "sortie",
+  "notion": "and-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "p = True\nq = False\nprint(p and q, p or q)",
+  "options": [
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "or traité comme and",
+    "explication": "or est vrai dès que l'un est vrai."
+   },
+   {
+    "texte": "False True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Confusion and / or",
+    "explication": "and exige les deux, or une seule."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "and traité comme or",
+    "explication": "and n'est vrai que si les deux sont vrais."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-ou_seul-1",
+  "type": "sortie",
+  "notion": "or-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 3\nprint(a > 9 or a == 3, a > 9 or a < 3)",
+  "options": [
+   {
+    "texte": "True False",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "or traité comme and",
+    "explication": "or est vrai dès que l'un est vrai."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Opérande faux ignoré",
+    "explication": "Les deux tests du second or sont faux."
+   },
+   {
+    "texte": "False True",
+    "correct": false,
+    "erreur": "Résultats inversés",
+    "explication": "Évalue chaque test de gauche à droite."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 7,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-ou_seul-2",
+  "type": "sortie",
+  "notion": "or-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 13\nprint(a > 21 or a == 13, a > 21 or a < 13)",
+  "options": [
+   {
+    "texte": "True False",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "or traité comme and",
+    "explication": "or est vrai dès que l'un est vrai."
+   },
+   {
+    "texte": "False True",
+    "correct": false,
+    "erreur": "Résultats inversés",
+    "explication": "Évalue chaque test de gauche à droite."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Opérande faux ignoré",
+    "explication": "Les deux tests du second or sont faux."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 7,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-negation-1",
+  "type": "sortie",
+  "notion": "not-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 19\nprint(not a > 16, not a == 20)",
+  "options": [
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Négation oubliée",
+    "explication": "Le premier test est vrai, donc not le rend faux."
+   },
+   {
+    "texte": "False True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Négation oubliée",
+    "explication": "not inverse le résultat du test."
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Négation appliquée deux fois",
+    "explication": "Le second test est faux, donc not le rend vrai."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-negation-2",
+  "type": "sortie",
+  "notion": "not-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 14\nprint(not a > 11, not a == 15)",
+  "options": [
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Négation appliquée deux fois",
+    "explication": "Le second test est faux, donc not le rend vrai."
+   },
+   {
+    "texte": "False True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Négation oubliée",
+    "explication": "not inverse le résultat du test."
+   },
+   {
+    "texte": "True True",
+    "correct": false,
+    "erreur": "Négation oubliée",
+    "explication": "Le premier test est vrai, donc not le rend faux."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-priorite_logique-1",
+  "type": "sortie",
+  "notion": "expression-logique",
+  "difficulte": 3,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 19\np = a > 0\nq = a == 20\nprint(p or q and q, not q or p)",
+  "options": [
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Priorité des opérateurs",
+    "explication": "Ordre : not, puis and, puis or."
+   },
+   {
+    "texte": "True True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "False True",
+    "correct": false,
+    "erreur": "Priorité des opérateurs (or avant and)",
+    "explication": "and est évalué avant or."
+   },
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Priorité des opérateurs (not appliqué à tout)",
+    "explication": "not ne porte que sur l'opérande qui le suit."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 9,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-priorite_logique-2",
+  "type": "sortie",
+  "notion": "expression-logique",
+  "difficulte": 3,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 18\np = a > 0\nq = a == 19\nprint(p or q and q, not q or p)",
+  "options": [
+   {
+    "texte": "True False",
+    "correct": false,
+    "erreur": "Priorité des opérateurs (not appliqué à tout)",
+    "explication": "not ne porte que sur l'opérande qui le suit."
+   },
+   {
+    "texte": "False True",
+    "correct": false,
+    "erreur": "Priorité des opérateurs (or avant and)",
+    "explication": "and est évalué avant or."
+   },
+   {
+    "texte": "True True",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "False False",
+    "correct": false,
+    "erreur": "Priorité des opérateurs",
+    "explication": "Ordre : not, puis and, puis or."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 9,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-division_entiere-1",
+  "type": "sortie",
+  "notion": "operateurs-mathematiques",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(25 // 6, 25 % 6)",
+  "options": [
+   {
+    "texte": "4 1",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "5 1",
+    "correct": false,
+    "erreur": "Arrondi au lieu de partie entière",
+    "explication": "// n'arrondit pas au supérieur."
+   },
+   {
+    "texte": "4.17 1",
+    "correct": false,
+    "erreur": "Confusion / et //",
+    "explication": "// garde seulement la partie entière."
+   },
+   {
+    "texte": "1 4",
+    "correct": false,
+    "erreur": "Confusion // et %",
+    "explication": "// donne le quotient, % le reste."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 10,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-division_entiere-2",
+  "type": "sortie",
+  "notion": "operateurs-mathematiques",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(21 // 4, 21 % 4)",
+  "options": [
+   {
+    "texte": "5.25 1",
+    "correct": false,
+    "erreur": "Confusion / et //",
+    "explication": "// garde seulement la partie entière."
+   },
+   {
+    "texte": "1 5",
+    "correct": false,
+    "erreur": "Confusion // et %",
+    "explication": "// donne le quotient, % le reste."
+   },
+   {
+    "texte": "6 1",
+    "correct": false,
+    "erreur": "Arrondi au lieu de partie entière",
+    "explication": "// n'arrondit pas au supérieur."
+   },
+   {
+    "texte": "5 1",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 10,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-priorite_calcul-1",
+  "type": "sortie",
+  "notion": "operateurs-mathematiques",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(6 + 2 * 8 ** 2)",
+  "options": [
+   {
+    "texte": "134",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "512",
+    "correct": false,
+    "erreur": "Priorité des opérateurs",
+    "explication": "* et ** passent avant +."
+   },
+   {
+    "texte": "38",
+    "correct": false,
+    "erreur": "Confusion ** et *",
+    "explication": "** est la puissance."
+   },
+   {
+    "texte": "262",
+    "correct": false,
+    "erreur": "Priorité des opérateurs (** après *)",
+    "explication": "** est prioritaire sur *."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 10,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-priorite_calcul-2",
+  "type": "sortie",
+  "notion": "operateurs-mathematiques",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(3 + 2 * 4 ** 2)",
+  "options": [
+   {
+    "texte": "80",
+    "correct": false,
+    "erreur": "Priorité des opérateurs",
+    "explication": "* et ** passent avant +."
+   },
+   {
+    "texte": "35",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "67",
+    "correct": false,
+    "erreur": "Priorité des opérateurs (** après *)",
+    "explication": "** est prioritaire sur *."
+   },
+   {
+    "texte": "19",
+    "correct": false,
+    "erreur": "Confusion ** et *",
+    "explication": "** est la puissance."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 10,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-auto_affectation-1",
+  "type": "sortie",
+  "notion": "raccourcis-d-auto-affectation",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "x = 6\nx += 3\nx *= 5\nprint(x)",
+  "options": [
+   {
+    "texte": "45",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "6",
+    "correct": false,
+    "erreur": "Réaffectation ignorée",
+    "explication": "+= et *= modifient x."
+   },
+   {
+    "texte": "15",
+    "correct": false,
+    "erreur": "Confusion += et =",
+    "explication": "+= part de l'ancienne valeur de x."
+   },
+   {
+    "texte": "21",
+    "correct": false,
+    "erreur": "Priorité appliquée entre deux instructions",
+    "explication": "Chaque ligne est terminée avant la suivante."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 11,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-auto_affectation-2",
+  "type": "sortie",
+  "notion": "raccourcis-d-auto-affectation",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "x = 2\nx += 5\nx *= 3\nprint(x)",
+  "options": [
+   {
+    "texte": "21",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "2",
+    "correct": false,
+    "erreur": "Réaffectation ignorée",
+    "explication": "+= et *= modifient x."
+   },
+   {
+    "texte": "15",
+    "correct": false,
+    "erreur": "Confusion += et =",
+    "explication": "+= part de l'ancienne valeur de x."
+   },
+   {
+    "texte": "17",
+    "correct": false,
+    "erreur": "Priorité appliquée entre deux instructions",
+    "explication": "Chaque ligne est terminée avant la suivante."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 11,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-indice_liste-1",
+  "type": "sortie",
+  "notion": "indice",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['poire', 'datte', 'orange', 'pomme']\nprint(l[1])",
+  "options": [
+   {
+    "texte": "poire",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "Le premier élément a l'indice 0."
+   },
+   {
+    "texte": "orange",
+    "correct": false,
+    "erreur": "Indice décalé de 1",
+    "explication": "L'indice i désigne le (i+1)-ième élément."
+   },
+   {
+    "texte": "datte",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Une erreur IndexError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "L'indice est compris entre 0 et n-1."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-indice_liste-2",
+  "type": "sortie",
+  "notion": "indice",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['datte', 'pomme', 'poire', 'kiwi']\nprint(l[2])",
+  "options": [
+   {
+    "texte": "kiwi",
+    "correct": false,
+    "erreur": "Indice décalé de 1",
+    "explication": "L'indice i désigne le (i+1)-ième élément."
+   },
+   {
+    "texte": "pomme",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "Le premier élément a l'indice 0."
+   },
+   {
+    "texte": "Une erreur IndexError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "L'indice est compris entre 0 et n-1."
+   },
+   {
+    "texte": "poire",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-indice_negatif-1",
+  "type": "sortie",
+  "notion": "indice",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['figue', 'orange', 'datte', 'kiwi', 'pomme', 'poire']\nprint(l[-2])",
+  "options": [
+   {
+    "texte": "datte",
+    "correct": false,
+    "erreur": "Signe de l'indice ignoré",
+    "explication": "Un indice négatif compte depuis la fin."
+   },
+   {
+    "texte": "pomme",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "kiwi",
+    "correct": false,
+    "erreur": "Indice négatif décalé de 1",
+    "explication": "-1 est le dernier élément, -2 l'avant-dernier."
+   },
+   {
+    "texte": "Une erreur IndexError",
+    "correct": false,
+    "erreur": "Indices négatifs inconnus",
+    "explication": "Python accepte les indices négatifs."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-indice_negatif-2",
+  "type": "sortie",
+  "notion": "indice",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['kiwi', 'poire', 'orange', 'datte', 'figue', 'pomme']\nprint(l[-2])",
+  "options": [
+   {
+    "texte": "Une erreur IndexError",
+    "correct": false,
+    "erreur": "Indices négatifs inconnus",
+    "explication": "Python accepte les indices négatifs."
+   },
+   {
+    "texte": "figue",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "datte",
+    "correct": false,
+    "erreur": "Indice négatif décalé de 1",
+    "explication": "-1 est le dernier élément, -2 l'avant-dernier."
+   },
+   {
+    "texte": "orange",
+    "correct": false,
+    "erreur": "Signe de l'indice ignoré",
+    "explication": "Un indice négatif compte depuis la fin."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-indice_hors_limites-1",
+  "type": "sortie",
+  "notion": "indice",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['poire', 'datte', 'pomme']\nprint(l[3])",
+  "options": [
+   {
+    "texte": "None",
+    "correct": false,
+    "erreur": "Absence d'erreur supposée",
+    "explication": "Un indice trop grand provoque une erreur."
+   },
+   {
+    "texte": "Une erreur IndexError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "poire",
+    "correct": false,
+    "erreur": "Liste vue comme circulaire",
+    "explication": "Python ne revient pas au début."
+   },
+   {
+    "texte": "pomme",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "Le dernier indice est n-1, ici 2."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-indice_hors_limites-2",
+  "type": "sortie",
+  "notion": "indice",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['pomme', 'poire', 'orange']\nprint(l[3])",
+  "options": [
+   {
+    "texte": "orange",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "Le dernier indice est n-1, ici 2."
+   },
+   {
+    "texte": "Une erreur IndexError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "pomme",
+    "correct": false,
+    "erreur": "Liste vue comme circulaire",
+    "explication": "Python ne revient pas au début."
+   },
+   {
+    "texte": "None",
+    "correct": false,
+    "erreur": "Absence d'erreur supposée",
+    "explication": "Un indice trop grand provoque une erreur."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-tranche-1",
+  "type": "sortie",
+  "notion": "tranches",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [16, 23, 22, 1, 5, 21]\nprint(l[1:3])",
+  "options": [
+   {
+    "texte": "[16, 23]",
+    "correct": false,
+    "erreur": "Indice décalé de 1 sur les deux bornes",
+    "explication": "Les indices commencent à 0."
+   },
+   {
+    "texte": "[23, 22]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[16, 23, 22]",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "Le premier élément a l'indice 0."
+   },
+   {
+    "texte": "[23, 22, 1]",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "La borne de fin est exclue."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-tranche-2",
+  "type": "sortie",
+  "notion": "tranches",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [6, 22, 29, 13, 9, 14]\nprint(l[1:3])",
+  "options": [
+   {
+    "texte": "[6, 22, 29]",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "Le premier élément a l'indice 0."
+   },
+   {
+    "texte": "[22, 29, 13]",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "La borne de fin est exclue."
+   },
+   {
+    "texte": "[22, 29]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[6, 22]",
+    "correct": false,
+    "erreur": "Indice décalé de 1 sur les deux bornes",
+    "explication": "Les indices commencent à 0."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-alias_liste-1",
+  "type": "sortie",
+  "notion": "listes",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = [11, 7, 13]\nb = a\nb.append(33)\nprint(a)",
+  "options": [
+   {
+    "texte": "[11, 7, 13, 33]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Mutabilité oubliée",
+    "explication": "Une liste est modifiable."
+   },
+   {
+    "texte": "[11, 7, 13]",
+    "correct": false,
+    "erreur": "Alias pris pour une copie",
+    "explication": "b = a ne copie pas : les deux noms désignent la même liste."
+   },
+   {
+    "texte": "[11, 7, 13, [33]]",
+    "correct": false,
+    "erreur": "Confusion append / liste imbriquée",
+    "explication": "append ajoute l'élément lui-même."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-alias_liste-2",
+  "type": "sortie",
+  "notion": "listes",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = [26, 28, 15]\nb = a\nb.append(35)\nprint(a)",
+  "options": [
+   {
+    "texte": "[26, 28, 15, [35]]",
+    "correct": false,
+    "erreur": "Confusion append / liste imbriquée",
+    "explication": "append ajoute l'élément lui-même."
+   },
+   {
+    "texte": "[26, 28, 15]",
+    "correct": false,
+    "erreur": "Alias pris pour une copie",
+    "explication": "b = a ne copie pas : les deux noms désignent la même liste."
+   },
+   {
+    "texte": "[26, 28, 15, 35]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": false,
+    "erreur": "Mutabilité oubliée",
+    "explication": "Une liste est modifiable."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-tri_renvoie_none-1",
+  "type": "sortie",
+  "notion": "methodes-associees-aux-listes",
+  "difficulte": 3,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [9, 2, 4, 16]\nprint(l.sort())",
+  "options": [
+   {
+    "texte": "[16, 9, 4, 2]",
+    "correct": false,
+    "erreur": "Ordre de tri inversé",
+    "explication": "sort() trie dans l'ordre croissant."
+   },
+   {
+    "texte": "None",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[2, 4, 9, 16]",
+    "correct": false,
+    "erreur": "Méthode supposée renvoyer la liste",
+    "explication": "sort() modifie la liste et renvoie None."
+   },
+   {
+    "texte": "[9, 2, 4, 16]",
+    "correct": false,
+    "erreur": "Effet de la méthode ignoré",
+    "explication": "On affiche la valeur renvoyée par sort(), pas l."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-tri_renvoie_none-2",
+  "type": "sortie",
+  "notion": "methodes-associees-aux-listes",
+  "difficulte": 3,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [2, 13, 29, 7]\nprint(l.sort())",
+  "options": [
+   {
+    "texte": "[2, 7, 13, 29]",
+    "correct": false,
+    "erreur": "Méthode supposée renvoyer la liste",
+    "explication": "sort() modifie la liste et renvoie None."
+   },
+   {
+    "texte": "None",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[29, 13, 7, 2]",
+    "correct": false,
+    "erreur": "Ordre de tri inversé",
+    "explication": "sort() trie dans l'ordre croissant."
+   },
+   {
+    "texte": "[2, 13, 29, 7]",
+    "correct": false,
+    "erreur": "Effet de la méthode ignoré",
+    "explication": "On affiche la valeur renvoyée par sort(), pas l."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-remove_ou_del-1",
+  "type": "sortie",
+  "notion": "methodes-associees-aux-listes",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [1, 5, 6, 2, 8]\nl.remove(2)\nprint(l)",
+  "options": [
+   {
+    "texte": "[1, 5, 6, 8]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[1, 5, 2, 8]",
+    "correct": false,
+    "erreur": "Confusion valeur / indice",
+    "explication": "remove() prend une valeur, del un indice."
+   },
+   {
+    "texte": "[1, 5, 6]",
+    "correct": false,
+    "erreur": "Confusion remove / pop",
+    "explication": "remove() ne retire que la valeur donnée."
+   },
+   {
+    "texte": "[1, 5, 6, 2, 8]",
+    "correct": false,
+    "erreur": "Effet de la méthode ignoré",
+    "explication": "remove() modifie la liste."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-remove_ou_del-2",
+  "type": "sortie",
+  "notion": "methodes-associees-aux-listes",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [2, 8, 3, 1, 6]\nl.remove(2)\nprint(l)",
+  "options": [
+   {
+    "texte": "[2, 8, 1, 6]",
+    "correct": false,
+    "erreur": "Confusion valeur / indice",
+    "explication": "remove() prend une valeur, del un indice."
+   },
+   {
+    "texte": "[2, 8, 3, 1, 6]",
+    "correct": false,
+    "erreur": "Effet de la méthode ignoré",
+    "explication": "remove() modifie la liste."
+   },
+   {
+    "texte": "[8, 3, 1, 6]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[8, 3, 1]",
+    "correct": false,
+    "erreur": "Confusion remove / pop",
+    "explication": "remove() ne retire que la valeur donnée."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-comprehension-1",
+  "type": "sortie",
+  "notion": "liste-par-comprehension",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [1, 7, 3, 2, 8]\nprint([x * 2 for x in l if x > 3])",
+  "options": [
+   {
+    "texte": "[14, 6, 16]",
+    "correct": false,
+    "erreur": "Confusion > et >=",
+    "explication": "L'inégalité est stricte."
+   },
+   {
+    "texte": "[14, 16]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[2, 14, 6, 4, 16]",
+    "correct": false,
+    "erreur": "Condition ignorée",
+    "explication": "Seuls les éléments vérifiant le if sont gardés."
+   },
+   {
+    "texte": "[7, 8]",
+    "correct": false,
+    "erreur": "Transformation ignorée",
+    "explication": "x * 2 est appliqué à chaque élément gardé."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-comprehension-2",
+  "type": "sortie",
+  "notion": "liste-par-comprehension",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = [5, 3, 2, 7, 8]\nprint([x * 2 for x in l if x > 5])",
+  "options": [
+   {
+    "texte": "[7, 8]",
+    "correct": false,
+    "erreur": "Transformation ignorée",
+    "explication": "x * 2 est appliqué à chaque élément gardé."
+   },
+   {
+    "texte": "[10, 6, 4, 14, 16]",
+    "correct": false,
+    "erreur": "Condition ignorée",
+    "explication": "Seuls les éléments vérifiant le if sont gardés."
+   },
+   {
+    "texte": "[10, 14, 16]",
+    "correct": false,
+    "erreur": "Confusion > et >=",
+    "explication": "L'inégalité est stricte."
+   },
+   {
+    "texte": "[14, 16]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-tuple_non_modifiable-1",
+  "type": "sortie",
+  "notion": "tuples",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "t = (29, 26, 10)\nt[0] = 37\nprint(t)",
+  "options": [
+   {
+    "texte": "(37, 26, 10)",
+    "correct": false,
+    "erreur": "Mutabilité oubliée (tuple pris pour une liste)",
+    "explication": "Un tuple n'est pas modifiable."
+   },
+   {
+    "texte": "(29, 26, 10)",
+    "correct": false,
+    "erreur": "Absence d'erreur supposée",
+    "explication": "La modification est refusée par une erreur, pas ignorée."
+   },
+   {
+    "texte": "Une erreur IndexError",
+    "correct": false,
+    "erreur": "Type d'erreur confondu",
+    "explication": "L'indice existe ; c'est la modification qui est interdite."
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 9,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-tuple_non_modifiable-2",
+  "type": "sortie",
+  "notion": "tuples",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "t = (9, 2, 11)\nt[0] = 32\nprint(t)",
+  "options": [
+   {
+    "texte": "Une erreur IndexError",
+    "correct": false,
+    "erreur": "Type d'erreur confondu",
+    "explication": "L'indice existe ; c'est la modification qui est interdite."
+   },
+   {
+    "texte": "(32, 2, 11)",
+    "correct": false,
+    "erreur": "Mutabilité oubliée (tuple pris pour une liste)",
+    "explication": "Un tuple n'est pas modifiable."
+   },
+   {
+    "texte": "(9, 2, 11)",
+    "correct": false,
+    "erreur": "Absence d'erreur supposée",
+    "explication": "La modification est refusée par une erreur, pas ignorée."
+   },
+   {
+    "texte": "Une erreur TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 9,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-chaine_non_modifiee-1",
+  "type": "sortie",
+  "notion": "chaines-de-caracteres",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "s = \"python\"\ns.upper()\nprint(s)",
+  "options": [
+   {
+    "texte": "PYTHON",
+    "correct": false,
+    "erreur": "Mutabilité oubliée (chaîne supposée modifiée)",
+    "explication": "upper() renvoie une nouvelle chaîne, s ne change pas."
+   },
+   {
+    "texte": "python",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Python",
+    "correct": false,
+    "erreur": "Confusion upper / capitalize",
+    "explication": "Et le résultat de upper() n'est pas conservé ici."
+   },
+   {
+    "texte": "None",
+    "correct": false,
+    "erreur": "Méthode supposée vider la variable",
+    "explication": "s garde sa valeur."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 11,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-chaine_non_modifiee-2",
+  "type": "sortie",
+  "notion": "chaines-de-caracteres",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "s = \"salut\"\ns.upper()\nprint(s)",
+  "options": [
+   {
+    "texte": "salut",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "None",
+    "correct": false,
+    "erreur": "Méthode supposée vider la variable",
+    "explication": "s garde sa valeur."
+   },
+   {
+    "texte": "Salut",
+    "correct": false,
+    "erreur": "Confusion upper / capitalize",
+    "explication": "Et le résultat de upper() n'est pas conservé ici."
+   },
+   {
+    "texte": "SALUT",
+    "correct": false,
+    "erreur": "Mutabilité oubliée (chaîne supposée modifiée)",
+    "explication": "upper() renvoie une nouvelle chaîne, s ne change pas."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 11,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-decoupage-1",
+  "type": "sortie",
+  "notion": "methodes-associees-aux-chaines-de-caracteres",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "s = \"datte,pomme,figue\"\nprint(s.split(\",\", 1))",
+  "options": [
+   {
+    "texte": "['datte', 'pomme,figue']",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "['datte']",
+    "correct": false,
+    "erreur": "Reste de la chaîne perdu",
+    "explication": "Le reste est gardé dans le dernier élément."
+   },
+   {
+    "texte": "['datte', 'pomme', 'figue']",
+    "correct": false,
+    "erreur": "Paramètre maxsplit ignoré",
+    "explication": "1 limite à une seule coupure."
+   },
+   {
+    "texte": "['datte,pomme', 'figue']",
+    "correct": false,
+    "erreur": "Découpage depuis la fin",
+    "explication": "split coupe à partir de la gauche."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 13,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-decoupage-2",
+  "type": "sortie",
+  "notion": "methodes-associees-aux-chaines-de-caracteres",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "s = \"figue,pomme,datte\"\nprint(s.split(\",\", 1))",
+  "options": [
+   {
+    "texte": "['figue']",
+    "correct": false,
+    "erreur": "Reste de la chaîne perdu",
+    "explication": "Le reste est gardé dans le dernier élément."
+   },
+   {
+    "texte": "['figue,pomme', 'datte']",
+    "correct": false,
+    "erreur": "Découpage depuis la fin",
+    "explication": "split coupe à partir de la gauche."
+   },
+   {
+    "texte": "['figue', 'pomme', 'datte']",
+    "correct": false,
+    "erreur": "Paramètre maxsplit ignoré",
+    "explication": "1 limite à une seule coupure."
+   },
+   {
+    "texte": "['figue', 'pomme,datte']",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 13,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-cle_existante-1",
+  "type": "sortie",
+  "notion": "dictionnaires",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "d = {'a': 11, 'b': 25}\nd['a'] = 26\nprint(d)",
+  "options": [
+   {
+    "texte": "Une erreur KeyError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "Affecter une clé ne provoque pas de KeyError."
+   },
+   {
+    "texte": "{'a': 11, 'b': 25}",
+    "correct": false,
+    "erreur": "Mutabilité oubliée",
+    "explication": "Un dictionnaire est modifiable."
+   },
+   {
+    "texte": "{'a': 11, 'b': 25, 'a': 26}",
+    "correct": false,
+    "erreur": "Clé supposée dupliquée",
+    "explication": "Une clé est unique : sa valeur est remplacée."
+   },
+   {
+    "texte": "{'a': 26, 'b': 25}",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 15,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-cle_existante-2",
+  "type": "sortie",
+  "notion": "dictionnaires",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "d = {'a': 12, 'b': 20}\nd['a'] = 2\nprint(d)",
+  "options": [
+   {
+    "texte": "{'a': 12, 'b': 20, 'a': 2}",
+    "correct": false,
+    "erreur": "Clé supposée dupliquée",
+    "explication": "Une clé est unique : sa valeur est remplacée."
+   },
+   {
+    "texte": "Une erreur KeyError",
+    "correct": false,
+    "erreur": "Erreur imaginée",
+    "explication": "Affecter une clé ne provoque pas de KeyError."
+   },
+   {
+    "texte": "{'a': 2, 'b': 20}",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "{'a': 12, 'b': 20}",
+    "correct": false,
+    "erreur": "Mutabilité oubliée",
+    "explication": "Un dictionnaire est modifiable."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 15,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-parcours_dictionnaire-1",
+  "type": "sortie",
+  "notion": "parcourir-un-dictionnaire",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "d = {'a': 25, 'b': 5}\nfor e in d:\n    print(e, end=' ')",
+  "options": [
+   {
+    "texte": "0 1",
+    "correct": false,
+    "erreur": "Dictionnaire vu comme une liste indexée",
+    "explication": "Un dictionnaire n'a pas d'indices."
+   },
+   {
+    "texte": "a b",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "('a', 25) ('b', 5)",
+    "correct": false,
+    "erreur": "Confusion avec items()",
+    "explication": "Il faudrait d.items() pour les couples."
+   },
+   {
+    "texte": "25 5",
+    "correct": false,
+    "erreur": "Confusion clé / valeur",
+    "explication": "Le parcours direct donne les clés."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 15,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-parcours_dictionnaire-2",
+  "type": "sortie",
+  "notion": "parcourir-un-dictionnaire",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "d = {'a': 5, 'b': 3}\nfor e in d:\n    print(e, end=' ')",
+  "options": [
+   {
+    "texte": "a b",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "0 1",
+    "correct": false,
+    "erreur": "Dictionnaire vu comme une liste indexée",
+    "explication": "Un dictionnaire n'a pas d'indices."
+   },
+   {
+    "texte": "('a', 5) ('b', 3)",
+    "correct": false,
+    "erreur": "Confusion avec items()",
+    "explication": "Il faudrait d.items() pour les couples."
+   },
+   {
+    "texte": "5 3",
+    "correct": false,
+    "erreur": "Confusion clé / valeur",
+    "explication": "Le parcours direct donne les clés."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 15,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-doublons-1",
+  "type": "sortie",
+  "notion": "ensembles",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "e = set([21, 22, 21, 11, 21])\nprint(len(e))",
+  "options": [
+   {
+    "texte": "2",
+    "correct": false,
+    "erreur": "Valeurs répétées supprimées entièrement",
+    "explication": "La valeur répétée est gardée une fois."
+   },
+   {
+    "texte": "4",
+    "correct": false,
+    "erreur": "Un seul doublon retiré",
+    "explication": "Tous les doublons sont retirés."
+   },
+   {
+    "texte": "5",
+    "correct": false,
+    "erreur": "Doublons conservés",
+    "explication": "Un ensemble ne garde qu'un exemplaire de chaque valeur."
+   },
+   {
+    "texte": "3",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 16,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-doublons-2",
+  "type": "sortie",
+  "notion": "ensembles",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "e = set([13, 15, 13, 14, 13])\nprint(len(e))",
+  "options": [
+   {
+    "texte": "2",
+    "correct": false,
+    "erreur": "Valeurs répétées supprimées entièrement",
+    "explication": "La valeur répétée est gardée une fois."
+   },
+   {
+    "texte": "5",
+    "correct": false,
+    "erreur": "Doublons conservés",
+    "explication": "Un ensemble ne garde qu'un exemplaire de chaque valeur."
+   },
+   {
+    "texte": "3",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "4",
+    "correct": false,
+    "erreur": "Un seul doublon retiré",
+    "explication": "Tous les doublons sont retirés."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 16,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-longueur-1",
+  "type": "sortie",
+  "notion": "len",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(len(\"variable 1\"))",
+  "options": [
+   {
+    "texte": "2",
+    "correct": false,
+    "erreur": "Confusion caractères / mots",
+    "explication": "len() compte les caractères d'une chaîne."
+   },
+   {
+    "texte": "11",
+    "correct": false,
+    "erreur": "Guillemets comptés ou décalage de 1",
+    "explication": "On compte exactement les caractères."
+   },
+   {
+    "texte": "10",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "9",
+    "correct": false,
+    "erreur": "Espace non compté",
+    "explication": "L'espace est un caractère."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 18,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-longueur-2",
+  "type": "sortie",
+  "notion": "len",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(len(\"python 1\"))",
+  "options": [
+   {
+    "texte": "9",
+    "correct": false,
+    "erreur": "Guillemets comptés ou décalage de 1",
+    "explication": "On compte exactement les caractères."
+   },
+   {
+    "texte": "8",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "7",
+    "correct": false,
+    "erreur": "Espace non compté",
+    "explication": "L'espace est un caractère."
+   },
+   {
+    "texte": "2",
+    "correct": false,
+    "erreur": "Confusion caractères / mots",
+    "explication": "len() compte les caractères d'une chaîne."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 18,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-max_dictionnaire-1",
+  "type": "sortie",
+  "notion": "max-min-et-sum",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "d = {1: 50, 4: 20}\nprint(max(d), sum(d))",
+  "options": [
+   {
+    "texte": "4 70",
+    "correct": false,
+    "erreur": "Confusion clé / valeur",
+    "explication": "sum additionne aussi les clés."
+   },
+   {
+    "texte": "1 5",
+    "correct": false,
+    "erreur": "Clé de la plus grande valeur",
+    "explication": "max compare les clés elles-mêmes."
+   },
+   {
+    "texte": "50 70",
+    "correct": false,
+    "erreur": "Confusion clé / valeur",
+    "explication": "Par défaut, max et sum travaillent sur les clés."
+   },
+   {
+    "texte": "4 5",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 19,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-max_dictionnaire-2",
+  "type": "sortie",
+  "notion": "max-min-et-sum",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "d = {3: 50, 7: 20}\nprint(max(d), sum(d))",
+  "options": [
+   {
+    "texte": "50 70",
+    "correct": false,
+    "erreur": "Confusion clé / valeur",
+    "explication": "Par défaut, max et sum travaillent sur les clés."
+   },
+   {
+    "texte": "7 70",
+    "correct": false,
+    "erreur": "Confusion clé / valeur",
+    "explication": "sum additionne aussi les clés."
+   },
+   {
+    "texte": "7 10",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "3 10",
+    "correct": false,
+    "erreur": "Clé de la plus grande valeur",
+    "explication": "max compare les clés elles-mêmes."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 19,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-bornes_range-1",
+  "type": "sortie",
+  "notion": "range",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(list(range(2, 8, 2)))",
+  "options": [
+   {
+    "texte": "[2, 4, 6]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[0, 2, 4, 6]",
+    "correct": false,
+    "erreur": "Valeur de début ignorée",
+    "explication": "Le premier paramètre est la valeur de début."
+   },
+   {
+    "texte": "[2, 4, 6, 8]",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "La valeur d'arrêt est exclue."
+   },
+   {
+    "texte": "[2, 3, 4, 5, 6, 7]",
+    "correct": false,
+    "erreur": "Pas ignoré",
+    "explication": "Le troisième paramètre est le pas."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 21,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-bornes_range-2",
+  "type": "sortie",
+  "notion": "range",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "print(list(range(1, 7, 2)))",
+  "options": [
+   {
+    "texte": "[1, 2, 3, 4, 5, 6]",
+    "correct": false,
+    "erreur": "Pas ignoré",
+    "explication": "Le troisième paramètre est le pas."
+   },
+   {
+    "texte": "[1, 3, 5]",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "[0, 2, 4, 6]",
+    "correct": false,
+    "erreur": "Valeur de début ignorée",
+    "explication": "Le premier paramètre est la valeur de début."
+   },
+   {
+    "texte": "[1, 3, 5, 7]",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "La valeur d'arrêt est exclue."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 21,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-hors_de_la_boucle-1",
+  "type": "sortie",
+  "notion": "indentation",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "for i in range(3):\n    x = i\nprint(\"fin\", x)",
+  "options": [
+   {
+    "texte": "fin 2",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "fin 0",
+    "correct": false,
+    "erreur": "Boucle arrêtée au premier tour",
+    "explication": "x garde la valeur du dernier tour."
+   },
+   {
+    "texte": "fin 3",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "range(3) s'arrête à 2."
+   },
+   {
+    "texte": "fin 0 fin 1 fin 2",
+    "correct": false,
+    "erreur": "Indentation ignorée (ligne vue dans la boucle)",
+    "explication": "print n'est pas indenté : il s'exécute une fois, après la boucle."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-hors_de_la_boucle-2",
+  "type": "sortie",
+  "notion": "indentation",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "for i in range(4):\n    x = i\nprint(\"fin\", x)",
+  "options": [
+   {
+    "texte": "fin 3",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "fin 0",
+    "correct": false,
+    "erreur": "Boucle arrêtée au premier tour",
+    "explication": "x garde la valeur du dernier tour."
+   },
+   {
+    "texte": "fin 4",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "range(4) s'arrête à 3."
+   },
+   {
+    "texte": "fin 0 fin 1 fin 2 fin 3",
+    "correct": false,
+    "erreur": "Indentation ignorée (ligne vue dans la boucle)",
+    "explication": "print n'est pas indenté : il s'exécute une fois, après la boucle."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-deux_if-1",
+  "type": "sortie",
+  "notion": "if-structures-conditionnelles",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 16\nif a > 5:\n    print(\"A\", end=\" \")\nif a > 10:\n    print(\"B\", end=\" \")\nprint(\"C\")",
+  "options": [
+   {
+    "texte": "A B C",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "A B",
+    "correct": false,
+    "erreur": "Indentation ignorée",
+    "explication": "La dernière ligne n'est pas dans le if : elle s'exécute toujours."
+   },
+   {
+    "texte": "B C",
+    "correct": false,
+    "erreur": "Seule la condition la plus forte retenue",
+    "explication": "La première condition est vraie aussi."
+   },
+   {
+    "texte": "A C",
+    "correct": false,
+    "erreur": "if successifs confondus avec elif",
+    "explication": "Ce sont deux if indépendants : les deux sont testés."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-deux_if-2",
+  "type": "sortie",
+  "notion": "if-structures-conditionnelles",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 18\nif a > 5:\n    print(\"A\", end=\" \")\nif a > 10:\n    print(\"B\", end=\" \")\nprint(\"C\")",
+  "options": [
+   {
+    "texte": "A B C",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "A C",
+    "correct": false,
+    "erreur": "if successifs confondus avec elif",
+    "explication": "Ce sont deux if indépendants : les deux sont testés."
+   },
+   {
+    "texte": "A B",
+    "correct": false,
+    "erreur": "Indentation ignorée",
+    "explication": "La dernière ligne n'est pas dans le if : elle s'exécute toujours."
+   },
+   {
+    "texte": "B C",
+    "correct": false,
+    "erreur": "Seule la condition la plus forte retenue",
+    "explication": "La première condition est vraie aussi."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-si_sinon-1",
+  "type": "sortie",
+  "notion": "if-else",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 14\nif a > 14:\n    print(\"X\", end=\" \")\nelse:\n    print(\"Y\", end=\" \")\nprint(\"Z\")",
+  "options": [
+   {
+    "texte": "X Y Z",
+    "correct": false,
+    "erreur": "Les deux branches exécutées",
+    "explication": "Une seule des deux branches s'exécute."
+   },
+   {
+    "texte": "Y",
+    "correct": false,
+    "erreur": "Suite du programme oubliée",
+    "explication": "La dernière ligne est hors du else."
+   },
+   {
+    "texte": "Y Z",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "X Z",
+    "correct": false,
+    "erreur": "Confusion > et >=",
+    "explication": "a n'est pas strictement supérieur à lui-même."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-si_sinon-2",
+  "type": "sortie",
+  "notion": "if-else",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 9\nif a > 9:\n    print(\"X\", end=\" \")\nelse:\n    print(\"Y\", end=\" \")\nprint(\"Z\")",
+  "options": [
+   {
+    "texte": "X Y Z",
+    "correct": false,
+    "erreur": "Les deux branches exécutées",
+    "explication": "Une seule des deux branches s'exécute."
+   },
+   {
+    "texte": "X Z",
+    "correct": false,
+    "erreur": "Confusion > et >=",
+    "explication": "a n'est pas strictement supérieur à lui-même."
+   },
+   {
+    "texte": "Y Z",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Y",
+    "correct": false,
+    "erreur": "Suite du programme oubliée",
+    "explication": "La dernière ligne est hors du else."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-si_sinon_si-1",
+  "type": "sortie",
+  "notion": "if-elif",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 19\nif a > 5:\n    print(\"A\", end=\" \")\nelif a > 10:\n    print(\"B\", end=\" \")\nprint(\"C\")",
+  "options": [
+   {
+    "texte": "A B C",
+    "correct": false,
+    "erreur": "elif confondu avec if",
+    "explication": "Dès qu'une branche est prise, les elif sont ignorés."
+   },
+   {
+    "texte": "B C",
+    "correct": false,
+    "erreur": "Seule la condition la plus forte retenue",
+    "explication": "La première condition vraie l'emporte."
+   },
+   {
+    "texte": "A C",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "A",
+    "correct": false,
+    "erreur": "Suite du programme oubliée",
+    "explication": "La dernière ligne est hors du bloc."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-si_sinon_si-2",
+  "type": "sortie",
+  "notion": "if-elif",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "a = 12\nif a > 5:\n    print(\"A\", end=\" \")\nelif a > 10:\n    print(\"B\", end=\" \")\nprint(\"C\")",
+  "options": [
+   {
+    "texte": "A C",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "A",
+    "correct": false,
+    "erreur": "Suite du programme oubliée",
+    "explication": "La dernière ligne est hors du bloc."
+   },
+   {
+    "texte": "A B C",
+    "correct": false,
+    "erreur": "elif confondu avec if",
+    "explication": "Dès qu'une branche est prise, les elif sont ignorés."
+   },
+   {
+    "texte": "B C",
+    "correct": false,
+    "erreur": "Seule la condition la plus forte retenue",
+    "explication": "La première condition vraie l'emporte."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-somme_boucle-1",
+  "type": "sortie",
+  "notion": "boucles-for",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "s = 0\nfor i in range(4):\n    s = s + i\nprint(s)",
+  "options": [
+   {
+    "texte": "10",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "range(4) s'arrête à 3."
+   },
+   {
+    "texte": "3",
+    "correct": false,
+    "erreur": "Accumulation oubliée",
+    "explication": "s garde la somme des tours précédents."
+   },
+   {
+    "texte": "4",
+    "correct": false,
+    "erreur": "Confusion somme / nombre de tours",
+    "explication": "On ajoute i, pas 1."
+   },
+   {
+    "texte": "6",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-somme_boucle-2",
+  "type": "sortie",
+  "notion": "boucles-for",
+  "difficulte": 1,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "s = 0\nfor i in range(6):\n    s = s + i\nprint(s)",
+  "options": [
+   {
+    "texte": "21",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "range(6) s'arrête à 5."
+   },
+   {
+    "texte": "15",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "6",
+    "correct": false,
+    "erreur": "Confusion somme / nombre de tours",
+    "explication": "On ajoute i, pas 1."
+   },
+   {
+    "texte": "5",
+    "correct": false,
+    "erreur": "Accumulation oubliée",
+    "explication": "s garde la somme des tours précédents."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 4,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-iteration_indices-1",
+  "type": "sortie",
+  "notion": "iteration-sur-les-indices",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['datte', 'orange', 'kiwi']\nfor i in range(len(l)):\n    print(i, end=' ')",
+  "options": [
+   {
+    "texte": "datte orange kiwi",
+    "correct": false,
+    "erreur": "Confusion indice / élément",
+    "explication": "i est l'indice ; l'élément serait l[i]."
+   },
+   {
+    "texte": "1 2 3",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "range commence à 0."
+   },
+   {
+    "texte": "0 1 2 3",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "Le dernier indice est len(l) - 1."
+   },
+   {
+    "texte": "0 1 2",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-iteration_indices-2",
+  "type": "sortie",
+  "notion": "iteration-sur-les-indices",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "l = ['orange', 'datte', 'figue']\nfor i in range(len(l)):\n    print(i, end=' ')",
+  "options": [
+   {
+    "texte": "0 1 2 3",
+    "correct": false,
+    "erreur": "Borne de fin incluse",
+    "explication": "Le dernier indice est len(l) - 1."
+   },
+   {
+    "texte": "0 1 2",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "orange datte figue",
+    "correct": false,
+    "erreur": "Confusion indice / élément",
+    "explication": "i est l'indice ; l'élément serait l[i]."
+   },
+   {
+    "texte": "1 2 3",
+    "correct": false,
+    "erreur": "Indice décalé de 1 (compter à partir de 1)",
+    "explication": "range commence à 0."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-apres_while-1",
+  "type": "sortie",
+  "notion": "boucles-while",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "i = 1\nwhile i <= 7:\n    i = i + 1\nprint(i)",
+  "options": [
+   {
+    "texte": "9",
+    "correct": false,
+    "erreur": "Un tour de trop",
+    "explication": "À i = 8 la condition est fausse."
+   },
+   {
+    "texte": "1",
+    "correct": false,
+    "erreur": "Mise à jour ignorée",
+    "explication": "i augmente à chaque tour."
+   },
+   {
+    "texte": "8",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "7",
+    "correct": false,
+    "erreur": "Dernier tour oublié",
+    "explication": "Avec i = 7 la condition est encore vraie : un tour de plus."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 6,
+  "etat": "brouillon"
+ },
+ {
+  "id": "sortie-apres_while-2",
+  "type": "sortie",
+  "notion": "boucles-while",
+  "difficulte": 2,
+  "enonce": "Qu'affiche ce programme ?",
+  "code": "i = 1\nwhile i <= 5:\n    i = i + 1\nprint(i)",
+  "options": [
+   {
+    "texte": "1",
+    "correct": false,
+    "erreur": "Mise à jour ignorée",
+    "explication": "i augmente à chaque tour."
+   },
+   {
+    "texte": "6",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "5",
+    "correct": false,
+    "erreur": "Dernier tour oublié",
+    "explication": "Avec i = 5 la condition est encore vraie : un tour de plus."
+   },
+   {
+    "texte": "7",
+    "correct": false,
+    "erreur": "Un tour de trop",
+    "explication": "À i = 6 la condition est fausse."
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 6,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-1",
+  "type": "erreur",
+  "notion": "variable",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "for=10",
+  "options": [
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "TypeError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / TypeError",
+    "explication": "TypeError : l'opération n'est pas permise pour ce type. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-2",
+  "type": "erreur",
+  "notion": "variable",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "3=4",
+  "options": [
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-3",
+  "type": "erreur",
+  "notion": "conversions-de-type",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "#Exemple2\nvarStrInt='-6.6'\nvarStrIntToInt=int(varStrInt)\nprint(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\nvarStrInt",
+  "options": [
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion ValueError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. ValueError : le type convient mais pas la valeur."
+   },
+   {
+    "texte": "TypeError",
+    "correct": false,
+    "erreur": "Confusion ValueError / TypeError",
+    "explication": "TypeError : l'opération n'est pas permise pour ce type. ValueError : le type convient mais pas la valeur."
+   },
+   {
+    "texte": "ValueError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion ValueError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. ValueError : le type convient mais pas la valeur."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 6,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-4",
+  "type": "erreur",
+  "notion": "input",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "varNom=input(\"Saisir votre nom : \")\nprint(type(varNom))\nvarAge=input(\"Saisir votre Age : \")\nprint(type(varAge))\nprint(\"Votre années de naissance est :\", 2020-varAge)",
+  "options": [
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion TypeError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion TypeError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "SyntaxError",
+    "correct": false,
+    "erreur": "Confusion TypeError / SyntaxError",
+    "explication": "SyntaxError : l'écriture ne respecte pas la grammaire de Python. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 9,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-5",
+  "type": "erreur",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "a=6\nb=5\nc=8\nprint('a==b',a==b)\na=c\nprint('la valeur de a est',a)\nprint('a=b',a=b)",
+  "options": [
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion TypeError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion TypeError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion TypeError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. TypeError : l'opération n'est pas permise pour ce type."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-6",
+  "type": "erreur",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "print(5=<6)",
+  "options": [
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-7",
+  "type": "erreur",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "print(5=>6)",
+  "options": [
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-8",
+  "type": "erreur",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "print(5=!6)",
+  "options": [
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-9",
+  "type": "erreur",
+  "notion": "comparaison-des-valeurs-numeriques",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "print(5=6)",
+  "options": [
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 3,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-10",
+  "type": "erreur",
+  "notion": "tuples",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "listAnimaux = ['girafe ', 'tigre ', 'singe ', 'souris ']\nprint(listAnimaux)\nlistAnimaux[1]='lion'\nprint(listAnimaux)\ntupleAnimaux = ('girafe ', 'tigre ', 'singe ', 'souris ')\nprint(tupleAnimaux)\ntupleAnimaux[1]='lion'\nprint(tupleAnimaux)",
+  "options": [
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion TypeError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion TypeError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion TypeError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. TypeError : l'opération n'est pas permise pour ce type."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 10,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-11",
+  "type": "erreur",
+  "notion": "declaration-de-chaines-de-caracteres",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "maChaine =\"Banjour\"\n#on souhaite corriger l'erreur par remplacer \"a\" par \"o\"\nprint(maChaine[1])\nmaChaine[1]=\"o\"\nprint(maChaine)",
+  "options": [
+   {
+    "texte": "TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion TypeError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion TypeError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion TypeError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. TypeError : l'opération n'est pas permise pour ce type."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 12,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-12",
+  "type": "erreur",
+  "notion": "caracteres-speciaux",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "machaine='c'est une chaine'\nprint(machaine)",
+  "options": [
+   {
+    "texte": "SyntaxError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   },
+   {
+    "texte": "TypeError",
+    "correct": false,
+    "erreur": "Confusion SyntaxError / TypeError",
+    "explication": "TypeError : l'opération n'est pas permise pour ce type. SyntaxError : l'écriture ne respecte pas la grammaire de Python."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 13,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-13",
+  "type": "erreur",
+  "notion": "max-min-et-sum",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "#Exemple 1\nMaliste1=(1,3,4,\"bon\",\"voiture\")\nprint(\"Pour la liste {} max={} min={} sum={}\".format(Maliste1,max(Maliste1),min(Maliste1),sum(Maliste1)))",
+  "options": [
+   {
+    "texte": "ValueError",
+    "correct": false,
+    "erreur": "Confusion TypeError / ValueError",
+    "explication": "ValueError : le type convient mais pas la valeur. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion TypeError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion TypeError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. TypeError : l'opération n'est pas permise pour ce type."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 19,
+  "etat": "brouillon"
+ },
+ {
+  "id": "erreur-14",
+  "type": "erreur",
+  "notion": "max-min-et-sum",
+  "difficulte": 2,
+  "enonce": "Ce programme du cours provoque une erreur. Laquelle ?",
+  "code": "MaListe=[1,3,0,5.3,3.4]\nMonTuple=tuple(MaListe)\nMaChaine=\"Bonjour\"\nMonDictionnaire=dict(enumerate(MaListe))\nMonEnsemble=set(MaListe)\nprint(\"Pour le tuple {} max={} min={} sum={}\".format(MonTuple,max(MonTuple),min(MonTuple),sum(MonTuple)))\nprint(\"Pour le dictionnaire {} max={} min={} sum={}\".format(MonDictionnaire,max(MonDictionnaire),min(MonDictionnaire),sum(MonDictionnaire)))\nprint(\"Pour l'ensemble {} max={} min={} sum={}\".format(MonEnsemble,max(MonEnsemble),min(MonEnsemble),sum(MonEnsemble)))\nprint(\"Pour la chaine {} max={} min={}\".format(MaChaine,max(MaChaine),min(MaChaine)))\nprint(\"Pour la chaine {} sum={}\".format(MaChaine,sum(MaChaine)))",
+  "options": [
+   {
+    "texte": "KeyError",
+    "correct": false,
+    "erreur": "Confusion TypeError / KeyError",
+    "explication": "KeyError : la clé n'existe pas dans le dictionnaire. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "TypeError",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "IndexError",
+    "correct": false,
+    "erreur": "Confusion TypeError / IndexError",
+    "explication": "IndexError : l'indice est hors des limites. TypeError : l'opération n'est pas permise pour ce type."
+   },
+   {
+    "texte": "NameError",
+    "correct": false,
+    "erreur": "Confusion TypeError / NameError",
+    "explication": "NameError : une variable est utilisée sans avoir été définie. TypeError : l'opération n'est pas permise pour ce type."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 20,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-affectation",
+  "type": "definition",
+  "notion": "affectation",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« La syntaxe générale de l’instruction d’____ est : V = expression où v est une variable. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Affectation",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Print()",
+    "correct": false,
+    "erreur": "Confusion avec « Print() »",
+    "explication": "« Print() » : A l’aide de la fonction print(), le développeur peut afficher des messages ou le contenu de variable, essentiellement, sur écran."
+   },
+   {
+    "texte": "Input()",
+    "correct": false,
+    "erreur": "Confusion avec « Input() »",
+    "explication": "« Input() » : La fonction input() admet entre les parenthèses, comme paramètre, une chaine de caractères."
+   },
+   {
+    "texte": "Instructions de base sur les variables",
+    "correct": false,
+    "erreur": "Confusion avec « Instructions de base sur les variables »",
+    "explication": "« Instructions de base sur les variables » : Lorsqu’on parle de variable, on parle généralement de deux catégories d’opération : La modification et la consultation."
+   }
+  ],
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-operateurs-relationnels",
+  "type": "definition",
+  "notion": "operateurs-relationnels",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Les ____ vérifient les relations entre plusieurs variables, comme vérifier si elles sont égales ou si l’une est supérieure à une autre. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Comparaison des valeurs non numériques",
+    "correct": false,
+    "erreur": "Confusion avec « Comparaison des valeurs non numériques »",
+    "explication": "« Comparaison des valeurs non numériques » : En Python, il est possible de comparer également les chaînes de caractères."
+   },
+   {
+    "texte": "Comparaison des valeurs numériques",
+    "correct": false,
+    "erreur": "Confusion avec « Comparaison des valeurs numériques »",
+    "explication": "« Comparaison des valeurs numériques » : Pour comparer des valeurs numériques, la syntaxe est très simples."
+   },
+   {
+    "texte": "Opérateurs relationnels",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Opérateurs logiques",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs logiques »",
+    "explication": "« Opérateurs logiques » : Certains opérateurs logiques sont utilisés pour des comparaisons (Opérateurs relationnels)."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-and-operateurs-booleens",
+  "type": "definition",
+  "notion": "and-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« L’opérateur ____ agit sur deux valeurs booléennes (True ou False) et prend la valeur True si et seulement si les deux sont True. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Opérateurs logiques",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs logiques »",
+    "explication": "« Opérateurs logiques » : Certains opérateurs logiques sont utilisés pour des comparaisons (Opérateurs relationnels)."
+   },
+   {
+    "texte": "and (opérateurs booléens)",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Opérateurs relationnels",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs relationnels »",
+    "explication": "« Opérateurs relationnels » : Les opérateurs relationnels vérifient les relations entre plusieurs variables, comme vérifier si elles sont égales ou si l’une est supérieure à une autre."
+   },
+   {
+    "texte": "Expression Logique",
+    "correct": false,
+    "erreur": "Confusion avec « Expression Logique »",
+    "explication": "« Expression Logique » : Une expression logique est une combinaisons d’opérandes (variable ou constante) et d’opérateurs logiques."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 5,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-or-operateurs-booleens",
+  "type": "definition",
+  "notion": "or-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« L’opérateur ____ agit sur deux valeurs booléennes (True ou False) et prend la valeur True si et seulement si au moins une est True. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Opérateurs relationnels",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs relationnels »",
+    "explication": "« Opérateurs relationnels » : Les opérateurs relationnels vérifient les relations entre plusieurs variables, comme vérifier si elles sont égales ou si l’une est supérieure à une autre."
+   },
+   {
+    "texte": "Opérateurs logiques",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs logiques »",
+    "explication": "« Opérateurs logiques » : Certains opérateurs logiques sont utilisés pour des comparaisons (Opérateurs relationnels)."
+   },
+   {
+    "texte": "Parenthèses",
+    "correct": false,
+    "erreur": "Confusion avec « Parenthèses »",
+    "explication": "« Parenthèses » : Les parenthèses sont plus prioritaires."
+   },
+   {
+    "texte": "or (opérateurs booléens)",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 7,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-not-operateurs-booleens",
+  "type": "definition",
+  "notion": "not-operateurs-booleens",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« L’opérateur ____ agit sur une valeur booléenne (True ou False) et l’évalue à la valeur opposée (False devient True et True devient False). »",
+  "code": "",
+  "options": [
+   {
+    "texte": "not (opérateurs booléens)",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Expression Logique",
+    "correct": false,
+    "erreur": "Confusion avec « Expression Logique »",
+    "explication": "« Expression Logique » : Une expression logique est une combinaisons d’opérandes (variable ou constante) et d’opérateurs logiques."
+   },
+   {
+    "texte": "Opérateurs logiques",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs logiques »",
+    "explication": "« Opérateurs logiques » : Certains opérateurs logiques sont utilisés pour des comparaisons (Opérateurs relationnels)."
+   },
+   {
+    "texte": "Opérateurs relationnels",
+    "correct": false,
+    "erreur": "Confusion avec « Opérateurs relationnels »",
+    "explication": "« Opérateurs relationnels » : Les opérateurs relationnels vérifient les relations entre plusieurs variables, comme vérifier si elles sont égales ou si l’une est supérieure à une autre."
+   }
+  ],
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "page": 8,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-mutabilite",
+  "type": "definition",
+  "notion": "mutabilite",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« L’idée de ____ en Python consiste au fait que la valeur d’une variable peut ou non être modifiée après la déclaration. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Indice",
+    "correct": false,
+    "erreur": "Confusion avec « Indice »",
+    "explication": "« Indice » : Ce numéro est appelé indice (ou index)."
+   },
+   {
+    "texte": "Listes",
+    "correct": false,
+    "erreur": "Confusion avec « Listes »",
+    "explication": "« Listes » : Une liste est une séquence d’élément mutable."
+   },
+   {
+    "texte": "Mutabilité",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Opérations sur les listes",
+    "correct": false,
+    "erreur": "Confusion avec « Opérations sur les listes »",
+    "explication": "« Opérations sur les listes » : Tout comme les chaînes de caractères, les listes supportent l’opérateur + de concaténation, ainsi que l’opérateur * pour la duplication :"
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-sequences",
+  "type": "definition",
+  "notion": "sequences",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Par définition une ____ est une succession d’éléments. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Indice",
+    "correct": false,
+    "erreur": "Confusion avec « Indice »",
+    "explication": "« Indice » : Ce numéro est appelé indice (ou index)."
+   },
+   {
+    "texte": "Séquences",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Listes",
+    "correct": false,
+    "erreur": "Confusion avec « Listes »",
+    "explication": "« Listes » : Une liste est une séquence d’élément mutable."
+   },
+   {
+    "texte": "Opérations sur les listes",
+    "correct": false,
+    "erreur": "Confusion avec « Opérations sur les listes »",
+    "explication": "« Opérations sur les listes » : Tout comme les chaînes de caractères, les listes supportent l’opérateur + de concaténation, ainsi que l’opérateur * pour la duplication :"
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-listes",
+  "type": "definition",
+  "notion": "listes",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Une ____ est une séquence d’élément mutable. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Indice",
+    "correct": false,
+    "erreur": "Confusion avec « Indice »",
+    "explication": "« Indice » : Ce numéro est appelé indice (ou index)."
+   },
+   {
+    "texte": "Listes",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Tranches",
+    "correct": false,
+    "erreur": "Confusion avec « Tranches »",
+    "explication": "« Tranches » : On dit alors qu’on récupère une tranche de la liste."
+   },
+   {
+    "texte": "Tuples",
+    "correct": false,
+    "erreur": "Confusion avec « Tuples »",
+    "explication": "« Tuples » : Un tuple est une séquence d’élément non mutable."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-tuples",
+  "type": "definition",
+  "notion": "tuples",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Un ____ est une séquence d’élément non mutable. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Tuples",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Caractères spéciaux",
+    "correct": false,
+    "erreur": "Confusion avec « Caractères spéciaux »",
+    "explication": "« Caractères spéciaux » : Il existe certains caractères spéciaux comme ”\\n” que nous avons déjà vu (pour le retour à la ligne)."
+   },
+   {
+    "texte": "Déclaration de chaines de caractères",
+    "correct": false,
+    "erreur": "Confusion avec « Déclaration de chaines de caractères »",
+    "explication": "« Déclaration de chaines de caractères » : Python offre quatre syntaxes pour la déclaration de chaine de caractère :"
+   },
+   {
+    "texte": "Dictionnaires",
+    "correct": false,
+    "erreur": "Confusion avec « Dictionnaires »",
+    "explication": "« Dictionnaires » : Un dictionnaire est une structure de données permettant de stocker des couples cle : valeur, avec un accès très rapide à la valeur à partir de la clé, la clé ne pouvant être présente qu’une seule fois dans le dictionnaire."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 9,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-dictionnaires",
+  "type": "definition",
+  "notion": "dictionnaires",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Un ____ est une structure de données permettant de stocker des couples cle : valeur, avec un accès très rapide à la valeur à partir de la clé, la clé ne pouvant être présente qu’une seule fois dans le ____. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Indice",
+    "correct": false,
+    "erreur": "Confusion avec « Indice »",
+    "explication": "« Indice » : Ce numéro est appelé indice (ou index)."
+   },
+   {
+    "texte": "Listes",
+    "correct": false,
+    "erreur": "Confusion avec « Listes »",
+    "explication": "« Listes » : Une liste est une séquence d’élément mutable."
+   },
+   {
+    "texte": "Tuples",
+    "correct": false,
+    "erreur": "Confusion avec « Tuples »",
+    "explication": "« Tuples » : Un tuple est une séquence d’élément non mutable."
+   },
+   {
+    "texte": "Dictionnaires",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 15,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-ensembles",
+  "type": "definition",
+  "notion": "ensembles",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Un ____ est une collection non ordonnée et mutable d’objets uniques. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Parcourir un dictionnaire",
+    "correct": false,
+    "erreur": "Confusion avec « Parcourir un dictionnaire »",
+    "explication": "« Parcourir un dictionnaire » : Pour l’accées à un élément d’un dictionnaire, il suffit d’utiliser la syntaxe suivante : nomDictionnaire[cle]."
+   },
+   {
+    "texte": "Dictionnaires",
+    "correct": false,
+    "erreur": "Confusion avec « Dictionnaires »",
+    "explication": "« Dictionnaires » : Un dictionnaire est une structure de données permettant de stocker des couples cle : valeur, avec un accès très rapide à la valeur à partir de la clé, la clé ne pouvant être présente qu’une seule fois dans le dictionnaire."
+   },
+   {
+    "texte": "Méthodes associées aux dictionnaires",
+    "correct": false,
+    "erreur": "Confusion avec « Méthodes associées aux dictionnaires »",
+    "explication": "« Méthodes associées aux dictionnaires » : dic.items() : Renvoie un itérable pour décrire les couples (clé,valeur)."
+   },
+   {
+    "texte": "Ensembles",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 16,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-len",
+  "type": "definition",
+  "notion": "len",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« La fonction ____ renvoie le nombre d’élément d’un itérable (liste, tuple, chaine de caractère, ensemble, dictionnaire, etc.). »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Len()",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Mutabilité",
+    "correct": false,
+    "erreur": "Confusion avec « Mutabilité »",
+    "explication": "« Mutabilité » : L’idée de mutabilité en Python consiste au fait que la valeur d’une variable peut ou non être modifiée après la déclaration."
+   },
+   {
+    "texte": "Séquences",
+    "correct": false,
+    "erreur": "Confusion avec « Séquences »",
+    "explication": "« Séquences » : Par définition une séquence est une succession d’éléments."
+   },
+   {
+    "texte": "Fonctions utiles",
+    "correct": false,
+    "erreur": "Confusion avec « Fonctions utiles »",
+    "explication": "« Fonctions utiles » : Dans ce paragraphe, nous allons voir quelques fonctions utiles lors de la manipulation des itérables."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 18,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-range",
+  "type": "definition",
+  "notion": "range",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« La fonction ____ renvoie une séquence de valeur. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Range()",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Listes",
+    "correct": false,
+    "erreur": "Confusion avec « Listes »",
+    "explication": "« Listes » : Une liste est une séquence d’élément mutable."
+   },
+   {
+    "texte": "Fonctions utiles",
+    "correct": false,
+    "erreur": "Confusion avec « Fonctions utiles »",
+    "explication": "« Fonctions utiles » : Dans ce paragraphe, nous allons voir quelques fonctions utiles lors de la manipulation des itérables."
+   },
+   {
+    "texte": "Mutabilité",
+    "correct": false,
+    "erreur": "Confusion avec « Mutabilité »",
+    "explication": "« Mutabilité » : L’idée de mutabilité en Python consiste au fait que la valeur d’une variable peut ou non être modifiée après la déclaration."
+   }
+  ],
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "page": 21,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-indentation",
+  "type": "definition",
+  "notion": "indentation",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« L’____ est l’espaces au début d’une ligne utilisé pour regrouper des blocs de code. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Boucles for",
+    "correct": false,
+    "erreur": "Confusion avec « Boucles for »",
+    "explication": "« Boucles for » : En programmation, on est souvent amené à répéter plusieurs fois une instruction."
+   },
+   {
+    "texte": "Itération sur les indices",
+    "correct": false,
+    "erreur": "Confusion avec « Itération sur les indices »",
+    "explication": "« Itération sur les indices » : Nous allons maintenant parcourir cette liste, mais cette fois par une itération sur ses indices :"
+   },
+   {
+    "texte": "If-else",
+    "correct": false,
+    "erreur": "Confusion avec « If-else »",
+    "explication": "« If-else » : La structure conditionnelle if-else est équivalente à celle en pseudo-code Si-Alors-sinon."
+   },
+   {
+    "texte": "Indentation",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 1,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-if-structures-conditionnelles",
+  "type": "definition",
+  "notion": "if-structures-conditionnelles",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« La structure conditionnelle ____ est équivalente à celle en pseudo-code Si Alors. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Boucles for",
+    "correct": false,
+    "erreur": "Confusion avec « Boucles for »",
+    "explication": "« Boucles for » : En programmation, on est souvent amené à répéter plusieurs fois une instruction."
+   },
+   {
+    "texte": "Indentation",
+    "correct": false,
+    "erreur": "Confusion avec « Indentation »",
+    "explication": "« Indentation » : L’indentation est l’espaces au début d’une ligne utilisé pour regrouper des blocs de code."
+   },
+   {
+    "texte": "Boucles et comparaisons",
+    "correct": false,
+    "erreur": "Confusion avec « Boucles et comparaisons »",
+    "explication": "« Boucles et comparaisons » : Les structures itératives permettent de boucler plusieurs fois sur certaines lignes de code."
+   },
+   {
+    "texte": "if (structures conditionnelles)",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 2,
+  "etat": "brouillon"
+ },
+ {
+  "id": "def-boucles-while",
+  "type": "definition",
+  "notion": "boucles-while",
+  "difficulte": 1,
+  "enonce": "Quel terme complète cette phrase du cours ?\n« Une autre alternative à l’instruction for couramment utilisée en informatique est la ____. »",
+  "code": "",
+  "options": [
+   {
+    "texte": "Boucles et comparaisons",
+    "correct": false,
+    "erreur": "Confusion avec « Boucles et comparaisons »",
+    "explication": "« Boucles et comparaisons » : Les structures itératives permettent de boucler plusieurs fois sur certaines lignes de code."
+   },
+   {
+    "texte": "Boucles for",
+    "correct": false,
+    "erreur": "Confusion avec « Boucles for »",
+    "explication": "« Boucles for » : En programmation, on est souvent amené à répéter plusieurs fois une instruction."
+   },
+   {
+    "texte": "Boucles while",
+    "correct": true,
+    "erreur": "",
+    "explication": ""
+   },
+   {
+    "texte": "Itération sur les indices",
+    "correct": false,
+    "erreur": "Confusion avec « Itération sur les indices »",
+    "explication": "« Itération sur les indices » : Nous allons maintenant parcourir cette liste, mais cette fois par une itération sur ses indices :"
+   }
+  ],
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "page": 6,
+  "etat": "brouillon"
+ }
+]

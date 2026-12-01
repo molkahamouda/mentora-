@@ -1,0 +1,1115 @@
+[
+ {
+  "id": "installation-de-python-sous-windows",
+  "label": "Installation de Python sous Windows",
+  "termes": [
+   "install",
+   "python",
+   "window"
+  ],
+  "chapitre": "Chapitre 1 Installation de Python",
+  "fichier": "Chapitre1.pdf",
+  "section": "1 Installation de Python sous Windows",
+  "page": 1,
+  "source": "Pour installler sous Windows, il suffit de suivre les étapes suivantes :",
+  "importance": 0.412,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 0
+ },
+ {
+  "id": "installation-de-python-portable",
+  "label": "Installation de Python Portable",
+  "termes": [
+   "install",
+   "python",
+   "portabl"
+  ],
+  "chapitre": "Chapitre 1 Installation de Python",
+  "fichier": "Chapitre1.pdf",
+  "section": "2 Installation de Python Portable",
+  "page": 2,
+  "source": "Pour installer Pyhton Portable sur une clé USB il suffit de suivre les étapes suivantes :",
+  "importance": 0.407,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 0
+ },
+ {
+  "id": "installation-de-l-envirennement-edupython",
+  "label": "Installation de l’Envirennement EduPython",
+  "termes": [
+   "install",
+   "enviren",
+   "edupython"
+  ],
+  "chapitre": "Chapitre 1 Installation de Python",
+  "fichier": "Chapitre1.pdf",
+  "section": "3 Installation de l’Envirennement EduPython",
+  "page": 2,
+  "source": "Après le telechargement de l’envirennement EduPython à partir du site ≪www.edupython.tuxfamily.org ≫, il est possible de l’installer sur machine ou bien sur clé USB.",
+  "importance": 0.121,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 2
+ },
+ {
+  "id": "installation-sur-machine",
+  "label": "Installation sur Machine",
+  "termes": [
+   "install",
+   "machin"
+  ],
+  "chapitre": "Chapitre 1 Installation de Python",
+  "fichier": "Chapitre1.pdf",
+  "section": "3.1 Installation sur Machine",
+  "page": 2,
+  "source": "L’installation sur machine est simple.",
+  "importance": 0.139,
+  "prerequis": [
+   "installation-de-l-envirennement-edupython"
+  ],
+  "niveau": 2,
+  "debloque": 0
+ },
+ {
+  "id": "installation-sur-cle-usb",
+  "label": "Installation sur Clé USB",
+  "termes": [
+   "install",
+   "cle",
+   "usb"
+  ],
+  "chapitre": "Chapitre 1 Installation de Python",
+  "fichier": "Chapitre1.pdf",
+  "section": "3.2 Installation sur Clé USB",
+  "page": 2,
+  "source": "Mais, cette fois ci, il faut changer le dossier d’installation vers la clé USB.",
+  "importance": 0.206,
+  "prerequis": [
+   "installation-de-l-envirennement-edupython"
+  ],
+  "niveau": 2,
+  "debloque": 0
+ },
+ {
+  "id": "variable",
+  "label": "Variable",
+  "termes": [
+   "variabl"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "1 Qu’est-ce qu’une variable ?",
+  "page": 1,
+  "source": "Les variables ne sont pas vraiment différentes des variables déjà rencontrées dans vos cours de mathématique.",
+  "importance": 1.0,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 42
+ },
+ {
+  "id": "types-de-variables",
+  "label": "Types de variables",
+  "termes": [
+   "typ",
+   "variabl"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "2 Les différents types de variables.",
+  "page": 4,
+  "source": "Le type d’une variable est une notion très important.",
+  "importance": 0.744,
+  "prerequis": [
+   "variable"
+  ],
+  "niveau": 2,
+  "debloque": 3
+ },
+ {
+  "id": "types-elementaires",
+  "label": "Types élémentaires",
+  "termes": [
+   "typ",
+   "elementair"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "2.1 Les types élémentaires en Python",
+  "page": 4,
+  "source": "Les types éléméntaires en Python, sont :",
+  "importance": 0.255,
+  "prerequis": [
+   "types-de-variables"
+  ],
+  "niveau": 3,
+  "debloque": 0
+ },
+ {
+  "id": "conversions-de-type",
+  "label": "Conversions de type",
+  "termes": [
+   "convers",
+   "typ"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "2.2 Conversions de type",
+  "page": 5,
+  "source": "Parfois le développeur aura besoin de convertir des valeurs ou des variables d’un type vers un autre.",
+  "importance": 0.275,
+  "prerequis": [
+   "types-de-variables"
+  ],
+  "niveau": 3,
+  "debloque": 1
+ },
+ {
+  "id": "instructions-de-base-sur-les-variables",
+  "label": "Instructions de base sur les variables",
+  "termes": [
+   "instruct",
+   "bas",
+   "variabl"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "3 Instructions de base sur les variables",
+  "page": 7,
+  "source": "Lorsqu’on parle de variable, on parle généralement de deux catégories d’opération : La modification et la consultation.",
+  "importance": 0.456,
+  "prerequis": [
+   "variable"
+  ],
+  "niveau": 2,
+  "debloque": 7
+ },
+ {
+  "id": "print",
+  "label": "Print()",
+  "termes": [
+   "print"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "3.1 Le fonction print()",
+  "page": 7,
+  "source": "A l’aide de la fonction print(), le développeur peut afficher des messages ou le contenu de variable, essentiellement, sur écran.",
+  "importance": 0.104,
+  "prerequis": [
+   "instructions-de-base-sur-les-variables"
+  ],
+  "niveau": 3,
+  "debloque": 0
+ },
+ {
+  "id": "affectation",
+  "label": "Affectation",
+  "termes": [
+   "affect"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "3.2 L’affectation",
+  "page": 8,
+  "source": "La syntaxe générale de l’instruction d’affectation est : V = expression où v est une variable.",
+  "importance": 0.235,
+  "prerequis": [
+   "instructions-de-base-sur-les-variables"
+  ],
+  "niveau": 3,
+  "debloque": 5
+ },
+ {
+  "id": "input",
+  "label": "Input()",
+  "termes": [
+   "input"
+  ],
+  "chapitre": "Chapitre 2 Les Variables",
+  "fichier": "Chapitre 2 Les Variables.pdf",
+  "section": "4 La fonction input()",
+  "page": 9,
+  "source": "La fonction input() admet entre les parenthèses, comme paramètre, une chaine de caractères.",
+  "importance": 0.05,
+  "prerequis": [
+   "conversions-de-type",
+   "affectation"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "operateurs",
+  "label": "Opérateurs",
+  "termes": [
+   "oper"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "1 Introduction",
+  "page": 1,
+  "source": "Nous rappelons qu’une opérations est une combinaison d’opérateurs et opérandes selon des règles bien définies.",
+  "importance": 0.809,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 22
+ },
+ {
+  "id": "operateurs-logiques",
+  "label": "Opérateurs logiques",
+  "termes": [
+   "oper",
+   "logiqu"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2 Opérateurs logiques",
+  "page": 1,
+  "source": "Certains opérateurs logiques sont utilisés pour des comparaisons (Opérateurs relationnels).",
+  "importance": 0.466,
+  "prerequis": [
+   "operateurs"
+  ],
+  "niveau": 2,
+  "debloque": 17
+ },
+ {
+  "id": "operateurs-relationnels",
+  "label": "Opérateurs relationnels",
+  "termes": [
+   "oper",
+   "relationnel"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.1 Opérateurs relationnels",
+  "page": 1,
+  "source": "Les opérateurs relationnels vérifient les relations entre plusieurs variables, comme vérifier si elles sont égales ou si l’une est supérieure à une autre.",
+  "importance": 0.432,
+  "prerequis": [
+   "operateurs-logiques",
+   "variable"
+  ],
+  "niveau": 3,
+  "debloque": 16
+ },
+ {
+  "id": "comparaison-des-valeurs-numeriques",
+  "label": "Comparaison des valeurs numériques",
+  "termes": [
+   "comparaison",
+   "valeur",
+   "numer"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.1.1 Comparaison des valeurs numériques",
+  "page": 1,
+  "source": "Pour comparer des valeurs numériques, la syntaxe est très simples.",
+  "importance": 0.373,
+  "prerequis": [
+   "operateurs-relationnels",
+   "affectation"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "comparaison-des-valeurs-non-numeriques",
+  "label": "Comparaison des valeurs non numériques",
+  "termes": [
+   "comparaison",
+   "valeur",
+   "non",
+   "numer"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.1.2 Comparaison des valeurs non numériques",
+  "page": 3,
+  "source": "En Python, il est possible de comparer également les chaînes de caractères.",
+  "importance": 0.343,
+  "prerequis": [
+   "operateurs-relationnels"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "operateurs-d-appartenance-et-d-identite",
+  "label": "Opérateurs d’appartenance et d’identité",
+  "termes": [
+   "oper",
+   "apparten",
+   "identit"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.1.3 Les opérateurs d’appartenance et d’identité",
+  "page": 4,
+  "source": "Parmis les opérateurs reltionnels, on distingue deux opérateurs qui ne manquent pas d’importances.",
+  "importance": 0.284,
+  "prerequis": [
+   "operateurs-relationnels"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "operateurs-booleens",
+  "label": "Opérateurs booléens",
+  "termes": [
+   "oper",
+   "booleen"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.2 Opérateurs booléens",
+  "page": 5,
+  "source": "Tandis que les opérateurs relationnels vérifient les relations entre plusieurs variables pour aboutir à des résultats booléens, les opérateurs booléens combinent des variables booléennes (True ou False) pour aboutir à des résultats booléens.",
+  "importance": 0.508,
+  "prerequis": [
+   "operateurs-relationnels"
+  ],
+  "niveau": 4,
+  "debloque": 12
+ },
+ {
+  "id": "and-operateurs-booleens",
+  "label": "and (opérateurs booléens)",
+  "termes": [
+   "and"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.2.1 And",
+  "page": 5,
+  "source": "L’opérateur and agit sur deux valeurs booléennes (True ou False) et prend la valeur True si et seulement si les deux sont True.",
+  "importance": 0.176,
+  "prerequis": [
+   "operateurs-booleens"
+  ],
+  "niveau": 5,
+  "debloque": 1
+ },
+ {
+  "id": "or-operateurs-booleens",
+  "label": "or (opérateurs booléens)",
+  "termes": [
+   "or"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.2.2 OR",
+  "page": 7,
+  "source": "L’opérateur or agit sur deux valeurs booléennes (True ou False) et prend la valeur True si et seulement si au moins une est True.",
+  "importance": 0.125,
+  "prerequis": [
+   "operateurs-booleens"
+  ],
+  "niveau": 5,
+  "debloque": 8
+ },
+ {
+  "id": "not-operateurs-booleens",
+  "label": "not (opérateurs booléens)",
+  "termes": [
+   "not"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.2.3 Not",
+  "page": 8,
+  "source": "L’opérateur not agit sur une valeur booléenne (True ou False) et l’évalue à la valeur opposée (False devient True et True devient False).",
+  "importance": 0.114,
+  "prerequis": [
+   "operateurs-booleens"
+  ],
+  "niveau": 5,
+  "debloque": 1
+ },
+ {
+  "id": "expression-logique",
+  "label": "Expression Logique",
+  "termes": [
+   "express",
+   "logiqu"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.3 Expression Logique",
+  "page": 9,
+  "source": "Une expression logique est une combinaisons d’opérandes (variable ou constante) et d’opérateurs logiques.",
+  "importance": 0.094,
+  "prerequis": [
+   "not-operateurs-booleens",
+   "and-operateurs-booleens"
+  ],
+  "niveau": 6,
+  "debloque": 0
+ },
+ {
+  "id": "parentheses",
+  "label": "Parenthèses",
+  "termes": [
+   "parenthes"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "2.3 Expression Logique",
+  "page": 9,
+  "source": "Les parenthèses sont plus prioritaires.",
+  "importance": 0.138,
+  "prerequis": [
+   "or-operateurs-booleens"
+  ],
+  "niveau": 6,
+  "debloque": 7
+ },
+ {
+  "id": "operateurs-mathematiques",
+  "label": "Opérateurs mathématiques",
+  "termes": [
+   "oper",
+   "mathemat"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "3 Opérateurs mathématiques",
+  "page": 10,
+  "source": "Les opérateurs mathématiques imitent les fonctions mathématiques de base, comme l’addition et la multiplication.",
+  "importance": 0.487,
+  "prerequis": [
+   "operateurs",
+   "affectation"
+  ],
+  "niveau": 4,
+  "debloque": 2
+ },
+ {
+  "id": "operateurs-de-base",
+  "label": "Opérateurs de base",
+  "termes": [
+   "oper",
+   "bas"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "3.1 les Opérateurs de base",
+  "page": 10,
+  "source": "Les opérateurs mathématiques de base sont l’addition, la soustraction, la multiplication et la division.",
+  "importance": 0.464,
+  "prerequis": [
+   "operateurs-mathematiques"
+  ],
+  "niveau": 5,
+  "debloque": 0
+ },
+ {
+  "id": "raccourcis-d-auto-affectation",
+  "label": "Raccourcis d’auto-affectation",
+  "termes": [
+   "raccourc",
+   "auto",
+   "affect"
+  ],
+  "chapitre": "Chapitre 3 Opérations sur les variables",
+  "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+  "section": "3.3 Raccourcis d’auto-affectation",
+  "page": 11,
+  "source": "Dans l’exemple qui suit, on verra la syntaxe fournie par Python pour les raccourcis d’auto-affectation.",
+  "importance": 0.109,
+  "prerequis": [
+   "operateurs-mathematiques"
+  ],
+  "niveau": 5,
+  "debloque": 0
+ },
+ {
+  "id": "mutabilite",
+  "label": "Mutabilité",
+  "termes": [
+   "mutabl"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "2 Mutabilité en Python",
+  "page": 1,
+  "source": "L’idée de mutabilité en Python consiste au fait que la valeur d’une variable peut ou non être modifiée après la déclaration.",
+  "importance": 0.189,
+  "prerequis": [
+   "variable"
+  ],
+  "niveau": 2,
+  "debloque": 20
+ },
+ {
+  "id": "sequences",
+  "label": "Séquences",
+  "termes": [
+   "sequenc"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3 Les séquences",
+  "page": 1,
+  "source": "Par définition une séquence est une succession d’éléments.",
+  "importance": 0.189,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 18
+ },
+ {
+  "id": "listes",
+  "label": "Listes",
+  "termes": [
+   "list"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.1 Les listes",
+  "page": 1,
+  "source": "Une liste est une séquence d’élément mutable.",
+  "importance": 0.992,
+  "prerequis": [
+   "sequences",
+   "mutabilite"
+  ],
+  "niveau": 3,
+  "debloque": 17
+ },
+ {
+  "id": "indice",
+  "label": "Indice",
+  "termes": [
+   "indic"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.1.1 Notion d’indice",
+  "page": 2,
+  "source": "Ce numéro est appelé indice (ou index).",
+  "importance": 0.267,
+  "prerequis": [
+   "listes"
+  ],
+  "niveau": 4,
+  "debloque": 9
+ },
+ {
+  "id": "operations-sur-les-listes",
+  "label": "Opérations sur les listes",
+  "termes": [
+   "oper",
+   "list"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.1.2 Opérations sur les listes",
+  "page": 3,
+  "source": "Tout comme les chaînes de caractères, les listes supportent l’opérateur + de concaténation, ainsi que l’opérateur * pour la duplication :",
+  "importance": 0.901,
+  "prerequis": [
+   "listes",
+   "operateurs"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "tranches",
+  "label": "Tranches",
+  "termes": [
+   "tranch"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.1.3 Tranches (slicing)",
+  "page": 4,
+  "source": "On dit alors qu’on récupère une tranche de la liste.",
+  "importance": 0.022,
+  "prerequis": [
+   "indice"
+  ],
+  "niveau": 5,
+  "debloque": 0
+ },
+ {
+  "id": "methodes-associees-aux-listes",
+  "label": "Méthodes associées aux listes",
+  "termes": [
+   "method",
+   "associe",
+   "list"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.1.4 Méthodes associées aux listes",
+  "page": 5,
+  "source": "Remarque : Contrairement aux autres méthodes associées aux listes, del est une instruction générale de Python, utilisable pour d’autres objets que des listes.",
+  "importance": 0.436,
+  "prerequis": [
+   "listes"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "liste-par-comprehension",
+  "label": "Liste par compréhension",
+  "termes": [
+   "list",
+   "comprehens"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.1.5 Liste par compréhension",
+  "page": 8,
+  "source": "Il est possible d’atteindre le même résultat en utilisant la technique de construction des listes par compréhension :",
+  "importance": 0.508,
+  "prerequis": [
+   "listes"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "tuples",
+  "label": "Tuples",
+  "termes": [
+   "tupl"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.2 Les tuples",
+  "page": 9,
+  "source": "Un tuple est une séquence d’élément non mutable.",
+  "importance": 0.166,
+  "prerequis": [
+   "listes",
+   "parentheses"
+  ],
+  "niveau": 7,
+  "debloque": 6
+ },
+ {
+  "id": "chaines-de-caracteres",
+  "label": "Chaines de caractères",
+  "termes": [
+   "chain",
+   "caracter"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.3 Les chaines de caractères",
+  "page": 11,
+  "source": "Une chaine de caractère est une séquence non mutable de caractère.",
+  "importance": 0.545,
+  "prerequis": [
+   "indice"
+  ],
+  "niveau": 5,
+  "debloque": 3
+ },
+ {
+  "id": "declaration-de-chaines-de-caracteres",
+  "label": "Déclaration de chaines de caractères",
+  "termes": [
+   "declar",
+   "chain",
+   "caracter"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.3.1 Déclaration de chaines de caractères",
+  "page": 11,
+  "source": "Python offre quatre syntaxes pour la déclaration de chaine de caractère :",
+  "importance": 0.388,
+  "prerequis": [
+   "chaines-de-caracteres",
+   "tuples"
+  ],
+  "niveau": 8,
+  "debloque": 1
+ },
+ {
+  "id": "caracteres-speciaux",
+  "label": "Caractères spéciaux",
+  "termes": [
+   "caracter",
+   "special"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.3.2 Caractères spéciaux",
+  "page": 13,
+  "source": "Il existe certains caractères spéciaux comme ”\\n” que nous avons déjà vu (pour le retour à la ligne).",
+  "importance": 0.274,
+  "prerequis": [
+   "declaration-de-chaines-de-caracteres"
+  ],
+  "niveau": 9,
+  "debloque": 0
+ },
+ {
+  "id": "methodes-associees-aux-chaines-de-caracteres",
+  "label": "Méthodes associées aux chaînes de caractères",
+  "termes": [
+   "method",
+   "associe",
+   "chain",
+   "caracter"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "3.3.3 Méthodes associées aux chaînes de caractères",
+  "page": 13,
+  "source": "Supposant que la chaine de caractère est nommée “maChaine”, la syntaxe générale de l’utilsation de ces méthodes est : maChaine.methode()",
+  "importance": 0.352,
+  "prerequis": [
+   "chaines-de-caracteres"
+  ],
+  "niveau": 6,
+  "debloque": 0
+ },
+ {
+  "id": "dictionnaires",
+  "label": "Dictionnaires",
+  "termes": [
+   "dictionnair"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "4 Les dictionnaires",
+  "page": 15,
+  "source": "Un dictionnaire est une structure de données permettant de stocker des couples cle : valeur, avec un accès très rapide à la valeur à partir de la clé, la clé ne pouvant être présente qu’une seule fois dans le dictionnaire.",
+  "importance": 0.153,
+  "prerequis": [
+   "tuples",
+   "indice"
+  ],
+  "niveau": 8,
+  "debloque": 2
+ },
+ {
+  "id": "parcourir-un-dictionnaire",
+  "label": "Parcourir un dictionnaire",
+  "termes": [
+   "parcour",
+   "dictionnair"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "4.1 Parcourir un dictionnaire",
+  "page": 15,
+  "source": "Pour l’accées à un élément d’un dictionnaire, il suffit d’utiliser la syntaxe suivante : nomDictionnaire[cle].",
+  "importance": 0.1,
+  "prerequis": [
+   "dictionnaires"
+  ],
+  "niveau": 9,
+  "debloque": 0
+ },
+ {
+  "id": "methodes-associees-aux-dictionnaires",
+  "label": "Méthodes associées aux dictionnaires",
+  "termes": [
+   "method",
+   "associe",
+   "dictionnair"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "4.2 Méthodes associées aux dictionnaires",
+  "page": 16,
+  "source": "dic.items() : Renvoie un itérable pour décrire les couples (clé,valeur).",
+  "importance": 0.157,
+  "prerequis": [
+   "dictionnaires"
+  ],
+  "niveau": 9,
+  "debloque": 0
+ },
+ {
+  "id": "ensembles",
+  "label": "Ensembles",
+  "termes": [
+   "ensembl"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "5 Les ensembles",
+  "page": 16,
+  "source": "Un ensemble est une collection non ordonnée et mutable d’objets uniques.",
+  "importance": 0.173,
+  "prerequis": [
+   "mutabilite"
+  ],
+  "niveau": 3,
+  "debloque": 1
+ },
+ {
+  "id": "methodes-associees-aux-ensembles",
+  "label": "Méthodes associées aux ensembles",
+  "termes": [
+   "method",
+   "associe",
+   "ensembl"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "5.1 Méthodes associées aux ensembles",
+  "page": 17,
+  "source": "ens.add(elt) : Ajoute un élément à l’ensemb.",
+  "importance": 0.164,
+  "prerequis": [
+   "ensembles"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "fonctions-utiles",
+  "label": "Fonctions utiles",
+  "termes": [
+   "fonction",
+   "util"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "6 Fonctions utiles",
+  "page": 18,
+  "source": "Dans ce paragraphe, nous allons voir quelques fonctions utiles lors de la manipulation des itérables.",
+  "importance": 0.274,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 3
+ },
+ {
+  "id": "len",
+  "label": "Len()",
+  "termes": [
+   "len"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "6.1 len()",
+  "page": 18,
+  "source": "La fonction len() renvoie le nombre d’élément d’un itérable (liste, tuple, chaine de caractère, ensemble, dictionnaire, etc.).",
+  "importance": 0.031,
+  "prerequis": [
+   "fonctions-utiles",
+   "tuples"
+  ],
+  "niveau": 8,
+  "debloque": 0
+ },
+ {
+  "id": "max-min-et-sum",
+  "label": "Max(), min() et sum()",
+  "termes": [
+   "max",
+   "min",
+   "sum"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "6.2 max(), min() et sum()",
+  "page": 19,
+  "source": "Pour les dictionnaires les fonctions max(), min() et sum() par défaut font leurs calculs sur les clés.",
+  "importance": 0.047,
+  "prerequis": [
+   "fonctions-utiles"
+  ],
+  "niveau": 2,
+  "debloque": 0
+ },
+ {
+  "id": "range",
+  "label": "Range()",
+  "termes": [
+   "rang"
+  ],
+  "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+  "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+  "section": "6.3 range()",
+  "page": 21,
+  "source": "La fonction range renvoie une séquence de valeur.",
+  "importance": 0.092,
+  "prerequis": [
+   "fonctions-utiles",
+   "listes"
+  ],
+  "niveau": 4,
+  "debloque": 0
+ },
+ {
+  "id": "indentation",
+  "label": "Indentation",
+  "termes": [
+   "indent"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "2 Notion d’indentation",
+  "page": 1,
+  "source": "L’indentation est l’espaces au début d’une ligne utilisé pour regrouper des blocs de code.",
+  "importance": 0.139,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 2
+ },
+ {
+  "id": "structures-conditionnelles",
+  "label": "Structures conditionnelles",
+  "termes": [
+   "structur",
+   "conditionnel"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "3 Les structures conditionnelles",
+  "page": 2,
+  "source": "Pour la mise en oeuvre des structures conditionnelles, Python fournit plusieurs syntaxe.",
+  "importance": 0.144,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 3
+ },
+ {
+  "id": "if-structures-conditionnelles",
+  "label": "if (structures conditionnelles)",
+  "termes": [
+   "if"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "3.1 if",
+  "page": 2,
+  "source": "La structure conditionnelle if est équivalente à celle en pseudo-code Si Alors.",
+  "importance": 0.064,
+  "prerequis": [
+   "structures-conditionnelles"
+  ],
+  "niveau": 2,
+  "debloque": 2
+ },
+ {
+  "id": "if-else",
+  "label": "If-else",
+  "termes": [
+   "if",
+   "else"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "3.2 if-else",
+  "page": 2,
+  "source": "La structure conditionnelle if-else est équivalente à celle en pseudo-code Si-Alors-sinon.",
+  "importance": 0.049,
+  "prerequis": [
+   "if-structures-conditionnelles"
+  ],
+  "niveau": 3,
+  "debloque": 0
+ },
+ {
+  "id": "if-elif",
+  "label": "If-elif",
+  "termes": [
+   "if",
+   "elif"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "3.4 if-elif",
+  "page": 3,
+  "source": "La structure conditionnelle if-elif est équivalente à celle en pseudo-code Si-Alors-Sinonsi.",
+  "importance": 0.043,
+  "prerequis": [
+   "if-structures-conditionnelles"
+  ],
+  "niveau": 3,
+  "debloque": 0
+ },
+ {
+  "id": "boucles-et-comparaisons",
+  "label": "Boucles et comparaisons",
+  "termes": [
+   "boucl",
+   "comparaison"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "4 Boucles et comparaisons",
+  "page": 4,
+  "source": "Les structures itératives permettent de boucler plusieurs fois sur certaines lignes de code.",
+  "importance": 0.184,
+  "prerequis": [],
+  "niveau": 1,
+  "debloque": 3
+ },
+ {
+  "id": "boucles-for",
+  "label": "Boucles for",
+  "termes": [
+   "boucl",
+   "for"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "4.1 Boucles for",
+  "page": 4,
+  "source": "En programmation, on est souvent amené à répéter plusieurs fois une instruction.",
+  "importance": 0.175,
+  "prerequis": [
+   "boucles-et-comparaisons",
+   "listes",
+   "indentation"
+  ],
+  "niveau": 4,
+  "debloque": 1
+ },
+ {
+  "id": "iteration-sur-les-indices",
+  "label": "Itération sur les indices",
+  "termes": [
+   "iter",
+   "indic"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "4.1.2 Itération sur les indices",
+  "page": 5,
+  "source": "Nous allons maintenant parcourir cette liste, mais cette fois par une itération sur ses indices :",
+  "importance": 0.284,
+  "prerequis": [
+   "boucles-for",
+   "indice"
+  ],
+  "niveau": 5,
+  "debloque": 0
+ },
+ {
+  "id": "boucles-while",
+  "label": "Boucles while",
+  "termes": [
+   "boucl",
+   "whil"
+  ],
+  "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+  "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+  "section": "4.2 Boucles while",
+  "page": 6,
+  "source": "Une autre alternative à l’instruction for couramment utilisée en informatique est la boucle while.",
+  "importance": 0.187,
+  "prerequis": [
+   "boucles-et-comparaisons",
+   "variable"
+  ],
+  "niveau": 2,
+  "debloque": 0
+ }
+]

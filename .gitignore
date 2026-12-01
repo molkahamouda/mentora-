@@ -1,0 +1,30 @@
+# --- Environnements Python (recréés avec pip install -r requirements.txt)
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Données personnelles : comptes, réponses des étudiants (NE JAMAIS PUBLIER)
+backend/*.db
+ai-service/data/courses/
+ai-service/data/etudiants/
+
+# --- Supports de cours (PDF de l'enseignant : droits d'auteur)
+ai-service/data/cours/
+
+# --- Datasets bruts et base dérivée (421 Mo, à télécharger : voir datasets/LISEZMOI.md)
+datasets/brut/
+datasets/*.db
+datasets/*.tmp
+datasets/debut_4_semaines.csv
+
+# --- Divers
+*.tmp
+*.log
+.env
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,1426 @@
+{
+ "k1": 1.5,
+ "b": 0.75,
+ "passages": [
+  {
+   "id": "Chapitre1#1",
+   "fichier": "Chapitre1.pdf",
+   "chapitre": "Chapitre 1 Installation de Python",
+   "section": "Introduction",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Pour les systèmes d’exploitation Linux ou Mac, Python est déjà installé. Pour cette raison, nous nous intéresserons à l’installation de Python sous Windows. D’autant plus, pour Python, il existe plusieurs environnement de développement intégré tel que PyCharm, Spyder, etc. Dans notre cours, nous verrons l’installation de Python à partir du site officiel ≪www.python.org ≫, celle de l’envirennement EduPython\n≪www.edupython.tuxfamily.org ≫et celle de Python portable ≪www.portablepython.com/wiki/PortablePyt hon2.7.6.1 ≫",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre1#2",
+   "fichier": "Chapitre1.pdf",
+   "chapitre": "Chapitre 1 Installation de Python",
+   "section": "1 Installation de Python sous Windows",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Pour installler sous Windows, il suffit de suivre les étapes suivantes :\n— Telecharger la dernière version de Python (Figure 1).\nFigure 1 – Téléchargement de Python\n— Exécutez le programme d’installation.\n— Choisissez Add Python 3.9 to PATH (Ajouter Python 3.9 à PATH).\n— Choisissez Install Now (Installer maintenant).\n— Le programme d’installation installe Python dans votre dossier d’utilisateur et ajoute ses répertoires exécutables à votre chemin d’utilisateur. Pour installer l’interface de ligne de commande AWS avec pip (Windows)\n— Dans le menu Démarrer, ouvrez une fenêtre d’invite de commande.\n— Vérifiez que Python et pip sont tous deux installés correctement en utilisant les commandes suivantes.\nC :\\Windows\\System32>python --version Python 3.9.2 C :\\Windows\\System32>pip --version pip 20.2.3 from c :\\users\\ali salem\\appdata\\local\\programs\\python\\python39\\lib\\site-packages\\pip (python 3.9)",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre1#3",
+   "fichier": "Chapitre1.pdf",
+   "chapitre": "Chapitre 1 Installation de Python",
+   "section": "2 Installation de Python Portable",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "Pour installer Pyhton Portable sur une clé USB il suffit de suivre les étapes suivantes :\n— Il faut avoir une clé USB qui soit de préférence vierge et d’au moins 1 Go.\n— On crée un répertoire \" Python\" par exemple\n— Télécharger Python Portable 2.7 à partir de la page ≪www.portablepython.com/wiki/PortablePython 2.7.6.1 ≫en cliquant sur l’un des liens HTTP ou FTP en bas de page.\n— Lancer l’intallation en choisissant le dossier déjà créé sur la clé USB comme dossier d’installation.\n— Dans le dossier \"Python\" de la clé USB, on crée un dossier \"MesSolutions\" pour enregistrer les\nprogrammes développés.\n— Il est possible de changer la langue en choisissant celle française. Il suffit de lancer Pyscripter-Portable.exe et choisir la langue française : View\" -> \"Language\" -> \"French\".\n— Ensuite, dans le menu \"Outils\" -> \"Options\" -> \"Modèles de fichiers\", il faut cliquer sur \"Python Script\" et recopier ce qui est écrit ci-dessous :\nIl est possible d’emmener cette version de Python partout, indépendamment de l’ordinateur utilisé.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre1#4",
+   "fichier": "Chapitre1.pdf",
+   "chapitre": "Chapitre 1 Installation de Python",
+   "section": "3 Installation de l’Envirennement EduPython",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "Après le telechargement de l’envirennement EduPython à partir du site ≪www.edupython.tuxfamily.org ≫, il est possible de l’installer sur machine ou bien sur clé USB.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre1#5",
+   "fichier": "Chapitre1.pdf",
+   "chapitre": "Chapitre 1 Installation de Python",
+   "section": "3.1 Installation sur Machine",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "L’installation sur machine est simple. Il suffit de lancer Setup EP30 et de suivre les étapes d’installtion en cliquant à chaque fois sur suivant. Bien sûr, il est possible de changer la dossier d’installation.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre1#6",
+   "fichier": "Chapitre1.pdf",
+   "chapitre": "Chapitre 1 Installation de Python",
+   "section": "3.2 Installation sur Clé USB",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "Figure 2 – Etapes d’installation de l’envirennement EduPython\nToujours de la même manière, il suffit de lancer Setup EP30 et de suivre les étapes d’installation en cliquant à chaque fois sur suivant. Mais, cette fois ci, il faut changer le dossier d’installation vers la clé USB. Il vaut mieux que la clé USB soit vièrge. La capacité de cette clé doit être au delà de 3Go. De même, il vaut mieux de créer un dossier, par exemple, ≪Python ≫pour l’installation et un deuxième ≪MesSolution ≫,par exemple, pour enregister les différents programmes. La figure 2 illustre les étapes d’installation.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 2 Les Variables#1",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "1 Qu’est-ce qu’une variable ?",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "La notion de variable constitue l’un des éléments les plus fondamentals de la programmation. Dans la programmation, on ne peut pas faire grand-chose sans variables. Vous connaissez probablement les variables de vos jours d’apprentissage de l’algèbre. Les variables ne sont pas vraiment différentes des variables déjà rencontrées dans vos cours de mathématique. Une variable est un nom qui contient une valeur. Le nom reste le même tandis que la valeur peut changer. En algèbre, cette variable était souvent x. Pour utiliser cette variable, vous lui donnez une valeur. L’équation ferait alors les calcules nécessaires, et vous obtiendriez un résultat pour y.\nEn outre, le couple (variable, valeur) est analogue au couple (question, réponse). La question est toujours la même, mais la réponse à cette question peut changer. Par exemples:",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 2 Les Variables#2",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "1 Qu’est-ce qu’une variable ?",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "-. Combient d’étudiant dans la salle? la variable, ici, est le nombre d’étudiant et la valeur est, par exemple, 15. Le lendemain ceci pourra changer, par exemple 20.\n-. Quelle heure est-il? la variable est l’heure actuelle et la valeur est, par exemple, 15:30. Une minute après, la réponse à cette même question sera 15:31.\nEn Python, la création d’une variable se fait en lui attribuant une valeur. Par exemple, pour résoudre l’équation “y = 2x + 1”, on a besoin de l’une des valeurs, de x ou de y. De même, pour utiliser une variable en Python, elle doit avoir une valeur. La valeur peut changer plus tard, mais elle a besoin d’une valeur pour commencer.\nExemple:\nDans l’exemple précédant, il s’agit de créer une variable nommée x ayant comme valeur 3. Cette opération s’appelle une instruction d’affection. Elle affecte la valeur 3 à la variable x.",
+   "code": "[1]: #Création d'une variable nommée x ayant comme valeur 3\nx=3\n#Affichage de la valeur de la variable x\nprint(x, type(x))\nx=1.2\ny=0\nprint(x, type(x))\nprint(y,type(y))\n3 <class 'int'>\n1.2 <class 'float'>\n0 <class 'int'>",
+   "cellules": [
+    {
+     "n": "[1]:",
+     "code": "#Création d'une variable nommée x ayant comme valeur 3\nx=3\n#Affichage de la valeur de la variable x\nprint(x, type(x))\nx=1.2\ny=0\nprint(x, type(x))\nprint(y,type(y))",
+     "sortie": "3 <class 'int'>\n1.2 <class 'float'>\n0 <class 'int'>",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#3",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "1 Qu’est-ce qu’une variable ?",
+   "page": 2,
+   "page_fin": 3,
+   "texte": "Règles et conventions\nRègles\nLorsque nous choisissons des noms de variables, nous devons garder à l’esprit deux choses: un ensemble de règles et certaines conventions.\nLes règles qui couvrent les noms de variables, d’une manière générale les identificateurs sont: 1. Les noms de variable ne peuvent contenir que des lettres, des chiffres et des traits de soulignement (underscores). Ils ne contiennent pas des espaces ou des caractères spéciaux. 2. Les noms de variable doivent commencer par des lettres ou des traits de soulignement. Ces derniers sont utilisés généralement que dans certaines situations. 3. Les noms de variables ne doivent pas coincider avec des mots réservés.\nLorsque l’une de ces règles est violée, une erreur de syntaxe est générée.\nAttention :\n• On affecte des valeurs aux variables et non pas des variables aux valeurs.\n• On doit attribuer une valeur à la variable avant de l’utiliser.\nExemples",
+   "code": "[2]: mavariable1=5\nprint(mavariable1)\n5\n\n[3]: for=10\n   File \"<ipython-input-3-c66d639d3bbe>\", line 1\n     for=10\n        ^\n SyntaxError: invalid syntax\n\n[4]: mavariable=5\n\n[5]: 3=4\n   File \"<ipython-input-5-b3c2d8e4d06b>\", line 1\n     3=4\n     ^\n SyntaxError: cannot assign to literal\n\n[6]: x='bonjour'\ny=x+1\nprint(x,y)\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-6-dffd00f50d5f> in <module>\n       1 x='bonjour'\n ----> 2 y=x+1\n       3 print(x,y)\n TypeError: can only concatenate str (not \"int\") to str",
+   "cellules": [
+    {
+     "n": "[2]:",
+     "code": "mavariable1=5\nprint(mavariable1)",
+     "sortie": "5",
+     "page": 2
+    },
+    {
+     "n": "[3]:",
+     "code": "for=10",
+     "sortie": "   File \"<ipython-input-3-c66d639d3bbe>\", line 1\n     for=10\n        ^\n SyntaxError: invalid syntax",
+     "page": 2
+    },
+    {
+     "n": "[4]:",
+     "code": "mavariable=5",
+     "sortie": "",
+     "page": 2
+    },
+    {
+     "n": "[5]:",
+     "code": "3=4",
+     "sortie": "   File \"<ipython-input-5-b3c2d8e4d06b>\", line 1\n     3=4\n     ^\n SyntaxError: cannot assign to literal",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#4",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "1 Qu’est-ce qu’une variable ?",
+   "page": 3,
+   "page_fin": 3,
+   "texte": "Par ailleurs, il est possible de définir une variable sans valeur. C’est tout à fait différent qu’une variable non initialisée.\nExemples\nComme vous voyez dans l’exemple précédent, une erreur de type NameError est produite. Cette erreur est générée suite à la variable maVariableNonDeclare qui est non initialisée. Par contre, il n’y a pas de problème relatif la variable maVariable.\nConventions\nLa violation des conventions n’engendre aucune erreur. La raison des convention est d’avoir un code lisible ou bien auto-documenté. Cela veut dire que le nom d’une variable doit être significatif. Il doit informer du contenu de la variable.\nExemple\nDans l’exemple précédant, il est claire que 40 vaut l’age et Salem vaut un nom. Par contre, pour 20 et 5 on ne peut pas deviner de quoi s’agit-il.",
+   "code": "[7]: maVariable=None\nprint(maVariable)\nprint(maVariableNonDeclare)\nNone\n ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-7-1e19235e02c1> in <module>\n       1 maVariable=None\n       2 print(maVariable)\n ----> 3 print(maVariableNonDeclare)\n NameError: name 'maVariableNonDeclare' is not defined\n\n[8]: a=5\ntt=20\nage=40\nnom=\"Salem\"",
+   "cellules": [
+    {
+     "n": "[7]:",
+     "code": "maVariable=None\nprint(maVariable)\nprint(maVariableNonDeclare)",
+     "sortie": "None\n ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-7-1e19235e02c1> in <module>\n       1 maVariable=None\n       2 print(maVariable)\n ----> 3 print(maVariableNonDeclare)\n NameError: name 'maVariableNonDeclare' is not defined",
+     "page": 3
+    },
+    {
+     "n": "[8]:",
+     "code": "a=5\ntt=20\nage=40\nnom=\"Salem\"",
+     "sortie": "",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#5",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "2 Les différents types de variables.",
+   "page": 4,
+   "page_fin": 4,
+   "texte": "Le type d’une variable est une notion très important. Premièrement, la comparaison de variables de types différents est, généralement, impossible. Deuxièmement, il peut y avoir certaines opérations qu’on ne peut pas faire que sur certains types de données. Par exemple, il est possible de multiplier des nombres entiers, par contre, il est impossible de multiplier des chaînes de caractères. D’une manière générale, les opérations n’ont pas de sens que dans le contexte de certains types de données. Troisièmement, le type de variable est util pour l’allocation de la mémoire.\nLes types de base reconnus dans la plupart des langages de programmation sont :\n• Entiers ou nombres entiers.\n• Des nombres réels ou des nombres qui peuvent avoir des décimales.\n• Des caractères, comme des lettres et des chiffres individuels.\n• Les chaînes, qui sont des collections de caractères dans une ligne.\n• Les valeurs booléennes, qui tiennent simplement vrai ou faux.\nPar ailleurs, les variables peuvent contenir presque tous les types d’informations qu’on peut imaginer.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 2 Les Variables#6",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "2.1 Les types élémentaires en Python",
+   "page": 4,
+   "page_fin": 5,
+   "texte": "En Python, l’attribution de type est dynamique. Une variable obtient son type à partir de la valeur qui lui est affectée. Si on affecte un entier à une variable, la variable prend le type entier. Si on lui attribue, ensuite, une chaîne de caractères, la variable prend, alors, ce nouveau type.\nLes types éléméntaires en Python, sont :\n• int, abréviation de integer. Un entier peut être n’importe quel nombre non décimal positif ou négatif.\n• float, abréviation de floating point number. Un flottant est un nombre réel.\n• str, abréviation de string of characters. Tout message textuel est une chaîne.\n• bool, abréviation de boolean. Un booléen prend True ou False, rien d’autre.\n• complex, abréviation de complex numbers. Un nombre complexe est nombre qui contient une partie rééle et une autre imaginaire.\nExemples\nPour réaliser ces exemples, on utilsera la fonction type(). Cette fonction prédéfinie renvoie le type de la variable donnée comme paramètre.",
+   "code": "[9]: #Affecter la valeur 5 on aura un entier\nvarEntier=5\nprint('varEntier',type(varEntier))\n#Ajouter .0 à 5 on aura un float\nvarReel=5.0\nprint('varReel',type(varReel))\n#Mettre 5.0 entre deux guillemets on aura une chaine de caractères\nvarChaineDeCarac=\"bonjour\"\nprint('varChaineDeCarac',type(varChaineDeCarac))\n#Le type booléen n'accepte que True ou False\nvarBool=True\nprint('varBool',type(varBool))\n#Le type complexe est composé de deux parties\n#réele et imaginaire caractérisée par j\nvarComplexe=2+3j\nprint('varComplexe',type(varComplexe))\nvarEntier <class 'int'>\nvarReel <class 'float'>\nvarChaineDeCarac <class 'str'>\nvarBool <class 'bool'>\nvarComplexe <class 'complex'>",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 2 Les Variables#7",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "2.2 Conversions de type",
+   "page": 5,
+   "page_fin": 5,
+   "texte": "Parfois le développeur aura besoin de convertir des valeurs ou des variables d’un type vers un autre. Par exemple, pour un programme qui lit du texte à partir d’un fichier. Il rencontre le texte «5554321.» Doit-il être stocké sous forme de chaîne de caractère «5554321» ou sous la forme numérique 5554321? Tout dépendra de l’objectif du code. Anisi, on a besoin d’un moyen de convertir entre les différents types.\nLa conversion vers une chaine de caractères\nPython fournit la fonction str() pour convertir presque n’importe quel type de variable en une chaîne de caractère.\nExemples\nConversion à partir de chaînes de caractères",
+   "code": "[10]: varInt=5\nvarIntToStr=str(varInt)\nprint(\"le type de varIntToStr est :\",type(varIntToStr),varIntToStr)\nvarFloat=5.0\nvarFloatToStr=str(varFloat)\nprint(\"le type de varReelToStr est :\",type(varFloatToStr),varFloatToStr)\nvarBool=True\nvarBoolToStr=str(varBool)\nprint(\"le type de varBoolToStr est :\",type(varBoolToStr),varBoolToStr)\nvarComplex=2+3j\nvarComplexToStr=str(varComplex)\nprint(\"le type de varComplexeToStr est :\",type(varComplexToStr),varComplexToStr)\nle type de varIntToStr est : <class 'str'> 5\nle type de varReelToStr est : <class 'str'> 5.0\nle type de varBoolToStr est : <class 'str'> True\nle type de varComplexeToStr est : <class 'str'> (2+3j)",
+   "cellules": [
+    {
+     "n": "[10]:",
+     "code": "varInt=5\nvarIntToStr=str(varInt)\nprint(\"le type de varIntToStr est :\",type(varIntToStr),varIntToStr)\nvarFloat=5.0\nvarFloatToStr=str(varFloat)\nprint(\"le type de varReelToStr est :\",type(varFloatToStr),varFloatToStr)\nvarBool=True\nvarBoolToStr=str(varBool)\nprint(\"le type de varBoolToStr est :\",type(varBoolToStr),varBoolToStr)\nvarComplex=2+3j\nvarComplexToStr=str(varComplex)\nprint(\"le type de varComplexeToStr est :\",type(varComplexToStr),varComplexToStr)",
+     "sortie": "le type de varIntToStr est : <class 'str'> 5\nle type de varReelToStr est : <class 'str'> 5.0\nle type de varBoolToStr est : <class 'str'> True\nle type de varComplexeToStr est : <class 'str'> (2+3j)",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#8",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "2.2 Conversions de type",
+   "page": 5,
+   "page_fin": 7,
+   "texte": "De la même manière, il existe les fonctions int(), bool(), float() et complex() pour la conversion des données vers, respectivement, les types entier, réel, booléen et complexe. Chacune des fonctions int(), float() et complex() renvoie le résultat dans son type en cas de succès ou génére une erreur de type ValueError en cas d’échec. Par contre, la fonction bool() renvoie, partiquement toujour, un résultat True ou False.\nExemples",
+   "code": "[11]: #Exemple1\nvarStrInt=\"5\"\nvarStrIntToInt=int(varStrInt)\nprint(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\nvarStrFloat=\"5.0\"\nvarStrFloatToFloat=float(varStrFloat)\nprint(\"le type de varStrFloatToFloat est :\",type(varStrFloatToFloat))\nvarStrBool=\"True\"\nvarStrBoolToBool=bool(varStrBool)\nprint(\"le type de varStrBoolToBool est :\",type(varStrBoolToBool))\nvarStrComplex=\"2+3j\"\nvarStrComplexToComplex=complex(varStrComplex)\nprint(\"le type de varStrComplexToComplex est :\",type(varStrComplexToComplex))\nle type de varStrIntToInt est : <class 'int'>\nle type de varStrFloatToFloat est : <class 'float'>\nle type de varStrBoolToBool est : <class 'bool'>\nle type de varStrComplexToComplex est : <class 'complex'>\n\n[12]: #Exemple2\nvarStrInt='-6.6'\nvarStrIntToInt=int(varStrInt)\nprint(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\nvarStrInt\n ---------------------------------------------------------------------------\n ValueError                                Traceback (most recent call last)\n <ipython-input-12-be40f8416d0c> in <module>\n       1 #Exemple2\n       2 varStrInt='-6.6'\n ----> 3 varStrIntToInt=int(varStrInt)\n       4 print(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\n       5 varStrInt\n ValueError: invalid literal for int() with base 10: '-6.6'\n\n[13]: #Exemple3\nvarStrBool='0'\nvarStrBoolToBool=bool(varStrBool)\nprint(\"le type de varStrBoolToBool est :\",type(varStrBoolToBool))\nprint(varStrBoolToBool)\nle type de varStrBoolToBool est : <class 'bool'>\nTrue",
+   "cellules": [
+    {
+     "n": "[11]:",
+     "code": "#Exemple1\nvarStrInt=\"5\"\nvarStrIntToInt=int(varStrInt)\nprint(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\nvarStrFloat=\"5.0\"\nvarStrFloatToFloat=float(varStrFloat)\nprint(\"le type de varStrFloatToFloat est :\",type(varStrFloatToFloat))\nvarStrBool=\"True\"\nvarStrBoolToBool=bool(varStrBool)\nprint(\"le type de varStrBoolToBool est :\",type(varStrBoolToBool))\nvarStrComplex=\"2+3j\"\nvarStrComplexToComplex=complex(varStrComplex)\nprint(\"le type de varStrComplexToComplex est :\",type(varStrComplexToComplex))",
+     "sortie": "le type de varStrIntToInt est : <class 'int'>\nle type de varStrFloatToFloat est : <class 'float'>\nle type de varStrBoolToBool est : <class 'bool'>\nle type de varStrComplexToComplex est : <class 'complex'>",
+     "page": 6
+    },
+    {
+     "n": "[12]:",
+     "code": "#Exemple2\nvarStrInt='-6.6'\nvarStrIntToInt=int(varStrInt)\nprint(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\nvarStrInt",
+     "sortie": " ---------------------------------------------------------------------------\n ValueError                                Traceback (most recent call last)\n <ipython-input-12-be40f8416d0c> in <module>\n       1 #Exemple2\n       2 varStrInt='-6.6'\n ----> 3 varStrIntToInt=int(varStrInt)\n       4 print(\"le type de varStrIntToInt est :\",type(varStrIntToInt))\n       5 varStrInt\n ValueError: invalid literal for int() with base 10: '-6.6'",
+     "page": 6
+    },
+    {
+     "n": "[13]:",
+     "code": "#Exemple3\nvarStrBool='0'\nvarStrBoolToBool=bool(varStrBool)\nprint(\"le type de varStrBoolToBool est :\",type(varStrBoolToBool))\nprint(varStrBoolToBool)",
+     "sortie": "le type de varStrBoolToBool est : <class 'bool'>\nTrue",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#9",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "3 Instructions de base sur les variables",
+   "page": 7,
+   "page_fin": 7,
+   "texte": "Lorsqu’on parle de variable, on parle généralement de deux catégories d’opération : La modification et la consultation. Pour la consultation, nous expliquerons l’impression du contenu d’une variable à l’aide de la fonction print(). Quant à la modification, nous nous intéresserons essentiellement de la modification à partir du clavier, à l’aide de la fonction input(), et l’affectation.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 2 Les Variables#10",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "3.1 Le fonction print()",
+   "page": 7,
+   "page_fin": 8,
+   "texte": "A l’aide de la fonction print(), le développeur peut afficher des messages ou le contenu de variable, essentiellement, sur écran.\nA l’intérieur des parenthèses, la fonction print() accept toutes les combinaisons possibles de chaines de caractères, variables et expressions séparées par des virgules. Non seulement, la fonction print() offre le moyen de modifier le séparateur, la position du curseur à la fin de son exécution et la destination vers laquelle print() envoie les données.\nSyntaxe de la fonction print()\nÀ l’intérieur d’une chaîne, le caractère antislash (\\) permet de donner une signification spéciale à certaines séquences de caractères (voir Tab1).\nTab1 : Séquences spéciales\nExemples",
+   "code": "[14]: maVar1=5\nmaVar2=6\nprint(\"La somme de\",maVar1,\"et\",maVar2,\"\\nest égale\",maVar1+maVar2)\nLa somme de 5 et 6\nest égale 11",
+   "cellules": [
+    {
+     "n": "[14]:",
+     "code": "maVar1=5\nmaVar2=6\nprint(\"La somme de\",maVar1,\"et\",maVar2,\"\\nest égale\",maVar1+maVar2)",
+     "sortie": "La somme de 5 et 6\nest égale 11",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#11",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "3.2 L’affectation",
+   "page": 8,
+   "page_fin": 9,
+   "texte": "La syntaxe générale de l’instruction d’affectation est : V = expression où v est une variable. L’opérateur d’affectation en Python est “=”.\nExemple\nLe déroulement de l’exécution de l’exemple précédant est dans l’ordre le suivant :\n1. Evaluation de l’expression 1+2 (qui vaut 3) 2. affectation du résultat (3) à la variable x\nOutre, Python permet l’affectation multiple.\nExemple :",
+   "code": "[15]: x=1+2\nprint(x)\n3\n\n[16]: a,b,c=5,\"a\",\"2.3\"\nprint('contenu de a',a)\nprint('contenu de b',b)\nprint('contenu de c',c)\ncontenu de a 5\ncontenu de b a\ncontenu de c 2.3",
+   "cellules": [
+    {
+     "n": "[15]:",
+     "code": "x=1+2\nprint(x)",
+     "sortie": "3",
+     "page": 8
+    },
+    {
+     "n": "[16]:",
+     "code": "a,b,c=5,\"a\",\"2.3\"\nprint('contenu de a',a)\nprint('contenu de b',b)\nprint('contenu de c',c)",
+     "sortie": "contenu de a 5\ncontenu de b a\ncontenu de c 2.3",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 2 Les Variables#12",
+   "fichier": "Chapitre 2 Les Variables.pdf",
+   "chapitre": "Chapitre 2 Les Variables",
+   "section": "4 La fonction input()",
+   "page": 9,
+   "page_fin": 10,
+   "texte": "La fonction input() admet entre les parenthèses, comme paramètre, une chaine de caractères. Cette dernière invitera l’utilisateur à saisir une valeur. Le programme attend alors que l’utilisateur tape quelque chose dans la console et appuie sur Entrée. Le flux de données venant du clavier sera affecter à la variable qui est à gauche du symbole d’affectation. Par ailleurs, tout ce qui est saisi par le clavier est considére comme une chaine de caractère. De plus, Python attribue dynamiquement les types aux variables. Nous pouvons conclure que notre variable aura le type str. Ainsi, il faut réfléchir à une conversion de type en cas où la valeur demandée est de type autre que chaine de caractère.\nSyntaxe de la fonction input()\nExemple",
+   "code": "[17]: varNom=input(\"Saisir votre nom : \")\nprint(type(varNom))\nvarAge=input(\"Saisir votre Age : \")\nprint(type(varAge))\nprint(\"Votre années de naissance est :\", 2020-varAge)\nSaisir votre nom : Salem\n<class 'str'>\nSaisir votre Age : 20\n<class 'str'>\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-17-198382678565> in <module>\n       3 varAge=input(\"Saisir votre Age : \")\n       4 print(type(varAge))\n ----> 5 print(\"Votre années de naissance est :\", 2020-varAge)\n TypeError: unsupported operand type(s) for -: 'int' and 'str'\n\n[18]: #Corrigé de l'exemple\nvarNom=input(\"Saisir votre nom : \")\nprint(type(varNom))\nvarAge=int(input(\"Saisir votre Age : \"))\nprint(type(varAge))\nprint(\"Votre années de naissance est :\", 2020-varAge)\nSaisir votre nom : Salem\n<class 'str'>\nSaisir votre Age : 20\n<class 'int'>\nVotre années de naissance est : 2000",
+   "cellules": [
+    {
+     "n": "[17]:",
+     "code": "varNom=input(\"Saisir votre nom : \")\nprint(type(varNom))\nvarAge=input(\"Saisir votre Age : \")\nprint(type(varAge))\nprint(\"Votre années de naissance est :\", 2020-varAge)",
+     "sortie": "Saisir votre nom : Salem\n<class 'str'>\nSaisir votre Age : 20\n<class 'str'>\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-17-198382678565> in <module>\n       3 varAge=input(\"Saisir votre Age : \")\n       4 print(type(varAge))\n ----> 5 print(\"Votre années de naissance est :\", 2020-varAge)\n TypeError: unsupported operand type(s) for -: 'int' and 'str'",
+     "page": 9
+    },
+    {
+     "n": "[18]:",
+     "code": "#Corrigé de l'exemple\nvarNom=input(\"Saisir votre nom : \")\nprint(type(varNom))\nvarAge=int(input(\"Saisir votre Age : \"))\nprint(type(varAge))\nprint(\"Votre années de naissance est :\", 2020-varAge)",
+     "sortie": "Saisir votre nom : Salem\n<class 'str'>\nSaisir votre Age : 20\n<class 'int'>\nVotre années de naissance est : 2000",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#1",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "1 Introduction",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Nous rappelons qu’une opérations est une combinaison d’opérateurs et opérandes selon des règles bien définies. Les opérateurs sont des fonctions simples et spécifiques qui agissent sur les types de données primitifs, comme les entiers et les chaînes. Nous distinguons deux catégories d’opérateurs :\n• Opérateurs mathématiques : opérateurs qui exécutent des fonctions mathématiques, telles que l’addition de nombres ou l’attribution de valeurs à des variables (opérateur d’affection déjà vu).\n• Opérateurs logiques : opérateurs qui effectuent des opérations logiques, telles que la comparaison de valeurs, la vérification de l’égalité, la vérification de l’appartenance à un ensemble ou l’évaluation de combinaisons d’autres opérateurs logiques.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#2",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2 Opérateurs logiques",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Les opérateurs logiques jouent un rôle très important dans la programmation. Certains opérateurs logiques sont utilisés pour des comparaisons (Opérateurs relationnels). D’autres sont utilisés pour enchaîner des décisions logiques (opérateurs booléens) telle que la vérification si plusieurs conditions sont vraies. Les opérateurs logiques sont fondamentaux pour contrôler l’exécution de nos programmes.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#3",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.1 Opérateurs relationnels",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Les opérateurs relationnels vérifient les relations entre plusieurs variables, comme vérifier si elles sont égales ou si l’une est supérieure à une autre.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#4",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.1.1 Comparaison des valeurs numériques",
+   "page": 1,
+   "page_fin": 3,
+   "texte": "Pour comparer des valeurs numériques, la syntaxe est très simples. Il suffit d’écrire les nombres (ou les variables contenant les nombres) à comparer avec l’opérateur de compaison entre eux. Le résultat d’une comparaison est booléen, c’est à dire, vrai (True) ou faux (False).\nExemples\nAttention !!! Il ne faut pas confondre entre l’opérateur d’affectation “=” est celui de comparaison “==”.\n• Les écritures suivantes engendrent des erreurs.",
+   "code": "[1]: a=5\nb=3\nc=5\nprint('3 == 5',3 == 5)  # L'égalité\nprint('a == b',a == b)\nprint('5 == 5',5 == 5)\nprint('a == c',a == c)\nprint('3 != 5',3 != 5)  # la différence\nprint('a != b',a != b)\nprint('5 != 5',5 != 5)\nprint('a != c',a != c)\nprint('5 < 5',5 < 5)   # strictement inférieur\nprint('a <= c',a <= c)  # inférieur ou égale\nprint('5 > 3',5 > 3)   # strictement supérieur\nprint('a >= b',a >= b)   # supérieur ou égale\n3 == 5 False\na == b False\n5 == 5 True\na == c True\n3 != 5 True\na != b True\n5 != 5 False\na != c False\n5 < 5 False\na <= c True\n5 > 3 True\na >= b True\n\n[2]: a=6\nb=5\nc=8\nprint('a==b',a==b)\na=c\nprint('la valeur de a est',a)\nprint('a=b',a=b)\na==b False\nla valeur de a est 8\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-2-6396dc0eb502> in <module>\n       5 a=c\n       6 print('la valeur de a est',a)\n ----> 7 print('a=b',a=b)\n TypeError: 'a' is an invalid keyword argument for print()\n\n[3]: print(5=<6)\n   File \"<ipython-input-3-f37a6ea9b8df>\", line 1\n     print(5=<6)\n             ^\n SyntaxError: invalid syntax\n\n[4]: print(5=>6)\n   File \"<ipython-input-4-152843dc4758>\", line 1\n     print(5=>6)\n             ^\n SyntaxError: invalid syntax\n\n[5]: print(5=!6)\n   File \"<ipython-input-5-a047ec53e942>\", line 1\n     print(5=!6)\n             ^\n SyntaxError: invalid syntax\n\n[6]: print(5=6)\n   File \"<ipython-input-6-985effb8d309>\", line 1\n     print(5=6)\n           ^\n SyntaxError: expression cannot contain assignment, perhaps you meant \"==\"?",
+   "cellules": [
+    {
+     "n": "[2]:",
+     "code": "a=6\nb=5\nc=8\nprint('a==b',a==b)\na=c\nprint('la valeur de a est',a)\nprint('a=b',a=b)",
+     "sortie": "a==b False\nla valeur de a est 8\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-2-6396dc0eb502> in <module>\n       5 a=c\n       6 print('la valeur de a est',a)\n ----> 7 print('a=b',a=b)\n TypeError: 'a' is an invalid keyword argument for print()",
+     "page": 2
+    },
+    {
+     "n": "[3]:",
+     "code": "print(5=<6)",
+     "sortie": "   File \"<ipython-input-3-f37a6ea9b8df>\", line 1\n     print(5=<6)\n             ^\n SyntaxError: invalid syntax",
+     "page": 3
+    },
+    {
+     "n": "[4]:",
+     "code": "print(5=>6)",
+     "sortie": "   File \"<ipython-input-4-152843dc4758>\", line 1\n     print(5=>6)\n             ^\n SyntaxError: invalid syntax",
+     "page": 3
+    },
+    {
+     "n": "[5]:",
+     "code": "print(5=!6)",
+     "sortie": "   File \"<ipython-input-5-a047ec53e942>\", line 1\n     print(5=!6)\n             ^\n SyntaxError: invalid syntax",
+     "page": 3
+    },
+    {
+     "n": "[6]:",
+     "code": "print(5=6)",
+     "sortie": "   File \"<ipython-input-6-985effb8d309>\", line 1\n     print(5=6)\n           ^\n SyntaxError: expression cannot contain assignment, perhaps you meant \"==\"?",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#5",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.1.2 Comparaison des valeurs non numériques",
+   "page": 3,
+   "page_fin": 4,
+   "texte": "En Python, il est possible de comparer également les chaînes de caractères. Ce processus fonctionne en triant les chaînes par ordre alphabétique. Les chaînes qui pécèdent dans l’ordre alphabétique sont traitées comme «inférieures» aux chaînes qui succèdent. Cependant, cette méthode traite les lettres majuscules et minuscules séparément, ce qui signifie que “Z” majuscule serait triée comme «inférieure» que “a”.\nExemples",
+   "code": "[7]: a='Bonjour'\nb='bonjour'\nprint(\"'x'=='x'\",'x'=='x')\nprint(\"'x'=='y'\",'x'=='y')\nprint(\"'Z'<'a'\",'Z'<'a')\nprint(\"a==b\",a==b)\nprint(\"a>b\",a>b)\n'x'=='x' True\n'x'=='y' False\n'Z'<'a' True\na==b False\na>b False",
+   "cellules": [
+    {
+     "n": "[7]:",
+     "code": "a='Bonjour'\nb='bonjour'\nprint(\"'x'=='x'\",'x'=='x')\nprint(\"'x'=='y'\",'x'=='y')\nprint(\"'Z'<'a'\",'Z'<'a')\nprint(\"a==b\",a==b)\nprint(\"a>b\",a>b)",
+     "sortie": "'x'=='x' True\n'x'=='y' False\n'Z'<'a' True\na==b False\na>b False",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#6",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.1.3 Les opérateurs d’appartenance et d’identité",
+   "page": 4,
+   "page_fin": 5,
+   "texte": "Parmis les opérateurs reltionnels, on distingue deux opérateurs qui ne manquent pas d’importances. Ces deux opératreurs sont :\n• in : permet de tester l’appartenannce d’un élément à une liste d’éléments.\n• is : permet de tester l’identiter.\nExemples",
+   "code": "[8]: print(\"'a' in 'bonjour'\",'a' in 'bonjour')\n'a' in 'bonjour' False\n\n[9]: print(\"'on' in 'bonjour'\",'on' in 'bonjour')\n'on' in 'bonjour' True\n\n[10]: print(\"'O' in 'bonjour'\",'O' in 'bonjour')\n'O' in 'bonjour' False\n\n[11]: a=2\nb=5\nch1='abc'\nch2='abc'\nl1=['a','b','c']\nl2=['a','b','c']\nprint('a==b',a==b)\nprint('a is b',a is b)\nprint('ch1==ch2',ch1==ch2)\nprint('ch1 is ch2',ch1 is ch2)\nprint('l==l2',l1==l2)\nprint('l1 is l2',l1 is l2)\na==b False\na is b False\nch1==ch2 True\nch1 is ch2 True\nl==l2 True\nl1 is l2 False",
+   "cellules": [
+    {
+     "n": "[8]:",
+     "code": "print(\"'a' in 'bonjour'\",'a' in 'bonjour')",
+     "sortie": "'a' in 'bonjour' False",
+     "page": 4
+    },
+    {
+     "n": "[9]:",
+     "code": "print(\"'on' in 'bonjour'\",'on' in 'bonjour')",
+     "sortie": "'on' in 'bonjour' True",
+     "page": 4
+    },
+    {
+     "n": "[10]:",
+     "code": "print(\"'O' in 'bonjour'\",'O' in 'bonjour')",
+     "sortie": "'O' in 'bonjour' False",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#7",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.2 Opérateurs booléens",
+   "page": 5,
+   "page_fin": 5,
+   "texte": "Tandis que les opérateurs relationnels vérifient les relations entre plusieurs variables pour aboutir à des résultats booléens, les opérateurs booléens combinent des variables booléennes (True ou False) pour aboutir à des résultats booléens.\nEn Python, on distingue les trois opérateurs, qui sont pratiquement connus, and, or et not.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#8",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.2.1 And",
+   "page": 5,
+   "page_fin": 6,
+   "texte": "L’opérateur and agit sur deux valeurs booléennes (True ou False) et prend la valeur True si et seulement si les deux sont True. L’opérateur and est commutatif.\nExemples\nOn suppose les variables var1Vrai, var2Vrai, var3Faux et var4Faux qui prennent les valeurs booléennes, respequtivement, True, True, False et False.\nEvaluation d’une série d’opérations “and” sous Python\nL’objectif de ce paragraphe est de comprendre la manière d’évaluation d’une succession d’opérations\nand. Pour se faire, on propose les exemples suivants :",
+   "code": "[12]: var1Vrai=True\nvar2Vrai=True\nvar3Faux=False\nvar4Faux=False\nRes1=var1Vrai and var2Vrai\nRes2=var1Vrai and var3Faux\nRes3=var3Faux and var4Faux\nprint('{} and {} = {}'.format(var1Vrai, var2Vrai,Res1))\nprint('{} and {} = {}'.format(var1Vrai, var3Faux,Res2))\nprint('{} and {} = {}'.format(var3Faux, var4Faux,Res3))\nTrue and True = True\nTrue and False = False\nFalse and False = False\n\n[13]: #Eval1\nvar1Vrai=True\nvar2Vrai=True\nRes=var1Vrai and varNonDeclarer and var2Vrai\nprint(Res)\n ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-13-05c8b68b7da3> in <module>\n       2 var1Vrai=True\n       3 var2Vrai=True\n ----> 4 Res=var1Vrai and varNonDeclarer and var2Vrai\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined\n\n[14]: #Eval2\nvar1Vrai=True\nvar2Vrai=True\nRes=var1Vrai and var2Vrai and varNonDeclarer\nprint(Res)\n ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-14-1ca97353655d> in <module>\n       2 var1Vrai=True\n       3 var2Vrai=True\n ----> 4 Res=var1Vrai and var2Vrai and varNonDeclarer\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined\n\n[15]: #Eval3\nvar1Vrai=True\nvar3Faux=False\nRes=var3Faux and varNonDeclarer and var1Vrai\nprint(Res)\nFalse\n\n[16]: #Eval4\nvar1Vrai=True\nvar3Faux=False\nRes=var1Vrai and var3Faux and varNonDeclarer\nprint(Res)\nFalse",
+   "cellules": [
+    {
+     "n": "[12]:",
+     "code": "var1Vrai=True\nvar2Vrai=True\nvar3Faux=False\nvar4Faux=False\nRes1=var1Vrai and var2Vrai\nRes2=var1Vrai and var3Faux\nRes3=var3Faux and var4Faux\nprint('{} and {} = {}'.format(var1Vrai, var2Vrai,Res1))\nprint('{} and {} = {}'.format(var1Vrai, var3Faux,Res2))\nprint('{} and {} = {}'.format(var3Faux, var4Faux,Res3))",
+     "sortie": "True and True = True\nTrue and False = False\nFalse and False = False",
+     "page": 5
+    },
+    {
+     "n": "[14]:",
+     "code": "#Eval2\nvar1Vrai=True\nvar2Vrai=True\nRes=var1Vrai and var2Vrai and varNonDeclarer\nprint(Res)",
+     "sortie": " ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-14-1ca97353655d> in <module>\n       2 var1Vrai=True\n       3 var2Vrai=True\n ----> 4 Res=var1Vrai and var2Vrai and varNonDeclarer\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined",
+     "page": 6
+    },
+    {
+     "n": "[15]:",
+     "code": "#Eval3\nvar1Vrai=True\nvar3Faux=False\nRes=var3Faux and varNonDeclarer and var1Vrai\nprint(Res)",
+     "sortie": "False",
+     "page": 6
+    },
+    {
+     "n": "[16]:",
+     "code": "#Eval4\nvar1Vrai=True\nvar3Faux=False\nRes=var1Vrai and var3Faux and varNonDeclarer\nprint(Res)",
+     "sortie": "False",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#9",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.2.1 And",
+   "page": 6,
+   "page_fin": 7,
+   "texte": "On remarque, pour Eval1 Python a décecté une erreur. Cette dernière est de type NameError. Elle est relative à la variable varNonDeclarer qui est non déclarée. On peut dégager, que Python commence son évalutation de gauche vers la droite, il Commence par l’évéluation de var1Vrai and varNonDeclarer et ainsi de suite. Eval2 confirme cette hypothèse. Par contre, au niveau de Eval3, Python n’a pas détecté l’erreur précédemment citée, malgrés que la variable varNonDeclarer est, toujours, non déclarée. Ceci entraine une nouvelle hypothèse. Elle se base sur le fait qu’une seule valeur False dans une série d’opérations and évalue à False la série. Alors, Python arrête son évaluation d’une série d’opérations and une fois il atteint la valeur False. En effet, Eval4 confirme les deux hipothèses citées auparavant.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#10",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.2.2 OR",
+   "page": 7,
+   "page_fin": 8,
+   "texte": "L’opérateur or agit sur deux valeurs booléennes (True ou False) et prend la valeur True si et seulement si au moins une est True. Autrement dit, il prend la valeur False uniquement lorsque les deux valeurs sont False. L’opérateur or est commutatif.\nExemples\nOn suppose les variables var1Vrai, var2Vrai, var3Faux et var4Faux qui prennent les valeurs booléennes, respequtivement, True,True, False et False.\nEvaluation d’une série d’opérations “or” sous Python\nL’objectif de ce paragraphe est de comprendre la manière d’évaluation d’une succession d’opérations\nor. Pour se faire, on propose les exemples suivants :\nL’évaluation se fait toujours de gauche vers la droite. Ceci est confirmé, essentiellement, par Eval1, Eval2 et Eval4. Par Eval3 et Eval4, on dégage, d’une manière similaire à une série d’opérations\nand, que pour une série d’opérations or Python arrête l’évaluation une fois il atteint la valeur True.",
+   "code": "[17]: var1Vrai=True\nvar2Vrai=True\nvar3Faux=False\nvar4Faux=False\nRes1=var1Vrai or var2Vrai\nRes2=var1Vrai or var3Faux\nRes3=var3Faux or var4Faux\nprint('{} or {} = {}'.format(var1Vrai, var2Vrai,Res1))\nprint('{} or {} = {}'.format(var1Vrai, var3Faux,Res2))\nprint('{} or {} = {}'.format(var3Faux, var4Faux,Res3))\nTrue or True = True\nTrue or False = True\nFalse or False = False\n\n[18]: #Eval1\nvar1Faux=False\nvar2Faux=False\nRes=var1Faux or varNonDeclarer or var2Faux\nprint(Res)\n ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-18-ede9a0aee63c> in <module>\n       2 var1Faux=False\n       3 var2Faux=False\n ----> 4 Res=var1Faux or varNonDeclarer or var2Faux\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined\n\n[19]: #Eval2\nvar1Faux=False\nvar2Faux=False\nRes=var1Faux or var2Faux or varNonDeclarer\nprint(Res)\n ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-19-6bdcda876e64> in <module>\n       2 var1Faux=False\n       3 var2Faux=False\n ----> 4 Res=var1Faux or var2Faux or varNonDeclarer\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined\n\n[20]: #Eval3\nvar1Vrai=True\nvar1Faux=False\nRes=var1Vrai or varNonDeclarer or var1Faux\nprint(Res)\nTrue\n\n[21]: #Eval4\nvar1Vrai=True\nvar1Faux=False\nRes=var1Faux or var1Vrai or varNonDeclarer\nprint(Res)\nTrue",
+   "cellules": [
+    {
+     "n": "[17]:",
+     "code": "var1Vrai=True\nvar2Vrai=True\nvar3Faux=False\nvar4Faux=False\nRes1=var1Vrai or var2Vrai\nRes2=var1Vrai or var3Faux\nRes3=var3Faux or var4Faux\nprint('{} or {} = {}'.format(var1Vrai, var2Vrai,Res1))\nprint('{} or {} = {}'.format(var1Vrai, var3Faux,Res2))\nprint('{} or {} = {}'.format(var3Faux, var4Faux,Res3))",
+     "sortie": "True or True = True\nTrue or False = True\nFalse or False = False",
+     "page": 7
+    },
+    {
+     "n": "[18]:",
+     "code": "#Eval1\nvar1Faux=False\nvar2Faux=False\nRes=var1Faux or varNonDeclarer or var2Faux\nprint(Res)",
+     "sortie": " ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-18-ede9a0aee63c> in <module>\n       2 var1Faux=False\n       3 var2Faux=False\n ----> 4 Res=var1Faux or varNonDeclarer or var2Faux\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined",
+     "page": 7
+    },
+    {
+     "n": "[19]:",
+     "code": "#Eval2\nvar1Faux=False\nvar2Faux=False\nRes=var1Faux or var2Faux or varNonDeclarer\nprint(Res)",
+     "sortie": " ---------------------------------------------------------------------------\n NameError                                 Traceback (most recent call last)\n <ipython-input-19-6bdcda876e64> in <module>\n       2 var1Faux=False\n       3 var2Faux=False\n ----> 4 Res=var1Faux or var2Faux or varNonDeclarer\n       5 print(Res)\n NameError: name 'varNonDeclarer' is not defined",
+     "page": 8
+    },
+    {
+     "n": "[20]:",
+     "code": "#Eval3\nvar1Vrai=True\nvar1Faux=False\nRes=var1Vrai or varNonDeclarer or var1Faux\nprint(Res)",
+     "sortie": "True",
+     "page": 8
+    },
+    {
+     "n": "[21]:",
+     "code": "#Eval4\nvar1Vrai=True\nvar1Faux=False\nRes=var1Faux or var1Vrai or varNonDeclarer\nprint(Res)",
+     "sortie": "True",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#11",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.2.3 Not",
+   "page": 8,
+   "page_fin": 9,
+   "texte": "L’opérateur not agit sur une valeur booléenne (True ou False) et l’évalue à la valeur opposée (False devient True et True devient False).\nExemple",
+   "code": "[22]: varVrai=True\nvarFaux=False\nResNotVarVrai=not varVrai\nResNotVarFalse=not varFaux\nprint('le résultat de not {} est {}.'.format(varVrai, ResNotVarVrai))\nprint('le résultat de not {} est {}.'.format(varFaux, ResNotVarFalse))\nle résultat de not True est False.\nle résultat de not False est True.",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#12",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.3 Expression Logique",
+   "page": 9,
+   "page_fin": 9,
+   "texte": "Une expression logique est une combinaisons d’opérandes (variable ou constante) et d’opérateurs logiques. Les opérateurs logiques sont des opérateurs relationnels et booléens. Ceci se fait selon des règles bien définies. Ces règles peuvent se résumer en :\n1. Si l’opératreur est binaire, donc, il doit être cerner par deux opérandes. 2. Les types des opérandes et les opérateurs doivent être compatible. 3. L’évalution se fait par ordre de priorité des opérateurs et de gauche vers la droite. 4. Pour les opérateurs booléens “not” est le plus prioritaire ensuite “and” et enfin “or”. 5. Les parenthèses sont plus prioritaires.\nExemple",
+   "code": "[23]: a=5\nb=6\nd=5\nRes1= not a > b and a != d or a != d\nRes2= not (a > b) and (a != d) or (a != d)\nRes3= (not (a > b) and (a != d)) or (a != d)\nRes4= not ((a > b) and (a != d)) or (a != d)\nRes5= not((a > b) and (a != d) or (a != d))\nprint(Res1)\nprint(Res2)\nprint(Res3)\nprint(Res4)\nprint(Res5)\nFalse\nFalse\nFalse\nTrue\nTrue",
+   "cellules": [
+    {
+     "n": "[23]:",
+     "code": "a=5\nb=6\nd=5\nRes1= not a > b and a != d or a != d\nRes2= not (a > b) and (a != d) or (a != d)\nRes3= (not (a > b) and (a != d)) or (a != d)\nRes4= not ((a > b) and (a != d)) or (a != d)\nRes5= not((a > b) and (a != d) or (a != d))\nprint(Res1)\nprint(Res2)\nprint(Res3)\nprint(Res4)\nprint(Res5)",
+     "sortie": "False\nFalse\nFalse\nTrue\nTrue",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#13",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.3 Expression Logique",
+   "page": 9,
+   "page_fin": 10,
+   "texte": "On constate, par l’exemple précédent, que les parenthèses ajoutées dans les instructions associées à Res2 et Res3, n’ont rien changé au niveau des résultats. En effet, ces parenthèses n’ont pas modifié l’odre d’exécution des opérations. Elles offrent, peut être une lisibilité meilleurs, mais elles n’ont aucun effet sur l’exécution. Res1, Res2 et Res3 sont équivalentes. L’évalution se fait toujour dans l’odre suivant :\nPar contre, pour les instructions associées à Res4 et Res5, les parenthèses ont modifié l’ordre d’exécition. Par la suite, elles ont, même, modifié le résultat. Ainsi, l’ordre d’exécution des opérations est devenu :\n1. Res4 : not ((a > b) and (a != d)) or (a != d)\n1. eval1 : a > b => False 2. eval2 : a != d => False 3. eval3 : eval1 and eval2 => False 4. eval4 : not (eval3) => True 5. Res4 : eval4 => True",
+   "code": "- eval1 : a > b => False\n- eval2 : not eval1 => True\n- eval3 : a != d => False\n- eval4: eval1 and eval3 => False\n- eval5 : a != d => False\n- eval6 : eval4 or eval5 => False\n- résultat : eval6 => False",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#14",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "2.3 Expression Logique",
+   "page": 10,
+   "page_fin": 10,
+   "texte": "2. Res5 : not((a > b) and (a != d) or (a != d))\n1. eval1 : a > b => False 2. eval2 : a != d => False 3. eval3 : eval1 and eval2 => False 4. eval4 : a != d => False 5. eval5 : eval3 or eval4 => False 6. eval6 : not eval5 => True 7. Res5 : eval6 => True",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#15",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "3 Opérateurs mathématiques",
+   "page": 10,
+   "page_fin": 10,
+   "texte": "Les opérateurs mathématiques imitent les fonctions mathématiques de base, comme l’addition et la multiplication. Parmis les opérateurs mathématiques, on a, déjà, vu l’opérateur d’affectation. Dans cette section, on verra de plus près les autres opérateurs mathématiques fournis par Python. Ces opérateurs obéissent au règles de priorité que vous connaissez en mathématique.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#16",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "3.1 les Opérateurs de base",
+   "page": 10,
+   "page_fin": 11,
+   "texte": "Les opérateurs mathématiques de base sont l’addition, la soustraction, la multiplication et la division. Ils fonctionnent comme vous les connaissez en mathématique.\nExemple",
+   "code": "[24]: cinq = 5\ntrois = 3\naddition = cinq + trois\nsoustraction = cinq - trois\nmultiplication = cinq * trois\ndivision = cinq / trois\nprint('cinq + trois = {}'.format(addition))\nprint('cinq - trois = {}'.format(soustraction))\nprint('cinq * trois = {}'.format(multiplication))\nprint('cinq / trois = {}'.format(division))\ncinq + trois = 8\ncinq - trois = 2\ncinq * trois = 15\ncinq / trois = 1.6666666666666667",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#17",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "3.2 Autres opérateurs",
+   "page": 11,
+   "page_fin": 11,
+   "texte": "Python, fournit d’autres opérateurs mathématiques. Ces opérateurs sont le reste de la division entière (modulo), la division entière et la puissance. L’opérateur modulo en Python est symbolisé par ” % “. Le double slash” // ” symbolise la divison entière. Pour exprimer l’opérateur puissance, Python utilise le double étoile ” ** ”.\nExemple",
+   "code": "[25]: cinq = 5\ntrois = 3\nmodulo = cinq % trois\ndivisionEntière = cinq // trois\npuissance = cinq ** trois\nprint('cinq % trois = {}'.format(modulo))\nprint('cinq // trois = {}'.format(divisionEntière))\nprint('cinq ** trois = {}'.format(puissance))\ncinq % trois = 2\ncinq // trois = 1\ncinq ** trois = 125",
+   "cellules": [
+    {
+     "n": "[25]:",
+     "code": "cinq = 5\ntrois = 3\nmodulo = cinq % trois\ndivisionEntière = cinq // trois\npuissance = cinq ** trois\nprint('cinq % trois = {}'.format(modulo))\nprint('cinq // trois = {}'.format(divisionEntière))\nprint('cinq ** trois = {}'.format(puissance))",
+     "sortie": "cinq % trois = 2\ncinq // trois = 1\ncinq ** trois = 125",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 3 Opérations sur les variables#18",
+   "fichier": "Chapitre 3 Opérations sur les variables.pdf",
+   "chapitre": "Chapitre 3 Opérations sur les variables",
+   "section": "3.3 Raccourcis d’auto-affectation",
+   "page": 11,
+   "page_fin": 12,
+   "texte": "L’auto-affectation est souvent utilisée dans la programmation. Ceci consiste à utiliser une seule variable pour suivre l’évolution d’une valeur. Le changement de cette valeur soit basée d’une manière ou d’une autre sur sa valeur actuelle. Compter, incrémenter et plusieurs autres tâches impliqueront une auto-affectation. Python, comme plusieurs autres langages de programmation, offre un raccourcis pour ce genre d’opération. Dans l’exemple qui suit, on verra la syntaxe fournie par Python pour les raccourcis d’auto-affectation.\nExemple\nRemarque : L’évalution d’une expression mathématique, qui est une combinaison d’opérandes et opérateurs mathématiques, dépend du contexte. C’est-à-dire du type de données sur lesquelles les opérateurs agissent.",
+   "code": "[26]: varInt = 5\nvarInt+=1 # <==> (varInt = varInt + 1)\nprint(varInt)\nvarInt-=2 # <==> (varInt = varInt - 2)\nprint(varInt)\nvarInt*=10 # <==> (varInt = varInt * 10)\nprint(varInt)\nvarInt//=2 # <==> (varInt = varInt // 2)\nprint(varInt)\nvarInt%=7 # <==> (varInt = varInt %3)\nprint(varInt)\nvarInt/=2 # <==> (varInt = varInt / 2)\nprint(varInt)\nvarInt**=-5 # <==> (varInt = varInt ** -5)\nprint(varInt)\n6\n4\n40\n20\n6\n3.0\n0.00411522633744856",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#1",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "1 Introduction",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "En Python, on appelle conteneur (container) un moyen qui peut contenir plusieurs valeurs en même temps. Ce chapitre présente les contenuers de base de Python. Ces conteneurs sont les séquences, les ensembles et les dictionnaires. Les séquences regroupent les chaînes de caractères, les listes et les tuples.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#2",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "2 Mutabilité en Python",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "L’idée de mutabilité en Python consiste au fait que la valeur d’une variable peut ou non être modifiée après la déclaration. On reviendra sur la mutabilité des variables de type de base en Python plutard. Exactement lorsqu’on verra les fonctions. Ce qui est imporant, jusqu’ici, c’est d’avoir l’idée qu’on Python, il y a des variables mutables et d’autres non mutables.\nVariable mutable : Une variable dont la valeur peut changer après avoir été déclarée.\nVariable non mutable : Une variable dont la valeur ne peut pas changer après avoir été déclarée.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#3",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3 Les séquences",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Par définition une séquence est une succession d’éléments. Chaque élément d’une séquence a son propre rang. Autrement dit, chaque élément de la séquence a son propre indice qui reflète sa position dans la séquence.\nEn terme de séquence, Python offre les chaines de caractères, les listes et les tuples.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#4",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1 Les listes",
+   "page": 1,
+   "page_fin": 2,
+   "texte": "Une liste est une séquence d’élément mutable. C’est une structure de données qui contient une série de valeurs. Python autorise la construction de liste contenant des valeurs de types différents (par exemple entier et chaîne de caractères), ce qui leur confère une grande flexibilité. Une liste est déclarée par une série de valeurs (n’oubliez pas les guillemets, simples ou doubles, s’il s’agit de chaînes de caractères) séparées par des virgules et le tout encadré par des crochets. En voici quelques exemples :\nLorsque l’on affiche une liste, Python la restitue telle qu’elle a été saisie.",
+   "code": "[1]: animaux = [' girafe ', 'tigre ', 'singe ', 'souris ']\ntailles = [5, 2.5 , 1.75 , 0.15]\nmixte = ['girafe', 5, 'souris', 0.15, 'souris']\nmixte\n\n[1]: ['girafe', 5, 'souris', 0.15, 'souris']",
+   "cellules": [
+    {
+     "n": "[1]:",
+     "code": "animaux = [' girafe ', 'tigre ', 'singe ', 'souris ']\ntailles = [5, 2.5 , 1.75 , 0.15]\nmixte = ['girafe', 5, 'souris', 0.15, 'souris']\nmixte",
+     "sortie": "['girafe', 5, 'souris', 0.15, 'souris']",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#5",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.1 Notion d’indice",
+   "page": 2,
+   "page_fin": 3,
+   "texte": "Un des grands avantages d’une liste est que vous pouvez appeler ses éléments par leur position. Ce numéro est appelé indice (ou index).\nAttention !!! les indices d’une liste de n éléments commence à 0 et se termine à n-1. Voyez l’exemple suivant :\nPar conséquent, si on appelle l’élément d’indice 4 de notre liste, Python renverra un message d’erreur :\nIndiçage négatif\nLa liste peut également être indexée avec des nombres négatifs selon le modèle suivant :\nou encore :\nLes indices négatifs reviennent à compter à partir de la fin. Leur principal avantage est que vous pouvez accéder au dernier élément d’une liste à l’aide de l’indice -1 sans pour autant connaître la longueur de cette liste. L’avant-dernier élément a lui l’indice -2, l’avant-avant dernier l’indice -3, etc.",
+   "code": "liste : [' girafe ', 'tigre ', 'singe ', 'souris ']\nindice :    0           1         2          3\n\n[2]: animaux = ['girafe ','tigre ','singe ','souris ']\nprint(animaux[0],animaux[3])\ngirafe  souris\n\n[3]: animaux[4]\n ---------------------------------------------------------------------------\n IndexError                                Traceback (most recent call last)\n <ipython-input-3-3b1dc0f433f7> in <module>\n ----> 1 animaux[4]\n IndexError: list index out of range\n\nliste :       [' girafe ', 'tigre ', 'singe ', 'souris ']\nindice positif :   0           1         2         3\nindice né gatif : -4          -3        -2        -1\n\nliste :          ['A','B','C','D','E','F']\nindice positif :   0   1   2   3   4   5\nindice né gatif : -6  -5  -4  -3  -2  -1\n\n[4]: animaux[-1]\n\n[4]: 'souris '\n\n[5]: animaux[-2]\n\n[5]: 'singe '\n\n[6]: animaux[-4]\n\n[6]: 'girafe '",
+   "cellules": [
+    {
+     "n": "[2]:",
+     "code": "animaux = ['girafe ','tigre ','singe ','souris ']\nprint(animaux[0],animaux[3])",
+     "sortie": "girafe  souris",
+     "page": 2
+    },
+    {
+     "n": "[3]:",
+     "code": "animaux[4]",
+     "sortie": " ---------------------------------------------------------------------------\n IndexError                                Traceback (most recent call last)\n <ipython-input-3-3b1dc0f433f7> in <module>\n ----> 1 animaux[4]\n IndexError: list index out of range",
+     "page": 2
+    },
+    {
+     "n": "[4]:",
+     "code": "animaux[-1]",
+     "sortie": "'souris '",
+     "page": 2
+    },
+    {
+     "n": "[5]:",
+     "code": "animaux[-2]",
+     "sortie": "'singe '",
+     "page": 3
+    },
+    {
+     "n": "[6]:",
+     "code": "animaux[-4]",
+     "sortie": "'girafe '",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#6",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.2 Opérations sur les listes",
+   "page": 3,
+   "page_fin": 4,
+   "texte": "Tout comme les chaînes de caractères, les listes supportent l’opérateur + de concaténation, ainsi que l’opérateur * pour la duplication :\nL’opérateur + est très pratique pour concaténer deux listes.\nAttention !!! L’opérateur “*” permet, uniquement, de multiplier une liste par un entier.\nVous pouvez aussi utiliser la méthode append() lorsque vous souhaitez ajouter un seul élément à la fin d’une liste. Dans l’exemple suivant nous allons créer deux listes vides :\nNous allons ajouter à la liste “a” deux éléments, le premier par concaténation et le deuxième par la méthode “append()” :\nNous pouvons utiliser la méthode “extend()” pour ajouter une liste à la fin d’une autre, par exemple, nous allons ajouter la liste [1,3] à la fin de “a” :",
+   "code": "[7]: ani1 = [' girafe ', 'tigre ']\nani2 = ['singe ', 'souris ']\nAA=ani1 + ani2\nAA\n\n[7]: [' girafe ', 'tigre ', 'singe ', 'souris ']\n\n[8]: ani1 *3\n\n[8]: [' girafe ', 'tigre ', ' girafe ', 'tigre ', ' girafe ', 'tigre ']\n\n[9]: a = []\nb=list()\na,b\n\n[9]: ([], [])\n\n[10]: a = a + [ -5]\na\n\n[10]: [-5]\n\n[11]: a.append (13)\na\n\n[11]: [-5, 13]\n\n[12]: a.extend([1,3])\na\n\n[12]: [-5, 13, 1, 3]",
+   "cellules": [
+    {
+     "n": "[7]:",
+     "code": "ani1 = [' girafe ', 'tigre ']\nani2 = ['singe ', 'souris ']\nAA=ani1 + ani2\nAA",
+     "sortie": "[' girafe ', 'tigre ', 'singe ', 'souris ']",
+     "page": 3
+    },
+    {
+     "n": "[8]:",
+     "code": "ani1 *3",
+     "sortie": "[' girafe ', 'tigre ', ' girafe ', 'tigre ', ' girafe ', 'tigre ']",
+     "page": 3
+    },
+    {
+     "n": "[9]:",
+     "code": "a = []\nb=list()\na,b",
+     "sortie": "([], [])",
+     "page": 3
+    },
+    {
+     "n": "[10]:",
+     "code": "a = a + [ -5]\na",
+     "sortie": "[-5]",
+     "page": 3
+    },
+    {
+     "n": "[11]:",
+     "code": "a.append (13)\na",
+     "sortie": "[-5, 13]",
+     "page": 3
+    },
+    {
+     "n": "[12]:",
+     "code": "a.extend([1,3])\na",
+     "sortie": "[-5, 13, 1, 3]",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#7",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.3 Tranches (slicing)",
+   "page": 4,
+   "page_fin": 5,
+   "texte": "Un autre avantage des listes est la possibilité de sélectionner une partie d’une liste en utilisant un indiçage construit sur le modèle [m:n+1:p] pour récupérer les éléments, à partir de celui d’indice\nm jusqu’à celui d’indice n avec un pas égale à p. On dit alors qu’on récupère une tranche de la liste.\nExemple 1\nExemple 2",
+   "code": "[13]: print(animaux)\nprint('Tous les éléments de la liste --> animaux [:] :',animaux [:])\nprint('Les Trois premiers éléments de la liste --> animaux [:3] :',animaux [0:2])\nprint('Les Trois premiers éléments de la liste --> animaux [0:3] :',animaux [:3])\nprint(\"Les éléments à partir de celui d'indice 2 --> animaux [2:] :\",animaux [0:])\nprint('Les Trois derniers éléments de la liste --> animaux [-3:] :',animaux [-3:])\nprint('Tous les éléments de la liste sauf les deux derniers --> animaux [:-2] :',animaux [:-2])\nprint('Tous les éléments de la liste avec un pas égale à 2 --> animaux [::2] :',animaux [::2])\n['girafe ', 'tigre ', 'singe ', 'souris ']\nTous les éléments de la liste --> animaux [:] : ['girafe ', 'tigre ', 'singe ',\n'souris ']\nLes Trois premiers éléments de la liste --> animaux [:3] : ['girafe ', 'tigre ']\nLes Trois premiers éléments de la liste --> animaux [0:3] : ['girafe ', 'tigre\n', 'singe ']\nLes éléments à partir de celui d'indice 2 --> animaux [2:] : ['girafe ', 'tigre\n', 'singe ', 'souris ']\nLes Trois derniers éléments de la liste --> animaux [-3:] : ['tigre ', 'singe ',\n'souris ']\nTous les éléments de la liste sauf les deux derniers --> animaux [:-2] :\n['girafe ', 'tigre ']\nTous les éléments de la liste avec un pas égale à 2 --> animaux [::2] : ['girafe\n', 'singe ']\n\n[14]: x = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\nprint('\\n',x,'\\n',x[::2],'\\n',x[1:6:3])\n [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n [0, 2, 4, 6, 8]\n [1, 4]",
+   "cellules": [
+    {
+     "n": "[13]:",
+     "code": "print(animaux)\nprint('Tous les éléments de la liste --> animaux [:] :',animaux [:])\nprint('Les Trois premiers éléments de la liste --> animaux [:3] :',animaux [0:2])\nprint('Les Trois premiers éléments de la liste --> animaux [0:3] :',animaux [:3])\nprint(\"Les éléments à partir de celui d'indice 2 --> animaux [2:] :\",animaux [0:])\nprint('Les Trois derniers éléments de la liste --> animaux [-3:] :',animaux [-3:])\nprint('Tous les éléments de la liste sauf les deux derniers --> animaux [:-2] :',animaux [:-2])\nprint('Tous les éléments de la liste avec un pas égale à 2 --> animaux [::2] :',animaux [::2])",
+     "sortie": "['girafe ', 'tigre ', 'singe ', 'souris ']\nTous les éléments de la liste --> animaux [:] : ['girafe ', 'tigre ', 'singe ',\n'souris ']\nLes Trois premiers éléments de la liste --> animaux [:3] : ['girafe ', 'tigre ']\nLes Trois premiers éléments de la liste --> animaux [0:3] : ['girafe ', 'tigre\n', 'singe ']\nLes éléments à partir de celui d'indice 2 --> animaux [2:] : ['girafe ', 'tigre\n', 'singe ', 'souris ']\nLes Trois derniers éléments de la liste --> animaux [-3:] : ['tigre ', 'singe ',\n'souris ']\nTous les éléments de la liste sauf les deux derniers --> animaux [:-2] :\n['girafe ', 'tigre ']\nTous les éléments de la liste avec un pas égale à 2 --> animaux [::2] : ['girafe\n', 'singe ']",
+     "page": 4
+    },
+    {
+     "n": "[14]:",
+     "code": "x = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\nprint('\\n',x,'\\n',x[::2],'\\n',x[1:6:3])",
+     "sortie": " [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n [0, 2, 4, 6, 8]\n [1, 4]",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#8",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.4 Méthodes associées aux listes",
+   "page": 5,
+   "page_fin": 6,
+   "texte": "Comme pour les chaînes de caractères, les listes possèdent de nombreuses méthodes qui leur sont propres et qui peuvent se révéler très pratiques. On rappelle qu’une méthode est une fonction qui agit sur l’objet auquel elle est attachée par un point.\nLa méthode .append(), que l’on a déjà vu au chapitre 4 Listes, ajoute un élément à la fin d’une liste :\nqui est équivalent à :\nConseil : préférez la version avec .append() qui est plus compacte et facile à lire.\nLa méthode .insert() insère un objet dans une liste avec un indice déterminé :\nL’instruction del supprime un élément d’une liste à un indice déterminé :\nRemarque : Contrairement aux autres méthodes associées aux listes, del est une instruction générale de Python, utilisable pour d’autres objets que des listes. Celle-ci ne prend pas de parenthèse.",
+   "code": ".append()\n\na = [1, 2, 3]\na. append (5)\na\n[1, 2, 3, 5]\n\na = [1, 2, 3]\na = a + [5]\na\n[1, 2, 3, 5]\n\n.insert()\n\na. insert (2, -15)\na\n[1, 2, -15, 3, 5]\ndel\n\ndel a[1]\na\n[1, -15, 3, 5]\n\n.remove()",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#9",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.4 Méthodes associées aux listes",
+   "page": 6,
+   "page_fin": 7,
+   "texte": "La méthode .remove() supprime un élément d’une liste à partir de sa valeur :\nLa méthode .sort() trie une liste :\nLa méthode .reverse() inverse une liste : a. reverse () a[3, 1, -15]\nLa méthode .count() compte le nombre d’éléments (passés en argument) dans une liste :\nla fonction list() qui prend n’importe quel objet séquentiel (liste, chaîne de caractères, etc.) et qui renvoie une liste :\nL’opérateur in teste si un élément fait partie d’une liste.\nLa variation avec not permet, a contrario, de vérifier qu’un élément n’est pas dans une liste.\nIl est très important de savoir que l’affectation d’une liste (à partir d’une liste préexistante) crée en réalité une référence et non une copie :\nVous voyez que la modification de x modifie y aussi! Pour éviter ce problème, il va falloir créer une copie explicite de la liste initiale. Observez cet exemple :",
+   "code": "a. remove (5)\na\n[1, -15, 3]\n.sort()\n\na. sort ()\na\n[ -15 , 1, 3]\n.reverse()\n\n.count()\n\na=[1 , 2, 4, 3, 1, 1]\na. count (1)\n3\na. count (4)\n1\na. count (23)\n0\nConstruction d’une liste par itération:\n\nseq = \" CAAAGGTAACGC \"\nlist ( seq )\n['C', 'A', 'A', 'A', 'G', 'G', 'T', 'A', 'A', 'C', 'G', 'C ']\nTest d’appartenance:\n\nliste = [1, 3, 5, 7, 9]\n3 in liste\nTrue\n4 in liste\nFalse\n3 not in liste\nFalse\n4 not in liste\nTrue\n\nCopie de listes:\n\nx = [1 ,2 ,3]\ny = x\ny\n[1, 2, 3]\nx [1] = -15\nx\n[1, -15, 3]\ny\n[1, -15, 3]\n\nx = [1, 2, 3]\ny = x[:]\nx [1] = -15\ny\n[1, 2, 3]",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#10",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.4 Méthodes associées aux listes",
+   "page": 7,
+   "page_fin": 8,
+   "texte": "L’instruction x[:] a créé une copie « à la volée » de la liste x. Vous pouvez utiliser aussi la fonction list() qui renvoie explicitement une liste :\nLa méthode de copie qui fonctionne à tous les coups consiste à appeler la fonction deepcopy() du module copy.",
+   "code": "x = [1, 2, 3]\ny = list (x)\nx [1] = -15\ny\n[1, 2, 3]\n\nimport copy\nx = [[1 , 2], [3, 4]]\nx\n[[1 , 2], [3, 4]]\ny = copy . deepcopy (x)\nx [1][1] = 99\nx\n[[1 , 2], [3, 99]]\ny\n[[1 , 2], [3, 4]]\n\n[15]: l1=[1,2,3]\nl2=l1[:]\nprint('\\nl1:',l1,'\\nl2:',l2)\nl1.append(4)\nl2.pop()\nprint('\\nl1:',l1,'\\nl2:',l2)\nl1: [1, 2, 3]\nl2: [1, 2, 3]\nl1: [1, 2, 3, 4]\nl2: [1, 2]\n\n[16]: import copy\nx = [[1 , 2], [3, 4]]\nprint(x)\n#[[1 , 2], [3, 4]]\ny = copy.copy (x)\nx [1][1] = 99\nprint(x)\n#[[1 , 2], [3, 99]]\nprint(y)\n#[[1 , 2], [3, 4]]\n[[1, 2], [3, 4]]\n[[1, 2], [3, 99]]\n[[1, 2], [3, 99]]",
+   "cellules": [
+    {
+     "n": "[15]:",
+     "code": "l1=[1,2,3]\nl2=l1[:]\nprint('\\nl1:',l1,'\\nl2:',l2)\nl1.append(4)\nl2.pop()\nprint('\\nl1:',l1,'\\nl2:',l2)",
+     "sortie": "l1: [1, 2, 3]\nl2: [1, 2, 3]\nl1: [1, 2, 3, 4]\nl2: [1, 2]",
+     "page": 8
+    },
+    {
+     "n": "[16]:",
+     "code": "import copy\nx = [[1 , 2], [3, 4]]\nprint(x)\n#[[1 , 2], [3, 4]]\ny = copy.copy (x)\nx [1][1] = 99\nprint(x)\n#[[1 , 2], [3, 99]]\nprint(y)\n#[[1 , 2], [3, 4]]",
+     "sortie": "[[1, 2], [3, 4]]\n[[1, 2], [3, 99]]\n[[1, 2], [3, 99]]",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#11",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.1.5 Liste par compréhension",
+   "page": 8,
+   "page_fin": 9,
+   "texte": "C’est un moyen partique pour la création de listes.\nSyntaxe\nExemples :\nSi on souhaite créer la liste L2 contenant les éléments supérieurs à partir de la liste L1 :\nIl est possible d’atteindre le même résultat en utilisant la technique de construction des listes par compréhension :\nIl est aussi possilble d’exécuter une fonction sur chaque élément. Par exemple, le carré des éléments suppérieurs à 5 à partir de la liste L1 :",
+   "code": "nouvelleList = [fonction(item) for item in list if condition(item)]\n\n[17]: L1 = [1,4,2,7,1,9,0,3,4,6,6,6,8,3]\n\n[18]: L2 = []\nfor x in L1:\n    if x > 5:\n        L2.append(x)\nprint(L2)\n[7, 9, 6, 6, 6, 8]\n\n[19]: L2=[x for x in L1 if x > 5]\nprint(L2)\n[7, 9, 6, 6, 6, 8]\n\n[20]: L2=[x**2 for x in L1 if x > 5]\nprint(L2)\n[49, 81, 36, 36, 36, 64]",
+   "cellules": [
+    {
+     "n": "[17]:",
+     "code": "L1 = [1,4,2,7,1,9,0,3,4,6,6,6,8,3]",
+     "sortie": "",
+     "page": 8
+    },
+    {
+     "n": "[18]:",
+     "code": "L2 = []\nfor x in L1:\n    if x > 5:\n        L2.append(x)\nprint(L2)",
+     "sortie": "[7, 9, 6, 6, 6, 8]",
+     "page": 8
+    },
+    {
+     "n": "[19]:",
+     "code": "L2=[x for x in L1 if x > 5]\nprint(L2)",
+     "sortie": "[7, 9, 6, 6, 6, 8]",
+     "page": 9
+    },
+    {
+     "n": "[20]:",
+     "code": "L2=[x**2 for x in L1 if x > 5]\nprint(L2)",
+     "sortie": "[49, 81, 36, 36, 36, 64]",
+     "page": 9
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#12",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.2 Les tuples",
+   "page": 9,
+   "page_fin": 10,
+   "texte": "En traitant les listes, on a remarqué qu’il est possible de modifier dans une liste déjà déclarée. En effet, il est possible de supprimer, de modifier et d’ajouter un élément. Ceci est du au fait qu’une liste est mutable.\nPar ailleurs, un tuple peut être défini comme une liste non modifiable. Un tuple est une séquence d’élément non mutable. C’est à dire, une fois est déclaré, un tuple n’accepte pas des opératrions de modification.\nUn tuple est déclarée par une série de valeurs (n’oubliez pas les guillemets, simples ou doubles, s’il s’agit de chaînes de caractères) séparées par des virgules, et le tout encadré par des parenthèses. En voici quelques exemples :\nAttention : un tuple est non mutable.\nSelon les exemples précédants, on pourra conclure qu’un tuple est géré de la même manièrer qu’une liste. La différence entre les deux réside dans :",
+   "code": "[21]: t1=()\nt2=tuple()\nanimaux = ('girafe ', 'tigre ', 'singe ', 'souris ')\ntailles = (5, 2.5 , 1.75 , 0.15)\nmixte = ('girafe', 5, 'souris', 0.15, 'souris')\nprint(t1)\nprint(t2)\nprint('premier élément du tuple animaux :',animaux[0])\nprint('dernier élément du tuple animaux :',animaux[3])\nprint('dernier élément du tuple tailles :',tailles[-1])\nprint('premier élément du tuple animaux :',tailles[-4])\nprint('mixte =',mixte)\nprint(\"le nombre d'élément du tuple animaux :\",len ( animaux ))\nprint('animaux [0:2] :',animaux [0:2])\nprint('animaux [:3] :',animaux [:3])\nprint('animaux [0:] :',animaux [0:])\nprint('animaux [:] :',animaux [:])\nprint('animaux [1:] :',animaux [1:])\nprint('animaux [1: -1] :',animaux [1: -1])\nprint('animaux [1::2] :',animaux [1::2])\nprint(tuple( range (10)))\n()\n()\npremier élément du tuple animaux : girafe\ndernier élément du tuple animaux : souris\ndernier élément du tuple tailles : 0.15\npremier élément du tuple animaux : 5\nmixte = ('girafe', 5, 'souris', 0.15, 'souris')\nle nombre d'élément du tuple animaux : 4\nanimaux [0:2] : ('girafe ', 'tigre ')\nanimaux [:3] : ('girafe ', 'tigre ', 'singe ')\nanimaux [0:] : ('girafe ', 'tigre ', 'singe ', 'souris ')\nanimaux [:] : ('girafe ', 'tigre ', 'singe ', 'souris ')\nanimaux [1:] : ('tigre ', 'singe ', 'souris ')\nanimaux [1: -1] : ('tigre ', 'singe ')\nanimaux [1::2] : ('tigre ', 'souris ')\n(0, 1, 2, 3, 4, 5, 6, 7, 8, 9)\n\n[22]: listAnimaux = ['girafe ', 'tigre ', 'singe ', 'souris ']\nprint(listAnimaux)\nlistAnimaux[1]='lion'\nprint(listAnimaux)\ntupleAnimaux = ('girafe ', 'tigre ', 'singe ', 'souris ')\nprint(tupleAnimaux)\ntupleAnimaux[1]='lion'\nprint(tupleAnimaux)\n['girafe ', 'tigre ', 'singe ', 'souris ']\n['girafe ', 'lion', 'singe ', 'souris ']\n('girafe ', 'tigre ', 'singe ', 'souris ')\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-22-f850b2e217a9> in <module>\n       5 tupleAnimaux = ('girafe ', 'tigre ', 'singe ', 'souris ')\n       6 print(tupleAnimaux)\n ----> 7 tupleAnimaux[1]='lion'\n       8 print(tupleAnimaux)\n TypeError: 'tuple' object does not support item assignment",
+   "cellules": [
+    {
+     "n": "[22]:",
+     "code": "listAnimaux = ['girafe ', 'tigre ', 'singe ', 'souris ']\nprint(listAnimaux)\nlistAnimaux[1]='lion'\nprint(listAnimaux)\ntupleAnimaux = ('girafe ', 'tigre ', 'singe ', 'souris ')\nprint(tupleAnimaux)\ntupleAnimaux[1]='lion'\nprint(tupleAnimaux)",
+     "sortie": "['girafe ', 'tigre ', 'singe ', 'souris ']\n['girafe ', 'lion', 'singe ', 'souris ']\n('girafe ', 'tigre ', 'singe ', 'souris ')\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-22-f850b2e217a9> in <module>\n       5 tupleAnimaux = ('girafe ', 'tigre ', 'singe ', 'souris ')\n       6 print(tupleAnimaux)\n ----> 7 tupleAnimaux[1]='lion'\n       8 print(tupleAnimaux)\n TypeError: 'tuple' object does not support item assignment",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#13",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.2 Les tuples",
+   "page": 10,
+   "page_fin": 11,
+   "texte": "• un tuple est déclaré en utlisant des parenthèses ou bien tuple() alors qu’une liste en utilisant des crochets ou bien list().\n• un tuple non mutable alors q’une liste est mutable. En effet dans l’exemple précédant, l’instruction tupleAnimaux[1]=‘lion’ a engendré une erreur. Par contre, dans le cas d’une liste la modification décrite par l’instruction listAnimaux[1]=‘lion’ c’est éxécutée sans aucun problème.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#14",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.3 Les chaines de caractères",
+   "page": 11,
+   "page_fin": 11,
+   "texte": "Une chaine de caractère est une séquence non mutable de caractère. C’est à dire, d’une part elle n’accepte pas de modification, une fois déclarée, et que ces éléments sont uniquement des caractères. Cahque caractère est reconnu par un indice indiquant sa position dans la chaine.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#15",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.3.1 Déclaration de chaines de caractères",
+   "page": 11,
+   "page_fin": 13,
+   "texte": "Python offre quatre syntaxes pour la déclaration de chaine de caractère :\nl’indiçage et le trançage ce font d’une manière identique à celle des listes et des tuples. En effet, il s’agit toujours d’une séquence. Le premier indice est “0” et le dernier indice est “la longueur de la chaine -1”.\nAttention Les Chaines de caracthères sont non mutables.",
+   "code": "[23]: ch1=' c\\'est Ma chaine1'\nch2=\"Ma \\\"chaine\\\"\\n2\"\nch3=''' c'est Ma chaine\n3'''\nch4=\"\"\"Ma \"chaine\"\n4\"\"\"\nprint(ch1)\nprint(ch2)\nprint(ch3)\nprint(ch4)\n c'est Ma chaine1\nMa \"chaine\"\n2\n c'est Ma chaine\n3\nMa \"chaine\"\n4\n\n[24]: ch1=\"\"\nch2=str()\nmaChaine = \"C'est la première ligne de ma chaine carctère.\\nC'est la deuxièmeligne de ma chaine\"\nprint(t1)\nprint(t2)\nprint('le premier carctère de maChaine :',maChaine[0])\nprint('dernier carctère de maChaine :',maChaine[len(maChaine)-1])\nprint('dernier carctère de maChaine :',maChaine[-1])\nprint('Le carctère :',maChaine[46],\"veut dire un retour à la ligne\")\nprint(\"le nombre de carctères de maChaine :\",len(maChaine))\nprint('maChaine [0:2] :',maChaine [0:2])\nprint('maChaine [:3] :',maChaine [:3])\nprint('maChaine [0:] :',maChaine [0:])\nprint('maChaine [:] :',maChaine [:])\nprint('maChaine [1:] :',maChaine [1:])\nprint('maChaine [1: -1] :',maChaine [1: -1])\nprint('maChaine [1::2] :',maChaine [1::2])\n()\n()\nle premier carctère de maChaine : C\ndernier carctère de maChaine : e\ndernier carctère de maChaine : e\nLe carctère :\n veut dire un retour à la ligne\nle nombre de carctères de maChaine : 83\nmaChaine [0:2] : C'\nmaChaine [:3] : C'e\nmaChaine [0:] : C'est la première ligne de ma chaine carctère.\nC'est la deuxième ligne de ma chaine\nmaChaine [:] : C'est la première ligne de ma chaine carctère.\nC'est la deuxième ligne de ma chaine\nmaChaine [1:] : 'est la première ligne de ma chaine carctère.\nC'est la deuxième ligne de ma chaine\nmaChaine [1: -1] : 'est la première ligne de ma chaine carctère.\nC'est la deuxième ligne de ma chain\nmaChaine [1::2] : 's apeir in em hiecrtr.Cetl exèelged acan\n\n[25]: maChaine =\"Banjour\"\n#on souhaite corriger l'erreur par remplacer \"a\" par \"o\"\nprint(maChaine[1])\nmaChaine[1]=\"o\"\nprint(maChaine)\na\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-25-646190d03851> in <module>\n       2 #on souhaite corriger l'erreur par remplacer \"a\" par \"o\"\n       3 print(maChaine[1])\n ----> 4 maChaine[1]=\"o\"\n       5 print(maChaine)\n TypeError: 'str' object does not support item assignment",
+   "cellules": [
+    {
+     "n": "[23]:",
+     "code": "ch1=' c\\'est Ma chaine1'\nch2=\"Ma \\\"chaine\\\"\\n2\"\nch3=''' c'est Ma chaine\n3'''\nch4=\"\"\"Ma \"chaine\"\n4\"\"\"\nprint(ch1)\nprint(ch2)\nprint(ch3)\nprint(ch4)",
+     "sortie": " c'est Ma chaine1\nMa \"chaine\"\n2\n c'est Ma chaine\n3\nMa \"chaine\"\n4",
+     "page": 11
+    },
+    {
+     "n": "[25]:",
+     "code": "maChaine =\"Banjour\"\n#on souhaite corriger l'erreur par remplacer \"a\" par \"o\"\nprint(maChaine[1])\nmaChaine[1]=\"o\"\nprint(maChaine)",
+     "sortie": "a\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-25-646190d03851> in <module>\n       2 #on souhaite corriger l'erreur par remplacer \"a\" par \"o\"\n       3 print(maChaine[1])\n ----> 4 maChaine[1]=\"o\"\n       5 print(maChaine)\n TypeError: 'str' object does not support item assignment",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#16",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.3.2 Caractères spéciaux",
+   "page": 13,
+   "page_fin": 13,
+   "texte": "Il existe certains caractères spéciaux comme ”\\n” que nous avons déjà vu (pour le retour à la ligne). Le caractère ”\\t” produit une tabulation. Si vous voulez écrire des guillemets simples ou doubles et que ceux-ci ne soient pas confondus avec les guillemets de déclaration de la chaîne de caractères, vous pouvez utiliser \\’ ou \\”.\nExemple :",
+   "code": "[26]: machaine='c'est une chaine'\nprint(machaine)\n   File \"<ipython-input-26-8946d6497290>\", line 1\n     machaine='c'est une chaine'\n                 ^\n SyntaxError: invalid syntax\n\n[27]: machaine='c\\'est une chaine'\nprint(machaine)\nc'est une chaine",
+   "cellules": [
+    {
+     "n": "[26]:",
+     "code": "machaine='c'est une chaine'\nprint(machaine)",
+     "sortie": "   File \"<ipython-input-26-8946d6497290>\", line 1\n     machaine='c'est une chaine'\n                 ^\n SyntaxError: invalid syntax",
+     "page": 13
+    },
+    {
+     "n": "[27]:",
+     "code": "machaine='c\\'est une chaine'\nprint(machaine)",
+     "sortie": "c'est une chaine",
+     "page": 13
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#17",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "3.3.3 Méthodes associées aux chaînes de caractères",
+   "page": 13,
+   "page_fin": 15,
+   "texte": "Supposant que la chaine de caractère est nommée “maChaine”, la syntaxe générale de l’utilsation de ces méthodes est : maChaine.methode()\nAttention : Ces méthodes ne modifient pas la chaine d’origine. Elle renvoie une nouvelle chaine.\nmaChaine.split(sep, maxsplit) : renvoie une liste de sous chaines. Les deux paramètres sep (le séparateur choisie) et maxsplit (le nombre max de split désiré) sont optionnels. Le séparateur par défaut est l’espace.\nsep.join(iterable) : renvoie la chaine résultante de la jointure des sous-chaines stockées dans un étirable avec sep jourera l’élément de jointure.\nmaChaine.find(sch, Ideb, Istop) : renvoie la première position d’une sous-chaine sch. Les arguments Ideb et Istop sont optionnels.\nmaChaine.replace(ach, nch, nb) : remplace les nb premières occurrence de la sous chaine ach par nch. nb est optionnel. Si on n’attribut aucune valeur à nb, alors toute les occurrences de ach seront remplacer par nch.\nmaChaine.lower() : convertit une chaine en minuscules.\nmaChaine.upper() : convertit une chaine en majuscules.",
+   "code": "[28]: maChaine=\"c'est ma chaine de teste, en appliquant certaines méthode, voyons ceque donnera comme résultat.\"\nprint(\"************************* split ******************************\")\nresSplitSepParDefaut=maChaine.split()\nprint(\"le résultat de split sans changer les paramètres par défaut :\\n\",resSplitSepParDefaut)\nresMaxSplit4=maChaine.split(maxsplit=4)\nprint(\"le résultat de split avec un maxsplit = 4 :\\n\",resMaxSplit4)\nresSplitSepVirgule=maChaine.split(',')\nprint(\"le résultat de split avec le séparateur virgule :\\n\",resSplitSepVirgule)\nprint(\"************************* join ******************************\")\nmaNouvelleChaine=','.join(resSplitSepVirgule)\nprint(maNouvelleChaine)\nprint(\"************************* find ******************************\")\nprint(\"la position de la première occurence de 'est' dans maChaine :\",maChaine.find('est'))\nprint(\"la position de la première occurence de 'est' dans maChaine entre lespositions 3 et 25 :\",maChaine.find('est',3,26))\nprint(\"************************* replace ******************************\")\nmaChainettE=maChaine.replace('e','E')\nprint(\"remplacer toute les occurences de 'e' dans maChaine par 'E' :\",maChainettE)\nmaChaine2PE=maChaine.replace('e','E',2)\nprint(\"remplacer les 2 premières occurences de 'e' dans maChaine par 'E' :\",maChaine2PE)\nprint(\"************************* upper ******************************\")\nmaChaineMaj=maChaine.upper()\nprint(\" ma chaine en majuscule :\",maChaineMaj)\nmaChaineMaj5=maChaine[::5].upper()\nprint(\"on selectionne les lettres à partir du début jusqu'à la fin avec un pas=5 et on les met en majuscule :\",maChaineMaj5)\n************************* split ******************************\nle résultat de split sans changer les paramètres par défaut :\n [\"c'est\", 'ma', 'chaine', 'de', 'teste,', 'en', 'appliquant', 'certaines',\n'méthode,', 'voyons', 'ce', 'que', 'donnera', 'comme', 'résultat.']\nle résultat de split avec un maxsplit = 4 :\n [\"c'est\", 'ma', 'chaine', 'de', 'teste, en appliquant certaines méthode, voyons\nce que donnera comme résultat.']\nle résultat de split avec le séparateur virgule :\n [\"c'est ma chaine de teste\", ' en appliquant certaines méthode', ' voyons ce\nque donnera comme résultat.']\n************************* join ******************************\nc'est ma chaine de teste, en appliquant certaines méthode, voyons ce que donnera\ncomme résultat.\n************************* find ******************************\nla position de la première occurence de 'est' dans maChaine : 2\nla position de la première occurence de 'est' dans maChaine entre les positions\n3 et 25 : 20\n************************* replace ******************************\nremplacer toute les occurences de 'e' dans maChaine par 'E' : c'Est ma chainE dE\ntEstE, En appliquant cErtainEs méthodE, voyons cE quE donnEra commE résultat.\nremplacer les 2 premières occurences de 'e' dans maChaine par 'E' : c'Est ma\nchainE de teste, en appliquant certaines méthode, voyons ce que donnera comme\nrésultat.\n************************* upper ******************************\n ma chaine en majuscule : C'EST MA CHAINE DE TESTE, EN APPLIQUANT CERTAINES\nMÉTHODE, VOYONS CE QUE DONNERA COMME RÉSULTAT.\non selectionne les lettres à partir du début jusqu'à la fin avec un pas =5 et on\nles met en majuscule : C H E PUCIMDO UN EU.",
+   "cellules": [
+    {
+     "n": "[28]:",
+     "code": "maChaine=\"c'est ma chaine de teste, en appliquant certaines méthode, voyons ceque donnera comme résultat.\"\nprint(\"************************* split ******************************\")\nresSplitSepParDefaut=maChaine.split()\nprint(\"le résultat de split sans changer les paramètres par défaut :\\n\",resSplitSepParDefaut)\nresMaxSplit4=maChaine.split(maxsplit=4)\nprint(\"le résultat de split avec un maxsplit = 4 :\\n\",resMaxSplit4)\nresSplitSepVirgule=maChaine.split(',')\nprint(\"le résultat de split avec le séparateur virgule :\\n\",resSplitSepVirgule)\nprint(\"************************* join ******************************\")\nmaNouvelleChaine=','.join(resSplitSepVirgule)\nprint(maNouvelleChaine)\nprint(\"************************* find ******************************\")\nprint(\"la position de la première occurence de 'est' dans maChaine :\",maChaine.find('est'))\nprint(\"la position de la première occurence de 'est' dans maChaine entre lespositions 3 et 25 :\",maChaine.find('est',3,26))\nprint(\"************************* replace ******************************\")\nmaChainettE=maChaine.replace('e','E')\nprint(\"remplacer toute les occurences de 'e' dans maChaine par 'E' :\",maChainettE)\nmaChaine2PE=maChaine.replace('e','E',2)\nprint(\"remplacer les 2 premières occurences de 'e' dans maChaine par 'E' :\",maChaine2PE)\nprint(\"************************* upper ******************************\")\nmaChaineMaj=maChaine.upper()\nprint(\" ma chaine en majuscule :\",maChaineMaj)\nmaChaineMaj5=maChaine[::5].upper()\nprint(\"on selectionne les lettres à partir du début jusqu'à la fin avec un pas=5 et on les met en majuscule :\",maChaineMaj5)",
+     "sortie": "************************* split ******************************\nle résultat de split sans changer les paramètres par défaut :\n [\"c'est\", 'ma', 'chaine', 'de', 'teste,', 'en', 'appliquant', 'certaines',\n'méthode,', 'voyons', 'ce', 'que', 'donnera', 'comme', 'résultat.']\nle résultat de split avec un maxsplit = 4 :\n [\"c'est\", 'ma', 'chaine', 'de', 'teste, en appliquant certaines méthode, voyons\nce que donnera comme résultat.']\nle résultat de split avec le séparateur virgule :\n [\"c'est ma chaine de teste\", ' en appliquant certaines méthode', ' voyons ce\nque donnera comme résultat.']\n************************* join ******************************\nc'est ma chaine de teste, en appliquant certaines méthode, voyons ce que donnera\ncomme résultat.\n************************* find ******************************\nla position de la première occurence de 'est' dans maChaine : 2\nla position de la première occurence de 'est' dans maChaine entre les positions\n3 et 25 : 20\n************************* replace ******************************\nremplacer toute les occurences de 'e' dans maChaine par 'E' : c'Est ma chainE dE\ntEstE, En appliquant cErtainEs méthodE, voyons cE quE donnEra commE résultat.\nremplacer les 2 premières occurences de 'e' dans maChaine par 'E' : c'Est ma\nchainE de teste, en appliquant certaines méthode, voyons ce que donnera comme\nrésultat.\n************************* upper ******************************\n ma chaine en majuscule : C'EST MA CHAINE DE TESTE, EN APPLIQUANT CERTAINES\nMÉTHODE, VOYONS CE QUE DONNERA COMME RÉSULTAT.\non selectionne les lettres à partir du début jusqu'à la fin avec un pas =5 et on\nles met en majuscule : C H E PUCIMDO UN EU.",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#18",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "4 Les dictionnaires",
+   "page": 15,
+   "page_fin": 15,
+   "texte": "Un dictionnaire est une structure de données permettant de stocker des couples cle : valeur, avec un accès très rapide à la valeur à partir de la clé, la clé ne pouvant être présente qu’une seule fois dans le dictionnaire. Dans un dictionnaire, il n’y a plus de notion d’indice. Les dictionnaire se sont des variables mutables.\nLa création d’un dictionnaire se fait de deux manières : en utilsant les {} ou bien en utilisant dict().\nRemarque : Une clé peut être une valeur entière, réelle, chaine de caractère ou un tuple.",
+   "code": "[29]: d1={}\nd2=dict()\nd3={'Nom' : 'Ben Abdallah', 'Prenom' : 'Abdallah', 'Age' : 20}\nd4=dict((('Nom', 'Ben Abdallah'), ('Prenom', 'Abdallah'),('Age', 20)))\nd5=dict([('Nom', 'Ben Abdallah'), ('Prenom', 'Abdallah'),('Age', 20)])\nprint(d1,d2)\nprint(d3)\nprint(d4)\nprint(d5)\nprint(len(d5))\n{} {}\n{'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah', 'Age': 20}\n{'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah', 'Age': 20}\n{'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah', 'Age': 20}\n3",
+   "cellules": [
+    {
+     "n": "[29]:",
+     "code": "d1={}\nd2=dict()\nd3={'Nom' : 'Ben Abdallah', 'Prenom' : 'Abdallah', 'Age' : 20}\nd4=dict((('Nom', 'Ben Abdallah'), ('Prenom', 'Abdallah'),('Age', 20)))\nd5=dict([('Nom', 'Ben Abdallah'), ('Prenom', 'Abdallah'),('Age', 20)])\nprint(d1,d2)\nprint(d3)\nprint(d4)\nprint(d5)\nprint(len(d5))",
+     "sortie": "{} {}\n{'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah', 'Age': 20}\n{'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah', 'Age': 20}\n{'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah', 'Age': 20}\n3",
+     "page": 15
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#19",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "4.1 Parcourir un dictionnaire",
+   "page": 15,
+   "page_fin": 16,
+   "texte": "Pour l’accées à un élément d’un dictionnaire, il suffit d’utiliser la syntaxe suivante : nomDictionnaire[cle].\nPour obtenir toutes les valeurs d’un dictionnaire, il suffit de le parcourir à travers ses clés :",
+   "code": "[30]: monDictionnaire={'Nom' : 'Ben Abdallah', 'Prenom' : 'Abdallah', 'Age' : 20}\nprint('*****',monDictionnaire['Nom'])\nfor x in monDictionnaire:\n    print(x,':', monDictionnaire[x])\n***** Ben Abdallah\nNom : Ben Abdallah\nPrenom : Abdallah\nAge : 20",
+   "cellules": [
+    {
+     "n": "[30]:",
+     "code": "monDictionnaire={'Nom' : 'Ben Abdallah', 'Prenom' : 'Abdallah', 'Age' : 20}\nprint('*****',monDictionnaire['Nom'])\nfor x in monDictionnaire:\n    print(x,':', monDictionnaire[x])",
+     "sortie": "***** Ben Abdallah\nNom : Ben Abdallah\nPrenom : Abdallah\nAge : 20",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#20",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "4.2 Méthodes associées aux dictionnaires",
+   "page": 16,
+   "page_fin": 16,
+   "texte": "dic.items() : Renvoie un itérable pour décrire les couples (clé,valeur).\ndic.keys() : Renvoie un itérable pour décrire les clés du dictionnaire.\ndic.values() : Renvoie un itérable pour décrire les valeurs du dictionnaire.\ndic.pop(cle) : Renvoie la valeur et supprime la paire clé/valeur(KeyError si la clé est absente).",
+   "code": "[31]: monDictionnaire={'Nom' : 'Ben Abdallah', 'Prenom' : 'Abdallah', 'Age' : 20}\nprint(\"*********résultat de items()**************\\n\",monDictionnaire.items())\nprint(\"*********résultat de keys()**************\\n\",monDictionnaire.keys())\nprint(\"*********résultat de values()**************\\n\",monDictionnaire.values())\nresPop=monDictionnaire.pop('Age')\nprint(\"*********résultat de pop('Age')**************\\n\",resPop)\nprint(\"*********monDictionnaire après l'éxécutionpop('Age')**************\\n\",monDictionnaire)\n*********résultat de items()**************\n dict_items([('Nom', 'Ben Abdallah'), ('Prenom', 'Abdallah'), ('Age', 20)])\n*********résultat de keys()**************\n dict_keys(['Nom', 'Prenom', 'Age'])\n*********résultat de values()**************\n dict_values(['Ben Abdallah', 'Abdallah', 20])\n*********résultat de pop('Age')**************\n 20\n*********monDictionnaire après l'éxécution pop('Age')**************\n {'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah'}",
+   "cellules": [
+    {
+     "n": "[31]:",
+     "code": "monDictionnaire={'Nom' : 'Ben Abdallah', 'Prenom' : 'Abdallah', 'Age' : 20}\nprint(\"*********résultat de items()**************\\n\",monDictionnaire.items())\nprint(\"*********résultat de keys()**************\\n\",monDictionnaire.keys())\nprint(\"*********résultat de values()**************\\n\",monDictionnaire.values())\nresPop=monDictionnaire.pop('Age')\nprint(\"*********résultat de pop('Age')**************\\n\",resPop)\nprint(\"*********monDictionnaire après l'éxécutionpop('Age')**************\\n\",monDictionnaire)",
+     "sortie": "*********résultat de items()**************\n dict_items([('Nom', 'Ben Abdallah'), ('Prenom', 'Abdallah'), ('Age', 20)])\n*********résultat de keys()**************\n dict_keys(['Nom', 'Prenom', 'Age'])\n*********résultat de values()**************\n dict_values(['Ben Abdallah', 'Abdallah', 20])\n*********résultat de pop('Age')**************\n 20\n*********monDictionnaire après l'éxécution pop('Age')**************\n {'Nom': 'Ben Abdallah', 'Prenom': 'Abdallah'}",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#21",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "5 Les ensembles",
+   "page": 16,
+   "page_fin": 17,
+   "texte": "Un ensemble est une collection non ordonnée et mutable d’objets uniques. Les ensembles sont des structures non indexées.\nLa création d’un ensemble se fait de deux manières : en utilsant les {} ou bien en utilisant set(itrable).\nExemples\nPour parcourir les éléments d’un ensemble :",
+   "code": "[32]: e1={()}\ne2=set()\nmonEnsemble1={1,'a',3,'S',3,'a'}\nmaListe=[1,'a',3,'S',3,'a']\nmonEnsemble2=set(maListe)\nprint(\"e1=\",e1,\"e2=\",e2)\nprint(\"monEnsemble1=\",monEnsemble1)\nprint(\"monEnsemble2=\",monEnsemble2)\nprint(len(monEnsemble2))\ne1= {()} e2= set()\nmonEnsemble1= {1, 3, 'S', 'a'}\nmonEnsemble2= {1, 3, 'S', 'a'}\n4\n\n[33]: monEnsemble= {'a', 1, 3, 'S'}\nfor elem in monEnsemble:\n    print(elem)\n1\n3\nS\na",
+   "cellules": [
+    {
+     "n": "[32]:",
+     "code": "e1={()}\ne2=set()\nmonEnsemble1={1,'a',3,'S',3,'a'}\nmaListe=[1,'a',3,'S',3,'a']\nmonEnsemble2=set(maListe)\nprint(\"e1=\",e1,\"e2=\",e2)\nprint(\"monEnsemble1=\",monEnsemble1)\nprint(\"monEnsemble2=\",monEnsemble2)\nprint(len(monEnsemble2))",
+     "sortie": "e1= {()} e2= set()\nmonEnsemble1= {1, 3, 'S', 'a'}\nmonEnsemble2= {1, 3, 'S', 'a'}\n4",
+     "page": 17
+    },
+    {
+     "n": "[33]:",
+     "code": "monEnsemble= {'a', 1, 3, 'S'}\nfor elem in monEnsemble:\n    print(elem)",
+     "sortie": "1\n3\nS\na",
+     "page": 17
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#22",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "5.1 Méthodes associées aux ensembles",
+   "page": 17,
+   "page_fin": 18,
+   "texte": "ens.add(elt) : Ajoute un élément à l’ensemb.\nens.remove(elt) : Retire un élément à un ensemble(KeyError si élément absent).\nens.clear() : supprime tout les élément d’un ensemble.\nens1.difference(ens2) : Renvoie l’ensemble des éléments de ens1 qui n’appartiennent pas à ens2.\nens1.issuperset(ens2) : Renvoie True si ens1 contient ens2\nens1.issubset(ens2) : Renvoie True si ens1 est inclu dans ens2\nens1.union(ens2) : Renvoie l’union des deux ensembles.\nens1.intersection(ens2) : Renvoie l’intersection des deux ensembles ens1 et ens2.",
+   "code": "[34]: ens1={3,4,5,6}\nens2={3,4}\nprint('ens1=',ens1,'ens2=',ens2)\nens1.add(7)\nprint(\"*************ens1 après l'ajout de 7 \\n\",ens1)\nens1.remove(7)\nprint(\"*************ens1 après la suppression de 7 \\n\",ens1)\nens3=ens1.difference(ens2)\nprint(\"*************l'ensemble des éléments de *ens1* qui n'appartiennent pas à*ens2* \\n\",ens3)\nprint(\"*************ens1 contient ens2 \\n\",ens1.issuperset(ens2))\nprint(\"************* ens1 est inclu dans ens2 \\n\",ens1.issubset(ens2))\nens4=ens1.union(ens2)\nprint(\"*************l'union des deux ensembles *ens1* et *ens2* \\n\",ens4)\nens5=ens1.intersection(ens2)\nprint(\"*************l'intersection des deux ensembles ens1 et ens2 \\n\",ens5)\nens5.clear()\nprint(\"supperession des tout les éléments de l'ensemble ens5 \\n ens5=\",ens5)\nens1= {3, 4, 5, 6} ens2= {3, 4}\n*************ens1 après l'ajout de 7\n {3, 4, 5, 6, 7}\n*************ens1 après la suppression de 7\n {3, 4, 5, 6}\n*************l'ensemble des éléments de *ens1* qui n'appartiennent pas à *ens2*\n {5, 6}\n*************ens1 contient ens2\n True\n************* ens1 est inclu dans ens2\n False\n*************l'union des deux ensembles *ens1* et *ens2*\n {3, 4, 5, 6}\n*************l'intersection des deux ensembles ens1 et ens2\n {3, 4}\nsupperession des tout les éléments de l'ensemble ens5\n ens5= set()",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#23",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "6 Fonctions utiles",
+   "page": 18,
+   "page_fin": 18,
+   "texte": "Dans ce paragraphe, nous allons voir quelques fonctions utiles lors de la manipulation des itérables.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#24",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "6.1 len()",
+   "page": 18,
+   "page_fin": 19,
+   "texte": "La fonction len() renvoie le nombre d’élément d’un itérable (liste, tuple, chaine de caractère, ensemble, dictionnaire, etc.). Il suffit de mettre entre les parenthèses votre itérable et len() vous renvoieson nombre d’élément.\nExemple",
+   "code": "[35]: MaListe=[1,3,4,\"bon\",\"voiture\"]\nMonTuple=(1,3,4,\"bon\",\"voiture\")\nMaChaine=\"Bonjour\"\nMonDictionnaire=dict(enumerate(MaListe))\nMonEnsemble=set(MaChaine)\nprint(\"Le nombre d'élément de la liste {} est égale {}\".format(MaListe,len(MaListe)))\nprint(\"Le nombre d'élément du tuple {} est égale {}\".format(MonTuple,len(MonTuple)))\nprint(\"Le nombre d'élément de la chaine {} est égale {}\".format(MaChaine,len(MaChaine)))\nprint(\"Le nombre d'élément du dictionnaire {} est égale {}\".format(MonDictionnaire,len(MonDictionnaire)))\nprint(\"Le nombre d'élément de l'ensemble {} est égale {}\".format(MonEnsemble,len(MonEnsemble)))\nLe nombre d'élément de la liste [1, 3, 4, 'bon', 'voiture'] est égale 5\nLe nombre d'élément du tuple (1, 3, 4, 'bon', 'voiture') est égale 5\nLe nombre d'élément de la chaine Bonjour est égale 7\nLe nombre d'élément du dictionnaire {0: 1, 1: 3, 2: 4, 3: 'bon', 4: 'voiture'}\nest égale 5\nLe nombre d'élément de l'ensemble {'u', 'n', 'o', 'B', 'r', 'j'} est égale 6",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#25",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "6.2 max(), min() et sum()",
+   "page": 19,
+   "page_fin": 20,
+   "texte": "La fonction max() renvoie le plus grand élément d’un itérable, tandis que la fonction min() renvoie la plus petite valeur. Mais, il faut faire attention, les éléments de votre itérable doivent être de types comparables.\nExemples\nExplication : Dans l’exemple 1, le script a généré un message d’erreur. Ceci est du au fait que les types des éléments de la liste Malist1 sont incomparables. Par contre, pour l’exemple\n2, malgré que les éléments sont de types différents (int et float) la fonction max() a renvoyé un résultat. En effet, les éléments sont de types comparables. Ceci est de même pour les fonctions\nmin() et sum().\nAttention",
+   "code": "[36]: #Exemple 1\nMaliste1=(1,3,4,\"bon\",\"voiture\")\nprint(\"Pour la liste {} max={} min={} sum={}\".format(Maliste1,max(Maliste1),min(Maliste1),sum(Maliste1)))\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-36-a5cb379ca6d3> in <module>\n       1 #Exemple 1\n       2 Maliste1=(1,3,4,\"bon\",\"voiture\")\n ----> 3 print(\"Pour la liste {} max={} min={} sum={}\".format(Maliste1,max(Maliste1),min(Maliste1),sum(Maliste1)))\n TypeError: '>' not supported between instances of 'str' and 'int'\n\n[37]: #Exemple 2\nMaListe=[1,3,4,2.3,3.4]\nprint(\"Pour la liste {} max={} min={} sum={}\".format(MaListe,max(MaListe),min(MaListe),sum(MaListe)))\nPour la liste [1, 3, 4, 2.3, 3.4] max=4 min=1 sum=13.700000000000001\n\n[38]: MaListe=[1,3,0,5.3,3.4]\nMonTuple=tuple(MaListe)\nMaChaine=\"Bonjour\"\nMonDictionnaire=dict(enumerate(MaListe))\nMonEnsemble=set(MaListe)\nprint(\"Pour le tuple {} max={} min={} sum={}\".format(MonTuple,max(MonTuple),min(MonTuple),sum(MonTuple)))\nprint(\"Pour le dictionnaire {} max={} min={} sum={}\".format(MonDictionnaire,max(MonDictionnaire),min(MonDictionnaire),sum(MonDictionnaire)))\nprint(\"Pour l'ensemble {} max={} min={} sum={}\".format(MonEnsemble,max(MonEnsemble),min(MonEnsemble),sum(MonEnsemble)))\nprint(\"Pour la chaine {} max={} min={}\".format(MaChaine,max(MaChaine),min(MaChaine)))\nprint(\"Pour la chaine {} sum={}\".format(MaChaine,sum(MaChaine)))\nPour le tuple (1, 3, 0, 5.3, 3.4) max=5.3 min=0 sum=12.700000000000001\nPour le dictionnaire {0: 1, 1: 3, 2: 0, 3: 5.3, 4: 3.4} max=4 min=0 sum=10\nPour l'ensemble {0, 1, 3, 3.4, 5.3} max=5.3 min=0 sum=12.7\nPour la chaine Bonjour max=u min=B\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-38-50c7c26e9b27> in <module>\n       8 print(\"Pour l'ensemble {} max={} min={} sum={}\".format(MonEnsemble,max(MonEnsemble),min(MonEnsemble),sum(MonEnsemble)))\n       9 print(\"Pour la chaine {} max={} min={}\".format(MaChaine,max(MaChaine),min(MaChaine)))\n ---> 10 print(\"Pour la chaine {} sum={}\".format(MaChaine,sum(MaChaine)))\n TypeError: unsupported operand type(s) for +: 'int' and 'str'",
+   "cellules": [
+    {
+     "n": "[36]:",
+     "code": "#Exemple 1\nMaliste1=(1,3,4,\"bon\",\"voiture\")\nprint(\"Pour la liste {} max={} min={} sum={}\".format(Maliste1,max(Maliste1),min(Maliste1),sum(Maliste1)))",
+     "sortie": " ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-36-a5cb379ca6d3> in <module>\n       1 #Exemple 1\n       2 Maliste1=(1,3,4,\"bon\",\"voiture\")\n ----> 3 print(\"Pour la liste {} max={} min={} sum={}\".format(Maliste1,max(Maliste1),min(Maliste1),sum(Maliste1)))\n TypeError: '>' not supported between instances of 'str' and 'int'",
+     "page": 19
+    },
+    {
+     "n": "[37]:",
+     "code": "#Exemple 2\nMaListe=[1,3,4,2.3,3.4]\nprint(\"Pour la liste {} max={} min={} sum={}\".format(MaListe,max(MaListe),min(MaListe),sum(MaListe)))",
+     "sortie": "Pour la liste [1, 3, 4, 2.3, 3.4] max=4 min=1 sum=13.700000000000001",
+     "page": 19
+    },
+    {
+     "n": "[38]:",
+     "code": "MaListe=[1,3,0,5.3,3.4]\nMonTuple=tuple(MaListe)\nMaChaine=\"Bonjour\"\nMonDictionnaire=dict(enumerate(MaListe))\nMonEnsemble=set(MaListe)\nprint(\"Pour le tuple {} max={} min={} sum={}\".format(MonTuple,max(MonTuple),min(MonTuple),sum(MonTuple)))\nprint(\"Pour le dictionnaire {} max={} min={} sum={}\".format(MonDictionnaire,max(MonDictionnaire),min(MonDictionnaire),sum(MonDictionnaire)))\nprint(\"Pour l'ensemble {} max={} min={} sum={}\".format(MonEnsemble,max(MonEnsemble),min(MonEnsemble),sum(MonEnsemble)))\nprint(\"Pour la chaine {} max={} min={}\".format(MaChaine,max(MaChaine),min(MaChaine)))\nprint(\"Pour la chaine {} sum={}\".format(MaChaine,sum(MaChaine)))",
+     "sortie": "Pour le tuple (1, 3, 0, 5.3, 3.4) max=5.3 min=0 sum=12.700000000000001\nPour le dictionnaire {0: 1, 1: 3, 2: 0, 3: 5.3, 4: 3.4} max=4 min=0 sum=10\nPour l'ensemble {0, 1, 3, 3.4, 5.3} max=5.3 min=0 sum=12.7\nPour la chaine Bonjour max=u min=B\n ---------------------------------------------------------------------------\n TypeError                                 Traceback (most recent call last)\n <ipython-input-38-50c7c26e9b27> in <module>\n       8 print(\"Pour l'ensemble {} max={} min={} sum={}\".format(MonEnsemble,max(MonEnsemble),min(MonEnsemble),sum(MonEnsemble)))\n       9 print(\"Pour la chaine {} max={} min={}\".format(MaChaine,max(MaChaine),min(MaChaine)))\n ---> 10 print(\"Pour la chaine {} sum={}\".format(MaChaine,sum(MaChaine)))\n TypeError: unsupported operand type(s) for +: 'int' and 'str'",
+     "page": 20
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#26",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "6.2 max(), min() et sum()",
+   "page": 20,
+   "page_fin": 21,
+   "texte": "1. Nous pouvons comparer des caractères ou des chaines de carctère, par contre, nous ne pouvons pas les additionner. 2. Pour les dictionnaires les fonctions max(), min() et sum() par défaut font leurs calculs sur les clés. Pour chercher le maximum, le minimum ou la somme des valeurs, il faut faire appel à values().",
+   "code": "[39]: MaListe=[1,3,0,5.3,3.4]\nMonDictionnaire=dict(enumerate(MaListe))\nprint(\"Pour le dictionnaire {} max={}\".format(MonDictionnaire.values(),max(MonDictionnaire.values())))\nprint(\"Pour le dictionnaire {} min={}\".format(MonDictionnaire.values(),min(MonDictionnaire.values())))\nprint(\"Pour le dictionnaire {} sum={}\".format(MonDictionnaire.values(),sum(MonDictionnaire.values())))\nPour le dictionnaire dict_values([1, 3, 0, 5.3, 3.4]) max=5.3\nPour le dictionnaire dict_values([1, 3, 0, 5.3, 3.4]) min=0\nPour le dictionnaire dict_values([1, 3, 0, 5.3, 3.4]) sum=12.700000000000001",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 4 Les Conteneurs de Base en Python#27",
+   "fichier": "Chapitre 4 Les Conteneurs de Base en Python.pdf",
+   "chapitre": "Chapitre 4 Les Conteneurs de Base en Python",
+   "section": "6.3 range()",
+   "page": 21,
+   "page_fin": 21,
+   "texte": "La fonction range renvoie une séquence de valeur. Elle admet admet trois paramètres:\n• valeur de début par défaut égale à 0\n• valeur d’arret\n• le pas par défaut égale à 1.\nL’appel à range() peut être réaliser en donnant une seule valeur. Dans ce cas, elle sera considérée comme valeur d’arret. Ou bien, par deux valeurs, la première sera considéré comme valeur de début et la deuxième comme valeur d’arret. Et enfin, par trois valeurs, la première sera considéré comme valeur de début, la deuxième comme valeur d’arret et la troisième comme valeur du pas.\nAttention, la valeur de début est incluse dans la séquence renvoyée par contre la valeur d’arret n’est pas incluse.",
+   "code": "[40]: print(list(range(0,10,1)))\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n\n[41]: print(list(range(10)))\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n\n[42]: print(list(range(5,10)))\n[5, 6, 7, 8, 9]\n\n[43]: print(list(range(1,10,2)))\n[1, 3, 5, 7, 9]\n\n[44]: print(list(range(1,10,3)))\n[1, 4, 7]",
+   "cellules": [
+    {
+     "n": "[40]:",
+     "code": "print(list(range(0,10,1)))",
+     "sortie": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",
+     "page": 21
+    },
+    {
+     "n": "[41]:",
+     "code": "print(list(range(10)))",
+     "sortie": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",
+     "page": 21
+    },
+    {
+     "n": "[42]:",
+     "code": "print(list(range(5,10)))",
+     "sortie": "[5, 6, 7, 8, 9]",
+     "page": 21
+    },
+    {
+     "n": "[43]:",
+     "code": "print(list(range(1,10,2)))",
+     "sortie": "[1, 3, 5, 7, 9]",
+     "page": 21
+    },
+    {
+     "n": "[44]:",
+     "code": "print(list(range(1,10,3)))",
+     "sortie": "[1, 4, 7]",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#1",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "1 Introduction",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Nous distinguons deux types de structure de contrôle : conditionnelles et itératives (Boucles). L’idée fondamentale de ces structures est que certaines lignes de code indiquent à l’ordinateur comment interpréter ou quand exécuter d’autres lignes de code. Ainsi, les structures itératives permettent de boucler plusieurs fois sur certaines lignes de code. Tandis que, les structures conditionnelles permettent de brancher notre code en fonction du résultat d’une instruction conditionnelle.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#2",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "2 Notion d’indentation",
+   "page": 1,
+   "page_fin": 1,
+   "texte": "Lorqu’on utilise une structure de contrôle, nous avons besoin d’un moyen pour indiquer à l’ordinateur quelles sont les lignes de code dépendant de cette structure. Dans la plupart des langages, cela est réalisé par des caractères réservés comme mettre les lignes de code entre des crochets {} ou entre begin et end. Python utilise une technique différente appelée indentation.\nL’indentation est l’espaces au début d’une ligne utilisé pour regrouper des blocs de code. Toutes les lignes de code consécutives au même niveau d’indentation se trouvent dans un même bloc de code.\nLorsqu’on parle de l’indentation, il est évident de parler de ce qu’on appel ligne d’entête. En python, une ligne d’entête se termine par “:”. Ainsi, un bloc d’instruction doit être décalé par un espace vers la droite (indentation) par rapport à la ligne d’entête à laquelle il est associé.\nExemple\nRemarque : il est évident de parler d’indentation imbriquée lorqu’on parlera de structures de contrôle imbriquées.",
+   "code": "[1]: var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"\\tJe suis la première instruction du bloc lié à la ligne d'entête(if var1 > var2:)\")\n    print(\"\\tJe suis la deuxième instruction du bloc lié à la ligne d'entête(if var1 > var2:)\\n\")\nprint(\"Je suis une instruction idépendante de la ligne d'entête (if var1 > var2:)\")",
+   "cellules": [
+    {
+     "n": "[1]:",
+     "code": "var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"\\tJe suis la première instruction du bloc lié à la ligne d'entête(if var1 > var2:)\")\n    print(\"\\tJe suis la deuxième instruction du bloc lié à la ligne d'entête(if var1 > var2:)\\n\")\nprint(\"Je suis une instruction idépendante de la ligne d'entête (if var1 > var2:)\")",
+     "sortie": "",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#3",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "3 Les structures conditionnelles",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "On entend par le terme conditionnel que certaines instructions ou un bloc d’instruction ne peut être exécuter que certaines conditions sont vrais. Pour la mise en oeuvre des structures conditionnelles, Python fournit plusieurs syntaxe.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#4",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "3.1 if",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "La structure conditionnelle if est équivalente à celle en pseudo-code Si Alors.\nExemple",
+   "code": "[2]: var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"Je suis à l'intérieur de bloc conditionnel (if var1 > var2)\")\n    print(var1)\n    print(\"Je suis toujour à l'intérieur de bloc conditionnel (if var1 >var2)\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")",
+   "cellules": [
+    {
+     "n": "[2]:",
+     "code": "var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"Je suis à l'intérieur de bloc conditionnel (if var1 > var2)\")\n    print(var1)\n    print(\"Je suis toujour à l'intérieur de bloc conditionnel (if var1 >var2)\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")",
+     "sortie": "",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#5",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "3.2 if-else",
+   "page": 2,
+   "page_fin": 2,
+   "texte": "La structure conditionnelle if-else est équivalente à celle en pseudo-code Si-Alors-sinon.\nExemple",
+   "code": "[3]: var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 > var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est vraie\\n\")\nelse:\n    print(\"Je suis exécuter si la condition (var1 > var2) est fausse\")\n    print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\\n\")\nif var1 < var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 < var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est vraie\\n\")\nelse:\n    print(\"Je suis exécuter si la condition (var1 < var2) est fausse\")\n    print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")",
+   "cellules": [
+    {
+     "n": "[3]:",
+     "code": "var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 > var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est vraie\\n\")\nelse:\n    print(\"Je suis exécuter si la condition (var1 > var2) est fausse\")\n    print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\\n\")\nif var1 < var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 < var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est vraie\\n\")\nelse:\n    print(\"Je suis exécuter si la condition (var1 < var2) est fausse\")\n    print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")",
+     "sortie": "",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#6",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "3.3 if-else-if",
+   "page": 3,
+   "page_fin": 3,
+   "texte": "La structure conditionnelle if-else-if est équivalente à celle en pseudo-code Si-Alors-Sinon-Si.\nExemple",
+   "code": "[4]: var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 > var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est vraie\\n\")\nelse:\n    print(\"Je suis exécuter si la condition (var1 > var2) est fausse\")\n    print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\\n\")\nif var1 < var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 < var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est vraie\\n\")\nelse:\n    if var1!=var2:\n        print(\"Je suis exécuter si la condition (var1 < var2) est fausse etvar1!=var2 est vrai\")\n        print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")",
+   "cellules": [
+    {
+     "n": "[4]:",
+     "code": "var1 = 6\nvar2 = 5\nif var1 > var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 > var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est vraie\\n\")\nelse:\n    print(\"Je suis exécuter si la condition (var1 > var2) est fausse\")\n    print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 > var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\\n\")\nif var1 < var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 < var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est vraie\\n\")\nelse:\n    if var1!=var2:\n        print(\"Je suis exécuter si la condition (var1 < var2) est fausse etvar1!=var2 est vrai\")\n        print(var2)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est fausse\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")",
+     "sortie": "",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#7",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "3.4 if-elif",
+   "page": 3,
+   "page_fin": 4,
+   "texte": "La structure conditionnelle if-elif est équivalente à celle en pseudo-code Si-Alors-Sinonsi.\nExemple",
+   "code": "[5]: var1 = 4\nvar2 = 2\nif var1 < var2:# ligne d'entête\n    print(\"Je suis exécuter si la condition (var1 < var2) est vraie\")\n    print(var1)\n    print(\"Je suis aussi exécuter si la condition (var1 < var2) est vraie\\n\")\nelif var1>var2:\n    print(\"Je suis exécuter si la condition (var1 < var2) est fausse etvar1>var2 est vrai\")\n    print(var2)\nelif var1!=var2:\n    print(\"Je suis exécuter si la condition (var1 < var2) est fausse, var1>var2est fausse et var1!=var2 est vrai\\n\")\nelse:\n    print(\"Je suis exécuter si toutes les conditions précédentes sont fausses\\n\")\nprint(\"je suis à l'extérieur du bloc conditionnel (if var1 > var2)\")\nJe suis exécuter si la condition (var1 < var2) est fausse et var1>var2 est vrai\n2\nje suis à l'extérieur du bloc conditionnel (if var1 > var2)",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#8",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4 Boucles et comparaisons",
+   "page": 4,
+   "page_fin": 4,
+   "texte": "Les structures itératives permettent de boucler plusieurs fois sur certaines lignes de code. Python fournit les boucles for et while.",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#9",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.1 Boucles for",
+   "page": 4,
+   "page_fin": 4,
+   "texte": "En programmation, on est souvent amené à répéter plusieurs fois une instruction. Incontournables à tout langage de programmation, les boucles vont nous aider à réaliser cette tâche de manière compacte et efficace.\nImaginez par exemple que vous souhaitiez afficher les éléments d’une liste les uns après les autres. Dans l’état actuel de vos connaissances, il faudrait taper quelque chose du style :\nSi votre liste ne contient que 4 éléments, ceci est encore faisable mais imaginez qu’elle en contienne 100 voire 1000! Pour remédier à cela, il faut utiliser les boucles. Regardez l’exemple suivant :",
+   "code": "[6]: animaux = ['girafe ', 'tigre ', 'singe ', 'souris ']\nprint ( animaux [0])\nprint ( animaux [1])\nprint ( animaux [2])\nprint ( animaux [3])\ngirafe\ntigre\nsinge\nsouris\n\n[7]: for animal in animaux:\n    print ( animal )\ngirafe\ntigre\nsinge\nsouris",
+   "cellules": [
+    {
+     "n": "[6]:",
+     "code": "animaux = ['girafe ', 'tigre ', 'singe ', 'souris ']\nprint ( animaux [0])\nprint ( animaux [1])\nprint ( animaux [2])\nprint ( animaux [3])",
+     "sortie": "girafe\ntigre\nsinge\nsouris",
+     "page": 4
+    },
+    {
+     "n": "[7]:",
+     "code": "for animal in animaux:\n    print ( animal )",
+     "sortie": "girafe\ntigre\nsinge\nsouris",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#10",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.1 Boucles for",
+   "page": 4,
+   "page_fin": 5,
+   "texte": "La variable animal est appelée variable d’itération, elle prend successivement les différentes valeurs de la liste animaux à chaque itération de la boucle. On verra un peu plus loin dans ce chapitre que l’on peut choisir le nom que l’on veut pour cette variable. Celle-ci est créée par Python la première fois que la ligne contenant le for est exécutée (si elle existait déjà son contenu serait écrasé). Une fois la boucle terminée, cette variable d’itération animal ne sera pas détruite et contiendra ainsi la dernière valeur de la liste animaux (ici la chaîne de caractères souris).",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#11",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.1 Boucles for",
+   "page": 5,
+   "page_fin": 5,
+   "texte": "Remarque: Outre une meilleure lisibilité, les deux-points et l’indentation sont formellement requis en Python. Même si on peut indenter comme on veut (plusieurs espaces ou plusieurs tabulations, mais pas une combinaison des deux), les développeurs recommandent l’utilisation de quatre espaces. Vous pouvez consulter à ce sujet le chapitre 15 Bonnes pratiques de programmation en Python.\nFaites en sorte de configurer votre éditeur de texte favori de façon à écrire quatre espaces lorsque vous tapez sur la touche Tab (tabulation).",
+   "code": "",
+   "cellules": []
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#12",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.1.1 Fonction range()",
+   "page": 5,
+   "page_fin": 5,
+   "texte": "Python possède la fonction range() que nous avons rencontrée précédemment dans le chapitre 4 sur les Listes et qui est aussi bien commode pour faire une boucle sur une liste d’entiers de manière automatique :\nDans cet exemple, nous pouvons faire plusieurs remarques importantes :\nContrairement à la création de liste avec list(range(4)), la fonction range() peut être utilisée telle quelle dans une boucle. Il n’est pas nécessaire de taper for i in list(range(4)): même si cela fonctionnerait également.",
+   "code": "[8]: for i in range (4):\n    print (i)\n0\n1\n2\n3\n\n[9]: print (list(range(4)))\n[0, 1, 2, 3]\n\n[10]: for i in list(range(4)):\n    print (i)\n0\n1\n2\n3",
+   "cellules": [
+    {
+     "n": "[8]:",
+     "code": "for i in range (4):\n    print (i)",
+     "sortie": "0\n1\n2\n3",
+     "page": 5
+    },
+    {
+     "n": "[9]:",
+     "code": "print (list(range(4)))",
+     "sortie": "[0, 1, 2, 3]",
+     "page": 5
+    },
+    {
+     "n": "[10]:",
+     "code": "for i in list(range(4)):\n    print (i)",
+     "sortie": "0\n1\n2\n3",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#13",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.1.2 Itération sur les indices",
+   "page": 5,
+   "page_fin": 6,
+   "texte": "Revenons à notre liste animaux. Nous allons maintenant parcourir cette liste, mais cette fois par une itération sur ses indices :\nLa variable i prendra les valeurs successives 0, 1, 2 et 3 et on accèdera à chaque élément de la liste animaux par son indice (i.e. animaux[i]). Notez à nouveau le nom i de la variable d’itération car on itère sur les indices.\nQuand utiliser l’une ou l’autre des 2 méthodes ? La plus efficace est celle qui réalise les itérations directement sur les éléments (première version).\nToutefois, il se peut qu’au cours d’une boucle vous ayez besoin des indices, auquel cas vous devrez itérer sur les indices :",
+   "code": "[11]: for i in range (4):\n    print (animaux [i])\ngirafe\ntigre\nsinge\nsouris\n\n[12]: for i, animal in enumerate ( animaux ):\n    print (\"L' animal {} est un(e) {}\". format (i, animal ))\nL' animal 0 est un(e) girafe\nL' animal 1 est un(e) tigre\nL' animal 2 est un(e) singe\nL' animal 3 est un(e) souris",
+   "cellules": [
+    {
+     "n": "[12]:",
+     "code": "for i, animal in enumerate ( animaux ):\n    print (\"L' animal {} est un(e) {}\". format (i, animal ))",
+     "sortie": "L' animal 0 est un(e) girafe\nL' animal 1 est un(e) tigre\nL' animal 2 est un(e) singe\nL' animal 3 est un(e) souris",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#14",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.2 Boucles while",
+   "page": 6,
+   "page_fin": 6,
+   "texte": "Une autre alternative à l’instruction for couramment utilisée en informatique est la boucle while. Le principe est simple. Une série d’instructions est exécutée tant qu’une condition est vraie. Par exemple :\nRemarquez qu’il est encore une fois nécessaire d’indenter le bloc d’instructions correspondant au corps de la boucle (ici, les instructions lignes 3 et 4).\nUne boucle while nécessite généralement trois éléments pour fonctionner correctement :",
+   "code": "[13]: i = 1\nwhile i <= 4:\n    print (i)\n    i = i + 1\n1\n2\n3\n4",
+   "cellules": [
+    {
+     "n": "[13]:",
+     "code": "i = 1\nwhile i <= 4:\n    print (i)\n    i = i + 1",
+     "sortie": "1\n2\n3\n4",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "Chapitre 5 Structures Conditionnelles et Itératives#15",
+   "fichier": "Chapitre 5 Structures Conditionnelles et Itératives.pdf",
+   "chapitre": "Chapitre 5 Structures Conditionnelles et Itératives",
+   "section": "4.2 Boucles while",
+   "page": 6,
+   "page_fin": 7,
+   "texte": "1. Initialisation de la variable d’itération avant la boucle (ligne 1). 2. Test de la variable d’itération associée à l’instruction while (ligne 2). 3. Mise à jour de la variable d’itération dans le corps de la boucle (ligne 4). Faites bien attention aux tests et à l’incrémentation que vous utilisez car une erreur mène souvent à des « boucles infinies » qui ne s’arrêtent jamais. Vous pouvez néanmoins toujours stopper l’exécution d’un script Python à l’aide de la combinaison de touches Ctrl-C (c’est-à-dire en pressant simultanément les touches Ctrl et C).\nExemple\ni = 0 while i < 10: print (” Le python c’ est cool !”)\nIci, nous avons oublié de mettre à jour la variable i dans le corps de la boucle. Par conséquent, la boucle ne s’arrêtera jamais (sauf en pressant Ctrl-C) puisque la condition i < 10 sera toujours vraie.\nLa boucle while combinée à la fonction input() peut s’avérer commode lorsqu’on souhaite demander à l’utilisateur une valeur numérique. Par exemple :",
+   "code": "[14]: i = 0\nwhile i < 10:\n    reponse = input (\" Entrez un entier supérieur à 10 : \")\n    i = int ( reponse )\n Entrez un entier supérieur à 10 : 3\n Entrez un entier supérieur à 10 : 5\n Entrez un entier supérieur à 10 : 10",
+   "cellules": [
+    {
+     "n": "[14]:",
+     "code": "i = 0\nwhile i < 10:\n    reponse = input (\" Entrez un entier supérieur à 10 : \")\n    i = int ( reponse )",
+     "sortie": " Entrez un entier supérieur à 10 : 3\n Entrez un entier supérieur à 10 : 5\n Entrez un entier supérieur à 10 : 10",
+     "page": 7
+    }
+   ]
+  }
+ ]
+}
