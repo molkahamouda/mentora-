@@ -29,6 +29,16 @@ class Monde:
                     "niveau": "a_risque" if not x["connexions"] else "ok", "probabilite": 0.9 if not x["connexions"] else 0.2,
                     "raisons": ["aucune activité ces derniers jours"] if not x["connexions"] else [],
                     "jours_actifs": len(x["connexions"]), "reponses": 0, "derniere_activite": None} for x in etudiants})
+            if req.url.path.endswith("/heatmap"):
+                ids = json.loads(req.content)["etudiants"]
+                case = {"p": 0.2, "niveau": "fragile", "reponses": 2, "erreurs": [], "prerequis_fragiles": []}
+                return httpx.Response(self.statut, json={
+                    "notions": [{"id": "a", "label": "A", "chapitre": "c", "prerequis": []}],
+                    "classe": {"a": {**case, "evalues": len(ids), "fragiles": len(ids), "prerequis_faibles": []}},
+                    "etudiants": {x: {"a": case} for x in ids},
+                    "groupes": {"assez": True, "k": 1, "silhouette": 0.5, "sans_reponse": [],
+                                "profils": {x: {"maitrise": 0.2} for x in ids},
+                                "groupes": [{"nom": "En difficulté", "membres": ids, "centre": {}, "conseil": "c"}]}})
             if req.url.path == "/datasets":
                 return httpx.Response(self.statut, json={"oulad": {"source": "OULAD"}, "mbpp": None})
             if req.url.path.endswith("/questions"):
@@ -345,6 +355,28 @@ def test_risques_noms_pour_le_prof_pseudonymes_pour_l_ia(m):
     assert m.compte("professeur", "autre@x.tn").get("/api/cours/python/risques").status_code == 403
     m.panne = True
     assert prof.get("/api/cours/python/risques").status_code == 503
+
+
+def test_heatmap_noms_pour_le_prof_pseudonymes_pour_l_ia(m):
+    prof = m.compte("professeur")
+    e = m.etudiant()
+    with m.base.begin() as db:
+        pseudo = db.scalar(select(Utilisateur.pseudonyme).where(Utilisateur.role == "etudiant"))
+    r = prof.get("/api/cours/python/heatmap")
+    assert r.status_code == 200
+    d = r.json()
+    assert d["etudiants"] == [{"nom": "Élève", "cases": {"a": {"p": 0.2, "niveau": "fragile", "reponses": 2,
+                                                               "erreurs": [], "prerequis_fragiles": []}},
+                               "groupe": "En difficulté", "profil": {"maitrise": 0.2}}]
+    assert d["groupes"]["groupes"][0]["membres"] == ["Élève"] and pseudo not in r.text
+    envoye = m.appels[-1].content.decode()
+    assert pseudo in envoye and "Élève" not in envoye and "@x.tn" not in envoye
+    with m.base.begin() as db:
+        assert db.scalar(select(Appel.moteur).order_by(Appel.id.desc())) == "Heatmap"
+    assert e.get("/api/cours/python/heatmap").status_code == 403
+    assert m.compte("professeur", "autre@x.tn").get("/api/cours/python/heatmap").status_code == 403
+    m.panne = True
+    assert prof.get("/api/cours/python/heatmap").status_code == 503
 
 
 def test_exercices_de_code_python_seulement(m):

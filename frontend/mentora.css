@@ -3259,3 +3259,161 @@ svg {
     white-space: normal;
   }
 }
+
+/* ---------- carte de chaleur (teacher/heatmap) ---------- */
+.hm-wrap {
+  overflow: auto;
+  max-height: 70vh;
+}
+.hm {
+  border-collapse: separate;
+  border-spacing: 3px;
+  font-size: 12px;
+}
+.hm-nom {
+  position: sticky;
+  left: 0;
+  background: var(--card, #fff);
+  z-index: 1;
+  text-align: left;
+  padding-right: 10px;
+  white-space: nowrap;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hm thead th {
+  position: sticky;
+  top: 0;
+  background: var(--card, #fff);
+  z-index: 2;
+}
+.hm thead .hm-nom {
+  z-index: 3;
+}
+.hm-th {
+  vertical-align: bottom;
+  height: 120px;
+  min-width: 40px;
+}
+.hm-th span {
+  display: inline-block;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  max-height: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.hm-cascade {
+  display: block;
+  color: var(--red-ink);
+  margin-top: 4px;
+}
+.hm-td {
+  padding: 0;
+}
+.hm-c {
+  display: inline-block;
+  width: 40px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+.hm-c:hover,
+.hm-c:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+.hm-red {
+  background: var(--red-bg);
+  border-color: var(--red-line);
+  color: var(--red-ink);
+}
+.hm-amber {
+  background: var(--amber-bg);
+  border-color: var(--amber-line);
+  color: var(--amber-ink);
+}
+.hm-green {
+  background: var(--green-bg);
+  border-color: var(--green-line);
+  color: var(--green-ink);
+}
+.hm-none {
+  background: transparent;
+  border: 1px dashed #c9ced6;
+  color: #9aa1ab;
+}
+.hm-classe .hm-nom {
+  font-weight: 700;
+}
+.hm-classe .hm-c {
+  border-width: 2px;
+}
+.hm-legende {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+  font-size: 12px;
+  align-items: center;
+}
+.hm-leg {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.hm-leg .hm-c {
+  width: 16px;
+  height: 12px;
+  cursor: default;
+}
+
+.hm-inline {
+  display: inline-flex;
+  vertical-align: middle;
+  color: var(--red-ink);
+}
+.hm-inline svg {
+  display: inline;
+}
+
+.hm-th-g {
+  vertical-align: bottom;
+  text-align: left;
+  padding: 0 8px 4px 0;
+}
+.hm-td-g {
+  padding-right: 8px;
+  white-space: nowrap;
+}
+.hm-groupe {
+  font-size: 11px;
+}
+.hm-groupes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+.hm-gcard {
+  border: 1px solid #e6e8ee;
+  border-radius: 12px;
+  padding: 12px;
+}
+.hm-barre {
+  display: grid;
+  grid-template-columns: 140px 1fr 42px;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.hm-barre .num {
+  text-align: right;
+}

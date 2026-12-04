@@ -149,6 +149,7 @@ const NAV = {
         { id: 'notions', label: 'Validation des notions', icon: 'graph' },
         { id: 'questions', label: 'Validation des questions', icon: 'quiz' },
         { id: 'class', label: 'Tableau de classe', icon: 'chart' },
+        { id: 'heatmap', label: 'Carte de chaleur', icon: 'grid' },
         { id: 'suivi', label: 'Suivi des étudiants', icon: 'bell' },
         { id: 'notion', label: 'Détail d’une notion', icon: 'target' },
         { id: 'teach-live', label: 'Live', icon: 'video' },

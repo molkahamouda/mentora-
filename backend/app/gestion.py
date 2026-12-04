@@ -243,6 +243,33 @@ def ajouter(api, Bdd, Moi, Admin, appeler, est_responsable) -> None:
                         key=lambda x: (ordre[x["niveau"]], -(x["probabilite"] or 0), x["nom"]))
         return {"etudiants": lignes, "modele": "OULAD, 29 496 inscriptions, AUC 0,73"}
 
+    # ---------------------------------------------- carte de chaleur (maîtrise BKT notions × étudiants)
+    @api.get("/cours/{id_}/heatmap")
+    def heatmap(id_: str, u: Moi, db: Bdd):
+        """Pour le professeur du cours : le service IA ne voit que les pseudonymes, les noms sont remis ici."""
+        mien(db, u, id_)
+        comptes = sorted(db.scalars(select(Utilisateur).where(Utilisateur.id.in_(inscrits(db, id_)))),
+                         key=lambda c: c.nom.lower())
+        t0 = time.monotonic()
+        r = appeler("POST", f"/courses/{id_}/heatmap", json={"etudiants": [c.pseudonyme for c in comptes]})
+        db.add(Appel(cours_id=id_, moteur="Heatmap", statut=r.status_code,
+                     duree_ms=round(1000 * (time.monotonic() - t0))))
+        db.commit()
+        if r.status_code == 404:
+            raise HTTPException(404, "aucun cours importé")
+        if r.status_code != 200:
+            raise HTTPException(503, "le service IA ne répond pas")
+        d = r.json()
+        noms = {c.pseudonyme: c.nom for c in comptes}
+        gr = d.get("groupes") or {"assez": False, "groupes": [], "sans_reponse": [], "profils": {}}
+        groupes = {**{k: v for k, v in gr.items() if k not in ("sans_reponse", "profils")},
+                   "groupes": [{**g, "membres": [noms[m] for m in g["membres"]]} for g in gr["groupes"]],
+                   "sans_reponse": [noms[m] for m in gr["sans_reponse"]]}
+        groupe_de = {m: g["nom"] for g in groupes["groupes"] for m in g["membres"]}
+        return {"notions": d["notions"], "classe": d["classe"], "groupes": groupes,
+                "etudiants": [{"nom": c.nom, "cases": d["etudiants"][c.pseudonyme], "groupe": groupe_de.get(c.nom),
+                               "profil": gr.get("profils", {}).get(c.pseudonyme)} for c in comptes]}
+
     @api.get("/cours/{id_}/mon-risque")
     def mon_risque(id_: str, u: Moi, db: Bdd):
         """Pour l'étudiant : son propre niveau et ses raisons, sans probabilité."""

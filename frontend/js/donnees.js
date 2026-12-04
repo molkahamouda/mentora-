@@ -67,6 +67,7 @@ const SOURCES = {
   datasets: () => api('GET', '/admin/datasets'),
   feynman: () => api('GET', `${urlCours}/feynman`),
   risques: () => api('GET', `/cours/${cours}/risques`),
+  heatmap: () => api('GET', `/cours/${cours}/heatmap`),
   monRisque: () => api('GET', `/cours/${cours}/mon-risque`),
   // Cours d'un autre langage : pas d'appel (l'écran explique pourquoi).
   exercice: () => (estPython() ? api('GET', `${urlEtu()}/exercice`) : Promise.resolve({ exercice: null, reussis: 0 })),
@@ -177,6 +178,9 @@ const R = {
   envoi: false,
   semaine: 0,
   dernierImport: null,
+  triHeat: 'cours', // carte de chaleur : 'cours' ou 'difficile'
+  anonyme: false,
+  triGroupe: false, // carte de chaleur : lignes rangées par groupe K-means
 };
 
 function confirmer(titre, texte, libelle, f) {

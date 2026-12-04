@@ -28,6 +28,8 @@ from .classe import agreger
 from .depot import Conflit, Depot, Introuvable
 from .etudiant import diagnostic, priorites, prochaine_question
 from .feynman import Feynman
+from .groupes import regrouper
+from .heatmap import carte
 from .questions import Question
 from .resume import resumer
 from .tuteur import Message, SessionTuteur
@@ -103,6 +105,10 @@ class EtudiantSuivi(BaseModel):
 class RisquesEntree(BaseModel):
     aujourdhui: date
     etudiants: list[EtudiantSuivi] = Field(max_length=2000)
+
+
+class HeatmapEntree(BaseModel):
+    etudiants: list[Annotated[str, Field(max_length=64)]] = Field(max_length=2000)  # pseudonymes
 
 
 class CodeEntree(BaseModel):
@@ -228,6 +234,12 @@ def creer_app(depot: Depot, modele_risque: risque.Modele | None = None) -> FastA
     @r.get("/courses/{cours}/class-stats", tags=["professeur"])
     def classe(cours: str):
         return agreger(depot.etudiants(cours), depot.graphe(cours), depot.sessions_tuteur(cours))
+
+    @r.post("/courses/{cours}/heatmap", tags=["professeur"])
+    def heatmap(cours: str, corps: HeatmapEntree):
+        """Carte de chaleur (maîtrise BKT par notion) et groupes d'étudiants (K-means), par pseudonyme."""
+        etudiants, g = [depot.etudiant(cours, x) for x in corps.etudiants], depot.graphe(cours)
+        return {**carte(etudiants, g), "groupes": regrouper(etudiants, g, date.today())}
 
     @r.post("/courses/{cours}/risques", tags=["professeur"])
     def risques(cours: str, corps: RisquesEntree):
